@@ -1,7 +1,7 @@
 # The words of the site
 
 One folder for each language, the same files in each: `ui.json`, `pages.json`, `ext/<id>.json`, `games/<game>.json`, `guides/<guide>.json`.
-English is the source. What the README of an extension says about its features ("Every feature in pictures") is read from there and stands in no English file here.
+English is the source. What the README of an extension says about its features ("Every feature in pictures") is read from there. Only where that is not enough, a feature with pictures and no sentence or one that reads badly on its own, the English file has `features` too, in the same form as a translation. What stands there goes before the README.
 
 ## An extension in English (`en/ext/<id>.json`)
 

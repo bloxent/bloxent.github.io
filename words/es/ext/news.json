@@ -1,10 +1,10 @@
 {
  "title": "Página de estado y anuncios para Pterodactyl: News",
- "description": "Anuncios y página de estado para Pterodactyl v2: informa de novedades, mantenimiento y problemas, y muestra a los visitantes si tus nodos responden.",
+ "description": "Anuncios y página de estado para Pterodactyl v2: avisa de trabajos previstos y problemas, y muestra a los visitantes qué nodos, webs y juegos responden.",
  "line": "Anuncios, mantenimiento programado y página de estado pública",
  "problem": [
   "Un nodo está caído y todos te preguntan lo mismo: ¿está caído o soy yo? Tenías los trabajos previstos para esta noche y lo avisaste en algún sitio, pero quien solo abre el panel no lo vio.",
-  "News pone una línea discreta en el borde del panel, para todos o solo para los servidores de los que trata una nota. Escribes información, trabajos previstos, problemas con sus novedades o buenas noticias. Los visitantes tienen una página de estado si la activas, con los últimos 90 días de cada nodo que elijas."
+  "News pone una línea discreta en el borde del panel, para todos o solo para los servidores de los que trata una nota. Escribes información, trabajos previstos, problemas con sus novedades o buenas noticias. Los visitantes tienen una página de estado si la activas: nodos, sitios web, puertos y servidores de juego, cada uno con sus últimos 90 días."
  ],
  "qa": [
   [
@@ -12,31 +12,31 @@
    "Sí. Cuando un nodo no responde durante 5 minutos, escribe un borrador, o publica una nota al momento si así lo quieres. Cierra la nota cuando el nodo vuelve. Puedes cambiar los minutos."
   ],
   [
+   "¿Qué puede vigilar la página de estado?",
+   "Tus nodos y hasta 100 cosas más: sitios web, puertos TCP, servidores de Minecraft Java y Bedrock, y servidores de juego de este panel. A todos se les pregunta una vez por minuto. Tú eliges los nombres, los grupos y el orden."
+  ],
+  [
    "¿Puedo anunciar un mantenimiento con antelación?",
-   "Sí. Los trabajos previstos tienen un principio y un final, se anuncian unas horas o días antes y se pueden repetir cada día, semana o mes."
+   "Sí. Los trabajos previstos tienen un principio y un final, se anuncian unas horas o días antes con una cuenta atrás y se pueden repetir cada día, semana o mes."
   ],
   [
    "¿Puede ver la página de estado quien no tiene cuenta?",
-   "Sí, en cuanto la activas. Está en `/status` en tu panel y muestra solo los nodos y las notas que marcaste para ella. También hay un feed Atom y JSON."
+   "Sí, en cuanto la activas. Está en `/status` en tu panel y muestra solo lo que elegiste para ella. Para tu propio sitio web hay una insignia y un recuadro pequeño; para programas, un feed Atom y JSON."
   ],
   [
    "¿Puede enviar correos?",
-   "Sí, en las notas donde lo actives, a la gente de la que trata la nota y al ritmo que elijas. Cada uno puede desactivar estos correos en su cuenta."
-  ],
-  [
-   "¿Puede escribir las notas otra persona?",
-   "Sí. Nombras a las personas en los ajustes, y reciben una página para escribir novedades sin el resto de la administración. Escriben para todos o para los servidores que tienen o comparten, y para los nodos y eggs de estos."
+   "Sí. Donde lo actives, la nota llega a la gente de la que trata, y cada uno puede desactivar estos correos en su cuenta. Si lo permites, los visitantes pueden pedir correos en la página de estado y dejar de recibirlos con un enlace que va en cada uno."
   ]
  ],
  "limits": [
   "La página de estado está en el panel. Cuando se cae el panel, también se cae la página.",
-  "«Respondió» significa que el panel llegó al nodo. No dice nada de un servidor de juego concreto en él.",
+  "«Respondió» significa que el panel recibió una respuesta. No dice nada del camino desde un visitante y, en un nodo, tampoco de un servidor de juego concreto.",
   "Los correos salen una vez por nota, no con sus novedades.",
-  "Las repeticiones son cada día, semana o mes. No existe «el primer domingo del mes».",
-  "Quien tiene el panel abierto ve una nota nueva en unos dos minutos, no al momento.",
+  "Las horas de la página de estado van en la zona horaria del panel.",
+  "Quien tiene el panel abierto ve una nota nueva en unos dos minutos, o al volver a la ventana.",
   "Con un solo nodo nadie puede saber si está caído el nodo o la red del panel."
  ],
- "short": "Informa de novedades, trabajos previstos y problemas allí donde la gente ya mira, y muestra a los visitantes en una página de estado si un nodo responde.",
+ "short": "Informa de novedades, trabajos previstos y problemas allí donde la gente ya mira, y muestra a los visitantes en una página de estado qué responde: nodos, sitios web, puertos y servidores de juego.",
  "features": {
   "Read what is going on": [
    "Lee qué pasa",
@@ -60,7 +60,7 @@
   ],
   "Look at the status page": [
    "Mira la página de estado",
-   "Los visitantes ven si responden los nodos elegidos, los últimos 90 días, los problemas y los trabajos previstos. Está apagada hasta que el dueño la activa."
+   "Los visitantes ven, por grupos, si responde lo que elegiste, los últimos 90 días, los problemas y los trabajos previstos. Está apagada hasta que el dueño la activa."
   ],
   "See all notes": [
    "Mira todas las notas",
@@ -80,7 +80,7 @@
   ],
   "Set up the status page": [
    "Prepara la página de estado",
-   "Elige los nodos que ven los visitantes y el nombre que leen para cada uno."
+   "Elige lo que ven los visitantes, con su nombre, su grupo y su orden."
   ],
   "Change the settings": [
    "Cambia los ajustes",
@@ -89,6 +89,26 @@
   "Let others write": [
    "Deja que escriban otros",
    "Las personas que nombra el dueño reciben la página «Escribir novedades»."
+  ],
+  "Say it louder, rarely": [
+   "Dilo más alto, pocas veces",
+   "Una ventana o un aviso destacado para lo que no puede esperar. Cada persona lo cierra una vez y no lo vuelve a ver así."
+  ],
+  "Show it on your own website": [
+   "Muéstrala en tu propio sitio web",
+   "Una insignia o un recuadro pequeño. Copias el código, eliges idioma y colores, y dices qué sitios pueden mostrar el recuadro."
+  ],
+  "Write to chosen people": [
+   "Escribe a personas elegidas",
+   "Búscalas por nombre o correo. Solo ellas leen la nota."
+  ],
+  "Use a text again": [
+   "Vuelve a usar un texto",
+   "El tipo, los textos en todos los idiomas, el enlace, las etiquetas y la duración de los trabajos se guardan juntos."
+  ],
+  "Watch something else": [
+   "Vigila algo más",
+   "Un sitio web, un puerto, un servidor de Minecraft o un servidor de juego de este panel. «Probar ahora» pregunta una vez y no guarda nada."
   ]
  }
 }

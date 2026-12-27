@@ -1,0 +1,49 @@
+{
+ "title": "Pterodactyl automation: restart, backup and crash rules",
+ "description": "Automation rules for Pterodactyl v2: restart with warnings, start again after a crash, back up, update the game and stop unused servers, without cron.",
+ "line": "Scheduled restarts, backups and crash rules without cron",
+ "problem": [
+  "A nightly restart needs a cron line, and the players should be warned before it. A start after a crash, or a stop when nobody plays, does not depend on the clock at all. So somebody sits there and does it by hand.",
+  "In Automation a rule reads from top to bottom: when this happens, only if you like, then one step after the other. You put it together by choosing, or take a ready one. A test shows what would happen now without doing it, and a history says what went wrong."
+ ],
+ "qa": [
+  [
+   "How do I restart my server every night with a warning?",
+   "Take the ready rule for it. The warning comes first: a rule at 04:00 that warns for ten minutes restarts at 04:10, and the sentence of the rule says so."
+  ],
+  [
+   "Can it start the server again after a crash?",
+   "Yes. A ready rule does that and tells you, at most three times an hour. A crash is concluded within two to three minutes, and the node itself often starts the server before that."
+  ],
+  [
+   "Can it update the game by itself?",
+   "It notices the update: a newer build for games from Steam, a new version for Minecraft with the extension Versions, which also installs it. Many Steam eggs fetch the newest build at a restart. A rule starts once for each version and can make a backup first, or only tell you."
+  ],
+  [
+   "Can it stop servers that nobody uses?",
+   "Yes, the owner of the panel sets that up. A server counts as unused while its processor and network stay low for as long as you choose. People are warned first and can keep theirs on. With \"Only watch\" nothing is stopped, and you see what it would have saved."
+  ],
+  [
+   "Can I take over my schedules from the panel?",
+   "Yes, as rules. The schedules themselves stay as they are, and the page of the panel works as before."
+  ]
+ ],
+ "limits": [
+  "Whole runs were tried on a real panel and node, but with a server that only pretends to be the game.",
+  "How many people are online is known for Minecraft Java servers. For other games it needs the extension Players.",
+  "The console is read as its last 100 lines three times a minute. When more is written than that, some lines are not seen, and the page says so.",
+  "Old files are deleted for good, unless the extension Trash is there to keep them.",
+  "A rule can only do what the person who last saved it or switched it on may do on this server.",
+  "A rule has up to 50 steps, and at first a server may have 20 rules."
+ ],
+ "features": {
+  "Pause a rule, or copy it to your other servers": [
+   "Pause a rule, or copy it to your other servers",
+   "A paused rule switches itself on again on the date you choose. One press copies a rule to up to 50 of your servers."
+  ],
+  "Set the limits for the panel": [
+   "Set the limits for the panel",
+   "How many rules a server may have, what they may do, and how long their history is kept."
+  ]
+ }
+}

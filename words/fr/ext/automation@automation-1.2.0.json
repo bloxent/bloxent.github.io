@@ -1,0 +1,90 @@
+{
+ "short": "Quand ceci arrive, faire cela : des règles pour un serveur, composées en choisissant.",
+ "title": "Automatiser Pterodactyl : redémarrage, sauvegarde, crash",
+ "description": "Règles automatiques pour Pterodactyl v2 : redémarrer avec avertissement, relancer après un crash, sauvegarder, mettre à jour, arrêter l'inutilisé, sans cron.",
+ "line": "Redémarrages planifiés, sauvegardes et règles de crash sans cron",
+ "problem": [
+  "Un redémarrage chaque nuit demande une ligne cron, et il faudrait prévenir les joueurs avant. Un démarrage après un crash, ou un arrêt quand personne ne joue, ne dépend même pas de l'heure. Alors quelqu'un reste là et le fait à la main.",
+  "Dans Automation, une règle se lit de haut en bas : quand ceci arrive, seulement si vous le voulez, puis une étape après l'autre. Vous la composez en choisissant, ou vous en prenez une toute prête. Un test montre ce qui se passerait maintenant sans le faire, et un historique dit ce qui n'a pas marché."
+ ],
+ "qa": [
+  [
+   "Comment redémarrer mon serveur chaque nuit avec un avertissement ?",
+   "Prenez la règle toute prête. L'avertissement vient d'abord : une règle à 04:00 qui prévient pendant dix minutes redémarre à 04:10, et la phrase de la règle le dit."
+  ],
+  [
+   "Peut-elle relancer le serveur après un crash ?",
+   "Oui. Une règle toute prête le fait et vous prévient, au plus trois fois par heure. Un crash est déduit en deux à trois minutes, et souvent le nœud lui-même relance le serveur avant."
+  ],
+  [
+   "Peut-elle mettre à jour le jeu toute seule ?",
+   "Elle remarque la mise à jour : un build plus récent pour les jeux Steam, une nouvelle version pour Minecraft avec l'extension Versions, qui l'installe aussi. Beaucoup d'eggs Steam récupèrent le dernier build au redémarrage. Une règle démarre une fois par version et peut d'abord faire une sauvegarde, ou seulement vous prévenir."
+  ],
+  [
+   "Peut-elle arrêter les serveurs que personne n'utilise ?",
+   "Oui, c'est le propriétaire du panel qui le règle. Un serveur compte comme inutilisé tant que son processeur et son réseau restent calmes pendant la durée que vous choisissez. Les gens sont d'abord avertis et peuvent garder le leur allumé. Avec « Observer seulement », rien n'est arrêté et vous voyez ce qui aurait été économisé."
+  ],
+  [
+   "Puis-je reprendre mes tâches planifiées du panel ?",
+   "Oui, sous forme de règles. Les tâches planifiées elles-mêmes restent comme elles sont, et la page du panel fonctionne comme avant."
+  ]
+ ],
+ "limits": [
+  "Des exécutions complètes ont été testées sur un vrai panel et un vrai nœud, mais avec un serveur qui fait seulement semblant d'être le jeu.",
+  "Le nombre de joueurs en ligne est connu pour les serveurs Minecraft Java. Pour les autres jeux, il faut l'extension Players.",
+  "La console est lue par ses 100 dernières lignes, trois fois par minute. S'il s'en écrit plus, certaines lignes ne sont pas vues, et la page le dit.",
+  "Les vieux fichiers sont supprimés définitivement, sauf si l'extension Trash est là pour les garder.",
+  "Une règle ne peut faire que ce que peut faire sur ce serveur la dernière personne qui l'a enregistrée ou activée.",
+  "Une règle a jusqu'à 50 étapes, et au départ un serveur peut avoir 20 règles."
+ ],
+ "features": {
+  "Take a ready rule": [
+   "Prendre une règle toute prête",
+   "Un serveur sans règle en propose des toutes prêtes. Utilisez-en une telle quelle, ou modifiez-la d'abord. L'éditeur montre la règle sous forme de liste, au-dessus des choix qui la composent."
+  ],
+  "Make your own rule": [
+   "Créer votre propre règle",
+   "Choisissez quand elle se déclenche, une condition si vous voulez, puis les étapes."
+  ],
+  "Try it before it counts": [
+   "L'essayer avant de s'en servir",
+   "« Tester » montre ce qui se passerait maintenant, sans le faire. « Lancer » le fait, après une question."
+  ],
+  "See what happened": [
+   "Voir ce qui s'est passé",
+   "Chaque règle garde un historique : quand, pourquoi, et combien de temps cela a pris."
+  ],
+  "Set the limits for the panel": [
+   "Fixer les limites pour le panel",
+   "Combien de règles un serveur peut avoir, ce qu'elles peuvent faire et combien de temps leur historique est gardé."
+  ],
+  "Two ways through one rule": [
+   "Deux chemins dans une règle",
+   "« Si » et « Sinon » ont chacun leurs étapes, et « Attendre que » retient la règle jusqu'à ce qu'une condition soit vraie. La liste au-dessus des choix la montre telle qu'elle se déroulera."
+  ],
+  "Put the steps in order": [
+   "Mettre les étapes en ordre",
+   "Prenez une étape par sa poignée et glissez-la à sa place, aussi dans « Si » et hors de lui. Au clavier, les flèches font la même chose."
+  ],
+  "Files and web requests": [
+   "Fichiers et requêtes web",
+   "Des étapes écrivent, copient, déplacent et renomment des fichiers, et appellent une adresse avec le contenu et les en-têtes de votre choix."
+  ],
+  "When the game has an update": [
+   "Quand le jeu a une mise à jour",
+   "Une fois pour chaque nouvelle version : seulement un message, ou des étapes comme une sauvegarde et la mise à jour elle-même."
+  ],
+  "Pause a rule, or copy it to your other servers": [
+   "Mettre une règle en pause ou la copier vers vos autres serveurs",
+   "Une règle en pause se réactive d'elle-même à la date que vous choisissez. Un clic copie une règle vers 50 de vos serveurs au plus."
+  ],
+  "Ready rules from the owner of the panel": [
+   "Des règles prêtes du propriétaire du panel",
+   "Le propriétaire les écrit une fois, pour tous les serveurs ou seulement pour certains eggs et nœuds, et voit combien utilisent chacune. Une règle prête modifiée ne change jamais rien d'elle-même : c'est une proposition."
+  ],
+  "Stop servers nobody uses": [
+   "Arrêter les serveurs que personne n'utilise",
+   "Les gens voient l'avertissement au-dessus de la console et peuvent garder leur serveur allumé."
+  ]
+ }
+}

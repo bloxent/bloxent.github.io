@@ -1,10 +1,10 @@
 {
  "title": "Pterodactyl Statusseite und Ankündigungen: News",
- "description": "Ankündigungen und Statusseite für Pterodactyl v2: Melde Neuigkeiten, geplante Wartung und Störungen, und zeig Gästen, ob deine Nodes antworten.",
+ "description": "Ankündigungen und Statusseite für Pterodactyl v2: Melde geplante Arbeiten und Störungen und zeig Gästen, welche Nodes, Websites und Spiele antworten.",
  "line": "Ankündigungen, geplante Wartung und eine Statusseite für Gäste",
  "problem": [
   "Eine Node ist ausgefallen, und alle stellen dieselbe Frage: Ist sie weg, oder liegt es an mir? Die Arbeiten heute Abend hattest du geplant und irgendwo angekündigt, aber wer nur das Panel öffnet, hat es nie gesehen.",
-  "News setzt eine ruhige Zeile an den Rand des Panels, für alle oder nur für die Server, um die es geht. Du schreibst Hinweise, geplante Arbeiten, Störungen mit Updates oder gute Nachrichten. Gäste bekommen eine Statusseite, wenn du sie einschaltest, mit den letzten 90 Tagen jeder Node, die du auswählst."
+  "News setzt eine ruhige Zeile an den Rand des Panels, für alle oder nur für die Server, um die es geht. Du schreibst Hinweise, geplante Arbeiten, Störungen mit Updates oder gute Nachrichten. Gäste bekommen eine Statusseite, wenn du sie einschaltest: Nodes, Websites, Ports und Gameserver, jeweils mit den letzten 90 Tagen."
  ],
  "qa": [
   [
@@ -12,31 +12,31 @@
    "Ja. Antwortet eine Node 5 Minuten lang nicht, schreibt es einen Entwurf oder veröffentlicht sofort eine Meldung, wenn du das willst. Ist die Node wieder da, beendet es die Meldung. Die Minuten kannst du ändern."
   ],
   [
+   "Was kann die Statusseite beobachten?",
+   "Deine Nodes und bis zu 100 andere Dinge: Websites, TCP-Ports, Minecraft-Server (Java und Bedrock) und Gameserver dieses Panels. Alle werden einmal pro Minute gefragt. Namen, Gruppen und Reihenfolge bestimmst du."
+  ],
+  [
    "Kann ich Wartung im Voraus ankündigen?",
-   "Ja. Geplante Arbeiten haben Anfang und Ende, werden einige Stunden oder Tage vorher angekündigt und können sich täglich, wöchentlich oder monatlich wiederholen."
+   "Ja. Geplante Arbeiten haben Anfang und Ende, werden einige Stunden oder Tage vorher mit einem Countdown angekündigt und können sich täglich, wöchentlich oder monatlich wiederholen."
   ],
   [
    "Können Leute ohne Konto die Statusseite sehen?",
-   "Ja, sobald du sie einschaltest. Sie liegt unter `/status` auf deinem Panel und zeigt nur die Nodes und Meldungen, die du dafür markiert hast. Es gibt auch einen Atom-Feed und JSON."
+   "Ja, sobald du sie einschaltest. Sie liegt unter `/status` auf deinem Panel und zeigt nur, was du dafür ausgewählt hast. Für deine eigene Website gibt es ein Abzeichen und einen kleinen Kasten, für Programme einen Atom-Feed und JSON."
   ],
   [
    "Kann es E-Mails verschicken?",
-   "Ja, bei Meldungen, für die du es einschaltest, an die Leute, die es betrifft, und so schnell, wie du es festlegst. Jeder kann diese E-Mails in seinem Konto abschalten."
-  ],
-  [
-   "Kann auch jemand anderes die Meldungen schreiben?",
-   "Ja. Du nennst Leute in den Einstellungen, und sie bekommen eine Seite zum Schreiben, ohne den restlichen Adminbereich. Sie schreiben für alle oder für Server, die ihnen gehören oder die sie mitbenutzen, und für deren Nodes und Eggs."
+   "Ja. Wo du es einschaltest, geht eine Meldung an die Leute, die es betrifft, und jeder kann diese E-Mails in seinem Konto abschalten. Wenn du es erlaubst, können Gäste auf der Statusseite E-Mails bestellen und sie über einen Link in jeder Mail wieder beenden."
   ]
  ],
  "limits": [
   "Die Statusseite liegt auf dem Panel. Ist das Panel selbst weg, ist es auch die Seite.",
-  "„Hat geantwortet“ heißt, dass das Panel die Node erreicht hat. Über einen einzelnen Gameserver darauf sagt es nichts.",
+  "„Hat geantwortet“ heißt, dass das Panel eine Antwort bekommen hat. Über den Weg vom Besucher dorthin sagt es nichts, und bei einer Node auch nichts über einen einzelnen Gameserver darauf.",
   "E-Mails gehen einmal pro Meldung hinaus, nicht für ihre Updates.",
-  "Wiederholungen gibt es täglich, wöchentlich oder monatlich. Einen „ersten Sonntag im Monat“ gibt es nicht.",
-  "Wer das Panel offen hat, sieht eine neue Meldung innerhalb von etwa zwei Minuten, nicht sofort.",
+  "Uhrzeiten auf der Statusseite stehen in der Zeitzone des Panels.",
+  "Wer das Panel offen hat, sieht eine neue Meldung innerhalb von etwa zwei Minuten oder wenn er zum Fenster zurückkehrt.",
   "Bei einer einzigen Node kann niemand sagen, ob die Node oder das Netz des Panels ausgefallen ist."
  ],
- "short": "Erzähle von Neuigkeiten, geplanten Arbeiten und Störungen dort, wo die Leute sowieso hinsehen, und zeig Gästen auf einer Statusseite, ob eine Node antwortet.",
+ "short": "Erzähle von Neuigkeiten, geplanten Arbeiten und Störungen dort, wo die Leute sowieso hinsehen, und zeig Gästen auf einer Statusseite, was antwortet: Nodes, Websites, Ports und Gameserver.",
  "features": {
   "Read what is going on": [
    "Lesen, was los ist",
@@ -60,7 +60,7 @@
   ],
   "Look at the status page": [
    "Die Statusseite ansehen",
-   "Gäste sehen, ob die ausgewählten Nodes antworten, die letzten 90 Tage, Störungen und geplante Arbeiten. Sie ist aus, bis der Betreiber sie einschaltet."
+   "Gäste sehen in Gruppen, ob antwortet, was du ausgewählt hast, dazu die letzten 90 Tage, Störungen und geplante Arbeiten. Sie ist aus, bis der Betreiber sie einschaltet."
   ],
   "See all notes": [
    "Alle Meldungen sehen",
@@ -80,7 +80,7 @@
   ],
   "Set up the status page": [
    "Die Statusseite einrichten",
-   "Wähle die Nodes, die Gäste sehen, und den Namen, den sie für jede lesen."
+   "Wähle, was Gäste sehen, dazu Name, Gruppe und Reihenfolge."
   ],
   "Change the settings": [
    "Die Einstellungen ändern",
@@ -89,6 +89,26 @@
   "Let others write": [
    "Andere schreiben lassen",
    "Leute, die der Betreiber nennt, bekommen eine eigene Seite zum Schreiben von Neuigkeiten."
+  ],
+  "Say it louder, rarely": [
+   "Selten einmal lauter werden",
+   "Ein Fenster oder ein Banner für das, was nicht warten kann. Jeder schließt es einmal und sieht es so nicht wieder."
+  ],
+  "Show it on your own website": [
+   "Auf der eigenen Website zeigen",
+   "Ein Abzeichen oder ein kleiner Kasten. Du kopierst den Code, wählst Sprache und Farben und bestimmst, welche Websites den Kasten zeigen dürfen."
+  ],
+  "Write to chosen people": [
+   "Ausgewählten Personen schreiben",
+   "Finde sie über Name oder E-Mail-Adresse. Nur sie lesen die Meldung."
+  ],
+  "Use a text again": [
+   "Einen Text wieder verwenden",
+   "Art, Texte in allen Sprachen, Link, Schlagwörter und Dauer der Arbeiten werden zusammen gespeichert."
+  ],
+  "Watch something else": [
+   "Noch etwas anderes beobachten",
+   "Eine Website, einen Port, einen Minecraft-Server oder einen Gameserver dieses Panels. „Jetzt ausprobieren“ fragt einmal und behält nichts."
   ]
  }
 }

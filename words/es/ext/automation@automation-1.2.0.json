@@ -1,0 +1,90 @@
+{
+ "title": "Automatizar Pterodactyl: reinicios, copias y caídas",
+ "description": "Reglas automáticas para Pterodactyl v2: reinicia con avisos, arranca tras una caída, haz copias, actualiza el juego y para servidores sin uso, sin cron.",
+ "line": "Reinicios programados, copias y reglas para caídas sin cron",
+ "problem": [
+  "Un reinicio nocturno necesita una línea de cron, y antes habría que avisar a los jugadores. Arrancar tras una caída, o parar cuando nadie juega, ni siquiera depende del reloj. Así que alguien se queda ahí y lo hace a mano.",
+  "En Automation una regla se lee de arriba abajo: cuándo pasa, una condición si quieres, y luego un paso tras otro. La montas eligiendo, o tomas una ya preparada. Una prueba enseña qué pasaría ahora sin hacerlo, y un historial dice qué salió mal."
+ ],
+ "qa": [
+  [
+   "¿Cómo reinicio mi servidor cada noche con un aviso?",
+   "Toma la regla que ya está preparada. Primero va el aviso: una regla a las 04:00 que avisa durante diez minutos reinicia a las 04:10, y la frase de la regla lo dice."
+  ],
+  [
+   "¿Puede arrancar el servidor de nuevo tras una caída?",
+   "Sí. Una regla preparada lo hace y te avisa, como mucho tres veces por hora. Una caída se deduce en dos o tres minutos, y a menudo el propio nodo arranca el servidor antes."
+  ],
+  [
+   "¿Puede actualizar el juego por sí sola?",
+   "Se da cuenta de la actualización: una compilación más nueva en los juegos de Steam, o una versión nueva de Minecraft con la extensión Versions, que también la instala. Muchos eggs de Steam descargan la más reciente al reiniciar. Una regla empieza una vez por versión y puede hacer antes una copia de seguridad, o solo avisarte."
+  ],
+  [
+   "¿Puede parar servidores que nadie usa?",
+   "Sí, lo prepara el dueño del panel. Un servidor cuenta como sin uso mientras su procesador y su red sigan bajos durante el tiempo que elijas. Primero se avisa a la gente, que puede mantener el suyo encendido. Con «Solo observar» no se para nada, y ves lo que se habría ahorrado."
+  ],
+  [
+   "¿Puedo pasar aquí mis programaciones del panel?",
+   "Sí, como reglas. Las programaciones se quedan como están, y la página del panel funciona como antes."
+  ]
+ ],
+ "limits": [
+  "Se probaron ejecuciones completas en un panel y un nodo reales, pero con un servidor que solo finge ser el juego.",
+  "Cuánta gente está en línea se sabe en los servidores de Minecraft Java. Para otros juegos hace falta la extensión Players.",
+  "De la consola se leen las últimas 100 líneas tres veces por minuto. Cuando se escribe más que eso, algunas líneas no se ven, y la página lo dice.",
+  "Los archivos viejos se borran para siempre, salvo que la extensión Trash esté ahí para guardarlos.",
+  "Una regla solo puede hacer lo que tiene permitido en este servidor la persona que la guardó o la activó por última vez.",
+  "Una regla tiene hasta 50 pasos, y de entrada un servidor puede tener 20 reglas."
+ ],
+ "short": "Cuando pase esto, haz aquello: reglas para un servidor que se montan eligiendo.",
+ "features": {
+  "Take a ready rule": [
+   "Toma una regla preparada",
+   "Un servidor sin reglas ofrece algunas ya hechas. Usa una tal cual o cámbiala antes. El editor muestra la regla como una lista, encima de las opciones que la forman."
+  ],
+  "Make your own rule": [
+   "Crea tu propia regla",
+   "Elige cuándo pasa, una condición si quieres, y luego los pasos."
+  ],
+  "Try it before it counts": [
+   "Pruébala antes de que cuente",
+   "«Probar» enseña qué pasaría ahora, sin hacerlo. «Ejecutar ahora» lo hace, después de una pregunta."
+  ],
+  "See what happened": [
+   "Mira qué ha pasado",
+   "Cada regla lleva un historial: cuándo, por qué y cuánto tardó."
+  ],
+  "Set the limits for the panel": [
+   "Pon los límites del panel",
+   "Cuántas reglas puede tener un servidor, qué pueden hacer y cuánto tiempo se guarda su historial."
+  ],
+  "Two ways through one rule": [
+   "Dos caminos en una regla",
+   "«Si» y «Si no» tienen cada uno sus pasos, y «Esperar hasta» detiene la regla hasta que algo se cumpla. La lista encima de las opciones la muestra tal como se ejecutará."
+  ],
+  "Put the steps in order": [
+   "Pon los pasos en orden",
+   "Toma un paso por su asa y arrástralo a su sitio, también dentro de «Si» y fuera de él. Con el teclado, las flechas hacen lo mismo."
+  ],
+  "Files and web requests": [
+   "Archivos y peticiones web",
+   "Hay pasos que escriben, copian, mueven y renombran archivos, y que llaman a una dirección con el contenido y las cabeceras que quieras."
+  ],
+  "When the game has an update": [
+   "Cuando el juego tiene una actualización",
+   "Una vez por cada versión nueva: solo un mensaje, o pasos como una copia de seguridad y la propia actualización."
+  ],
+  "Pause a rule, or copy it to your other servers": [
+   "Pausa una regla o cópiala a tus otros servidores",
+   "Una regla en pausa se vuelve a activar sola en la fecha que elijas. Con un clic copias una regla a un máximo de 50 de tus servidores."
+  ],
+  "Ready rules from the owner of the panel": [
+   "Reglas listas del dueño del panel",
+   "El dueño las escribe una vez, para todos los servidores o solo para algunos eggs y nodos, y ve cuántos usan cada una. Una regla lista modificada nunca cambia nada por sí sola: es una oferta."
+  ],
+  "Stop servers nobody uses": [
+   "Para los servidores que nadie usa",
+   "La gente ve el aviso encima de la consola y puede mantener su servidor encendido."
+  ]
+ }
+}

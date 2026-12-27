@@ -1,11 +1,11 @@
 {
- "short": "Informez les gens des nouveautés, des travaux prévus et des problèmes là où ils regardent de toute façon, et montrez aux visiteurs sur une page de statut si un nœud répond.",
+ "short": "Informez les gens des nouveautés, des travaux prévus et des problèmes là où ils regardent de toute façon, et montrez aux visiteurs sur une page de statut ce qui répond : nœuds, sites web, ports et serveurs de jeu.",
  "title": "Page de statut et annonces pour Pterodactyl : News",
- "description": "Annonces et page de statut pour Pterodactyl v2 : informez des nouveautés, des maintenances prévues et des pannes, et montrez aux visiteurs si vos nœuds répondent.",
+ "description": "Annonces et page de statut pour Pterodactyl v2 : prévenez des travaux et des pannes, et montrez aux visiteurs quels nœuds, sites et jeux répondent.",
  "line": "Annonces, maintenances prévues et page de statut pour visiteurs",
  "problem": [
   "Un nœud est en panne et tout le monde pose la même question : c'est en panne, ou c'est moi ? Vous aviez prévu les travaux pour ce soir et l'aviez dit quelque part, mais ceux qui n'ouvrent que le panel ne l'ont jamais vu.",
-  "News met une ligne discrète au bord du panel, pour tout le monde ou seulement pour les serveurs concernés. Vous écrivez des informations, des travaux prévus, des problèmes avec leur suivi ou de bonnes nouvelles. Les visiteurs ont une page de statut si vous l'activez, avec les 90 derniers jours de chaque nœud que vous choisissez."
+  "News met une ligne discrète au bord du panel, pour tout le monde ou seulement pour les serveurs concernés. Vous écrivez des informations, des travaux prévus, des problèmes avec leur suivi ou de bonnes nouvelles. Les visiteurs ont une page de statut si vous l'activez : nœuds, sites web, ports et serveurs de jeu, chacun avec ses 90 derniers jours."
  ],
  "qa": [
   [
@@ -13,28 +13,28 @@
    "Oui. Quand un nœud ne répond pas pendant 5 minutes, l'extension écrit un brouillon, ou publie tout de suite une annonce si vous le voulez. Elle la termine quand le nœud est de retour. Vous pouvez changer le nombre de minutes."
   ],
   [
+   "Que peut surveiller la page de statut ?",
+   "Vos nœuds et jusqu'à 100 autres choses : des sites web, des ports TCP, des serveurs Minecraft Java et Bedrock, et des serveurs de jeu de ce panel. Tous sont interrogés une fois par minute. Vous choisissez les noms, les groupes et l'ordre."
+  ],
+  [
    "Puis-je annoncer une maintenance à l'avance ?",
-   "Oui. Des travaux prévus ont un début et une fin, sont annoncés quelques heures ou jours avant, et peuvent se répéter chaque jour, semaine ou mois."
+   "Oui. Des travaux prévus ont un début et une fin, sont annoncés quelques heures ou jours avant avec un compte à rebours, et peuvent se répéter chaque jour, semaine ou mois."
   ],
   [
    "Peut-on voir la page de statut sans compte ?",
-   "Oui, dès que vous l'activez. Elle se trouve à `/status` sur votre panel et ne montre que les nœuds et les annonces que vous avez choisis pour elle. Il y a aussi un flux Atom et du JSON."
+   "Oui, dès que vous l'activez. Elle se trouve à `/status` sur votre panel et ne montre que ce que vous avez choisi pour elle. Pour votre propre site, il y a un badge et un petit encadré, pour les programmes un flux Atom et du JSON."
   ],
   [
    "Peut-elle envoyer des e-mails ?",
-   "Oui, pour les annonces où vous l'activez, aux personnes concernées et au rythme que vous choisissez. Chacun peut désactiver ces e-mails dans son compte."
-  ],
-  [
-   "Quelqu'un d'autre peut-il écrire les annonces ?",
-   "Oui. Vous désignez des personnes dans les réglages, et elles ont une page pour écrire des annonces sans le reste de l'administration. Elles écrivent pour tout le monde ou pour les serveurs qu'elles possèdent ou partagent, et pour les nœuds et eggs de ceux-ci."
+   "Oui. Là où vous l'activez, l'annonce part aux personnes concernées, et chacun peut désactiver ces e-mails dans son compte. Si vous le permettez, les visiteurs peuvent demander des e-mails sur la page de statut et les arrêter avec un lien présent dans chacun."
   ]
  ],
  "limits": [
   "La page de statut se trouve sur le panel. Quand le panel lui-même est en panne, elle l'est aussi.",
-  "« A répondu » veut dire que le panel a atteint le nœud. Cela ne dit rien d'un serveur de jeu précis sur ce nœud.",
+  "« A répondu » veut dire que le panel a reçu une réponse. Cela ne dit rien du chemin depuis un visiteur ni, pour un nœud, d'un serveur de jeu précis.",
   "Les e-mails partent une fois par annonce, pas pour ses mises à jour.",
-  "Les répétitions sont chaque jour, semaine ou mois. Il n'y a pas de « premier dimanche du mois ».",
-  "Une personne qui a le panel ouvert voit une nouvelle annonce en deux minutes environ, pas tout de suite.",
+  "Les heures de la page de statut sont dans le fuseau horaire du panel.",
+  "Une personne qui a le panel ouvert voit une nouvelle annonce en deux minutes environ, ou quand elle revient à la fenêtre.",
   "Avec un seul nœud, personne ne peut dire si c'est le nœud ou le réseau du panel qui est en panne."
  ],
  "features": {
@@ -60,7 +60,7 @@
   ],
   "Look at the status page": [
    "Regarder la page de statut",
-   "Les visiteurs voient si les nœuds choisis répondent, les 90 derniers jours, les problèmes et les travaux prévus. Elle est désactivée jusqu'à ce que le propriétaire l'active."
+   "Les visiteurs voient, par groupes, si ce que vous avez choisi répond, les 90 derniers jours, les problèmes et les travaux prévus. Elle est désactivée jusqu'à ce que le propriétaire l'active."
   ],
   "See all notes": [
    "Voir toutes les annonces",
@@ -80,7 +80,7 @@
   ],
   "Set up the status page": [
    "Configurer la page de statut",
-   "Choisissez les nœuds que les visiteurs voient et le nom qu'ils lisent pour chacun."
+   "Choisissez ce que voient les visiteurs, avec le nom, le groupe et l'ordre."
   ],
   "Change the settings": [
    "Changer les réglages",
@@ -89,6 +89,26 @@
   "Let others write": [
    "Laisser d'autres personnes écrire",
    "Les personnes désignées par le propriétaire ont la page « Rédiger des actualités »."
+  ],
+  "Say it louder, rarely": [
+   "Le dire plus fort, rarement",
+   "Une fenêtre ou un bandeau pour ce qui ne peut pas attendre. Chacun le ferme une fois et ne le revoit plus sous cette forme."
+  ],
+  "Show it on your own website": [
+   "La montrer sur votre propre site",
+   "Un badge ou un petit encadré. Vous copiez le code, choisissez la langue et les couleurs, et dites quels sites peuvent afficher l'encadré."
+  ],
+  "Write to chosen people": [
+   "Écrire à des personnes choisies",
+   "Trouvez-les par leur nom ou leur adresse e-mail. Elles seules lisent l'annonce."
+  ],
+  "Use a text again": [
+   "Réutiliser un texte",
+   "Le type, les textes dans toutes les langues, le lien, les étiquettes et la durée des travaux sont enregistrés ensemble."
+  ],
+  "Watch something else": [
+   "Surveiller autre chose",
+   "Un site web, un port, un serveur Minecraft ou un serveur de jeu de ce panel. « Essayer maintenant » interroge une fois et ne garde rien."
   ]
  }
 }
