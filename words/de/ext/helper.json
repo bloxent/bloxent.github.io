@@ -21,7 +21,7 @@
   ],
   [
    "Kann ich begrenzen, wie viel gefragt wird?",
-   "Ja. Voreingestellt sind es 30 Fragen am Tag pro Person, 60 pro Server und 300 für das Panel, dazu 3.000 im Monat. Was eine Frage kostet, steht im Konto bei deinem Dienst, also setze auch dort eine Grenze."
+   "Ja. Am Anfang sind es 30 Fragen am Tag für jede Person, 60 für jeden Server und 300 für das Panel, und 3000 im Monat. Trägst du die Preise deines Dienstes ein, siehst du, was es kostet, und kannst eine Grenze pro Person und Tag setzen. Das ist eine Schätzung, also setz auch bei deinem Dienst eine Grenze."
   ],
   [
    "Kann ihn ein Text in einem Log austricksen?",
@@ -48,11 +48,23 @@
   ],
   "Press, or undo": [
    "Klicken oder rückgängig machen",
-   "Eine Änderung zeigt die Zeile vorher und nachher. Sie passiert nur, wenn du klickst, und eine Änderung an einer Datei lässt sich rückgängig machen."
+   "Eine Änderung zeigt die Zeilen vorher und nachher mit den Zeilen darum herum und markiert die Stelle, die anders wird. Sie passiert nur, wenn du klickst, und eine Änderung an einer Datei lässt sich rückgängig machen. Hat jemand die Datei inzwischen geändert, sagt er es und lässt sie in Ruhe."
   ],
   "Connect a service, as the owner of the panel": [
    "Als Betreiber des Panels einen Dienst verbinden",
    "Anthropic, ein Dienst mit dem OpenAI-Format oder Ollama auf einer eigenen Maschine. Leg fest, was er sehen und tun darf."
+  ],
+  "Start from what Logs found": [
+   "Bei dem anfangen, was Logs gefunden hat",
+   "Mit Logs 1.1 oder neuer bringt dich „Den Helfer dazu fragen“ neben einem Problem hierher, und das Problem steht schon in deiner Frage. Du musst es nicht erklären."
+  ],
+  "See what was sent": [
+   "Sehen, was gesendet wurde",
+   "Bei jeder Antwort steht „Was gesendet wurde“: die Regeln für das Modell, deine Frage mit dem Zustand des Servers und alles, was es angesehen hat, so wie der Dienst es bekam. „Ansehen, was gesendet wird“ zeigt dasselbe vor der Frage."
+  ],
+  "Know what it costs, as the owner of the panel": [
+   "Als Besitzer des Panels wissen, was es kostet",
+   "Trag die Preise deines Dienstes ein und sieh heute, diesen Monat und jede Person. Begrenze, was eine Person am Tag verbrauchen darf."
   ]
  }
 }

@@ -53,6 +53,10 @@
   "Look back": [
    "Mira atrás",
    "Quién hizo qué, cuándo y qué resultó."
+  ],
+  "End dates": [
+   "Fechas de fin",
+   "Pon a los servidores un día en que terminan: correos antes, días de gracia y después la suspensión, y al renovarlos vuelven. Otra imagen muestra un comando para muchos servidores y qué pasó en cada uno."
   ]
  }
 }

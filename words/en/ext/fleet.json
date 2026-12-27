@@ -35,5 +35,11 @@
   "A transfer that broke off can leave part of the files on the new node. The plan warns you before a later move there.",
   "The queue and the scheduler of the panel have to run, and the database has to be MySQL or MariaDB.",
   "Its tests run against pretended nodes. Begin with one small server before you move many."
- ]
+ ],
+ "features": {
+  "End dates": [
+   "End dates",
+   "Give servers a day they end: letters before it, days of grace, then suspension, and renewing brings them back. Another picture shows one command to many servers, with what came of it on each."
+  ]
+ }
 }

@@ -24,8 +24,8 @@
    "Yes. Paste an https link, look at name and size, and choose the folder. The node loads the file, not your computer. The host has to say how large the file is."
   ],
   [
-   "Does it warn me about mistakes in YAML or JSON?",
-   "Yes. JSON, YAML and `.properties` are checked while you type and before saving, with the line of the mistake. You can save anyway."
+   "Can I upload large files that break off half way?",
+   "Yes. An upload goes in pieces and goes on after a break, a reload or another day. At first you have 48 hours to come back. While the pieces are put together, the server needs room for twice the file."
   ]
  ],
  "limits": [

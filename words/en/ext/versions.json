@@ -9,7 +9,7 @@
  "qa": [
   [
    "Which server software can I choose?",
-   "Paper, Purpur, Folia, Vanilla, Fabric, Mohist, Velocity and Waterfall. Quilt, NeoForge and Forge work through an egg with their installer, if the owner of the panel has allowed the move to it."
+   "Paper, Purpur, Folia, Vanilla, Fabric, Mohist, Velocity, Waterfall and the Bedrock Dedicated Server. Quilt, NeoForge and Forge work through an egg with their installer, if the owner of the panel has allowed the move to it."
   ],
   [
    "Can I go back to the old version?",
@@ -30,10 +30,10 @@
  ],
  "limits": [
   "Worlds do not go back to an older version with the software, except where the world was moved to another layout and the old one kept. For the others, restore the backup.",
-  "Bedrock and Geyser are not included.",
+  "For Bedrock the list has only the newest release and the preview. For an older one you enter its number. Geyser, for Bedrock players on a Java server, is set up by the extension Market.",
   "Quilt, NeoForge and Forge need an egg with their installer. That egg's own script decides what happens to other files.",
   "Old files lie in the folder `.versions` of the server and count towards its disk space.",
   "The page cannot tell Paper from Purpur when the file is older than Minecraft 1.18. It says Paper.",
-  "If remote downloads are switched off on a node, only Fabric can be fetched there."
+  "If remote downloads are switched off on a node, only Fabric and Bedrock can be fetched there."
  ]
 }

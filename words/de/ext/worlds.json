@@ -9,7 +9,7 @@
  "qa": [
   [
    "Wie lade ich eine Welt auf meinen Server?",
-   "Wähle eine `.zip` oder `.tar.gz` oder ein Archiv, das schon auf dem Server liegt. Es wird vor dem Entpacken geprüft, und die Welt wird gefunden, egal in welchem Ordner des Archivs sie liegt."
+   "Wähle eine `.zip` oder `.tar.gz` oder ein Archiv, das schon auf dem Server liegt, oder füge einen Link zu einem Archiv ein. Es wird vor dem Entpacken geprüft, und die Welt wird gefunden, egal in welchem Ordner des Archivs sie liegt."
   ],
   [
    "Kann ich nur den Nether oder das Ende zurücksetzen?",
@@ -113,6 +113,10 @@
   "Set the limits for your panel": [
    "Die Grenzen für dein Panel festlegen",
    "Unter Admin, Extensions, Worlds: Größe der Archive, wie lange etwas aufgehoben wird und die Karte."
+  ],
+  "World from a link": [
+   "Eine Welt per Link",
+   "Füge beim Hochladen einer Welt die Adresse des Archivs selbst ein. Das Panel lädt es und schickt es weiter an den Server, ohne eine Kopie zu behalten. Du siehst, wie viel angekommen ist, und „Abbrechen“ nimmt es wieder weg. Sind mehrere Welten im Archiv, wartet es auf deine Wahl. Nur öffentliche Adressen werden gefragt, und der andere Server muss sagen, wie groß die Datei ist."
   ]
  }
 }

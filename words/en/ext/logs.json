@@ -4,7 +4,7 @@
  "line": "Server logs and crash reports explained, ready to share",
  "problem": [
   "The server is off and the reason stands somewhere in a log of thousands of lines, perhaps in a packed file from yesterday. And when you ask somebody for help, you paste the log somewhere with addresses and passwords still in it.",
-  "Logs finds all logs and crash reports of a server and lists them by day. 75 rules know the usual problems and say what to do, with the line that proves it. When you share a log, addresses and known kinds of secrets are taken out first, and you see what others will see."
+  "Logs finds all logs and crash reports of a server and lists them by day. 138 rules know the usual problems and say what to do, with the line that proves it. Some of them you can repair with a press. When you share a log, addresses and known kinds of secrets are taken out first, and you see what others will see."
  ],
  "qa": [
   [
@@ -34,5 +34,11 @@
   "In large files, known problems are looked for in the first 512 KB and the last 2 MB.",
   "A shared log holds at most the last 2 MB.",
   "For the end of a large log the node has to send all of it to the panel, so new lines of files above 32 MB come every 15 seconds or more seldom."
- ]
+ ],
+ "features": {
+  "Repair it": [
+   "Repair it",
+   "The button is there only where the repair is certain and you may do the same by hand in the panel. First you see exactly what will change, and afterwards you can take it back. For everything else there is advice only."
+  ]
+ }
 }

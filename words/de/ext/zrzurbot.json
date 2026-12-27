@@ -35,7 +35,7 @@
  "limits": [
   "Wer das Chat-Konto von jemandem übernimmt, kann über den Bot tun, was diese Person darf. Beschränke Aktionen, Kanäle und Rollen auf das, was du brauchst.",
   "Eine Karte in einem Kanal zeigt Zustand, Auslastung und Spieler jedem, der den Kanal lesen kann, egal welche Rechte er im Panel hat.",
-  "Es gibt einen Bot des Panels mit einem Chatserver und je Gameserver einen Bot mit einem Chatserver.",
+  "Jeder Bot arbeitet in einem Chatserver. Das Panel kann neben dem ersten bis zu 20 weitere haben, und jeder Gameserver kann einen eigenen haben.",
   "Die Spielerliste funktioniert bei Servern von Minecraft Java, die das Panel über ihre Hauptadresse erreicht.",
   "Knöpfe unter einer privaten Nachricht funktionieren 15 Minuten lang. Danach benutze den Befehl noch einmal.",
   "Nach Start, Stopp oder Neustart folgt die Nachricht dem Server etwa zehn Sekunden lang. Bei langsameren Servern drücke auf Aktualisieren."
@@ -56,11 +56,7 @@
   ],
   "Choose your notices": [
    "Deine Benachrichtigungen wählen",
-   "Ein verbundenes Konto wählt, was über Zrzur und was per E-Mail kommt."
-  ],
-  "Allow commands and set limits": [
-   "Befehle erlauben und Grenzen setzen",
-   "Jeder Befehl lässt sich auf Rollen und Kanäle beschränken."
+   "Jeder wählt, was über Zrzur und was per E-Mail kommt. Jede Gruppe öffnet sich mit einem Klick."
   ],
   "Let the bot tell what happens": [
    "Den Bot melden lassen, was passiert",
@@ -73,10 +69,6 @@
   "Say where and how": [
    "Sagen, wo und wie",
    "Kanal, Erwähnung, Ruhezeiten, deine eigenen Worte und eine Vorschau."
-  ],
-  "Keep live cards in channels": [
-   "Live-Karten in Kanälen pflegen",
-   ""
   ],
   "Add a card": [
    "Eine Karte hinzufügen",
@@ -93,6 +85,30 @@
   "Give one server its own bot": [
    "Einem Server einen eigenen Bot geben",
    "Die Seite Zrzur Bot eines Servers sagt, wofür sie da ist, und beginnt mit dem Token. Danach sieht der Besitzer, dass der Bot online ist, wer ihn benutzen darf und was er von selbst meldet."
+  ],
+  "Look after several bots": [
+   "Sich um mehrere Bots kümmern",
+   "Jeder hat seinen eigenen Chatserver und seine eigene Sprache. Die erste Nachricht mit Knöpfen entsteht gleich auf der ersten Seite."
+  ],
+  "Set up the commands": [
+   "Die Befehle einrichten",
+   "Schalte jeden ein oder aus und sieh, wer ihn wo benutzen darf."
+  ],
+  "See who may do what where": [
+   "Sehen, wer was wo darf",
+   "Kanäle gegen Befehle. Wähle Rollen oder eine Person, und die Tabelle zeigt, was geht und warum etwas nicht geht. Ein Klick auf ein Feld öffnet oder schließt einen Befehl in diesem Kanal."
+  ],
+  "Write a message with buttons": [
+   "Eine Nachricht mit Knöpfen schreiben",
+   "Ein Titel, ein Text, ein Bild und bis zu zehn Knöpfe. Beim Schreiben siehst du, wie sie aussehen wird."
+  ],
+  "Keep messages and live cards in channels": [
+   "Nachrichten und Live-Karten in Kanälen pflegen",
+   "Nachrichten mit Knöpfen und Live-Karten, die zeigen, wie es den Servern geht, in den Kanälen, die du wählst."
+  ],
+  "Give it your own words": [
+   "Ihm deine eigenen Worte geben",
+   "Jeder Satz, Knopf und Titel im Chat lässt sich ändern, für jede Sprache und jeden Bot. Ein Klick bringt das Original zurück."
   ]
  }
 }

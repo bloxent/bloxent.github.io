@@ -5,7 +5,7 @@
  "line": "Logs et rapports de crash expliqués, prêts à partager",
  "problem": [
   "Le serveur est éteint et la raison se trouve quelque part dans un journal de milliers de lignes, peut-être dans un fichier compressé d'hier. Et quand vous demandez de l'aide, vous collez le journal quelque part avec les adresses et les mots de passe encore dedans.",
-  "Logs trouve tous les journaux et rapports de crash d'un serveur et les liste par jour. 75 règles connaissent les problèmes habituels et disent quoi faire, avec la ligne qui le prouve. Quand vous partagez un journal, les adresses et les types de secrets connus sont d'abord retirés, et vous voyez ce que les autres verront."
+  "Logs trouve tous les journaux et rapports de crash d'un serveur et les liste par jour. 138 règles connaissent les problèmes habituels et disent quoi faire, avec la ligne qui le prouve. Certains se réparent en un clic. Quand vous partagez un journal, les adresses et les types de secrets connus sont d'abord retirés, et vous voyez ce que les autres verront."
  ],
  "qa": [
   [
@@ -39,7 +39,7 @@
  "features": {
   "See why the server does not run": [
    "Voir pourquoi le serveur ne tourne pas",
-   "La page regarde le journal le plus récent et dit ce qui ne va pas, quoi faire et quelle ligne le prouve. Un serveur éteint à cause d'un tel problème le dit aussi sur sa page de console."
+   "La page regarde le journal le plus récent et dit ce qui ne va pas, quoi faire et quelle ligne le prouve."
   ],
   "Read every log": [
    "Lire tous les journaux",
@@ -68,6 +68,26 @@
   "Set it up for the panel": [
    "Configurer l'extension pour le panel",
    "Le propriétaire peut ajouter des emplacements de journaux, fixer la taille maximale d'un fichier, écrire ses propres règles et désactiver les liens."
+  ],
+  "Know how the server is": [
+   "Savoir comment va le serveur",
+   "Une phrase, et derrière elle ce sur quoi elle repose : quel journal, combien d'erreurs, un rapport de crash, comment le programme s'est terminé. Ce qui n'a pas pu être vu est dit aussi."
+  ],
+  "Repair it": [
+   "Réparer",
+   "Le bouton n'apparaît que là où la réparation est sûre et où vous avez le droit de faire la même chose à la main dans le panel. Vous voyez d'abord exactement ce qui va changer, et vous pouvez l'annuler ensuite. Pour tout le reste, il n'y a qu'un conseil."
+  ],
+  "See the reason above the console": [
+   "Voir la raison au-dessus de la console",
+   "Dès qu'un problème connu s'écrit dans la console, sa raison s'affiche au-dessus."
+  ],
+  "Check any other log": [
+   "Vérifier un autre journal",
+   "Collez un journal, ou choisissez un fichier sur votre ordinateur (`.gz` aussi) ou sur le serveur, jusqu'à 4 Mo s'il est collé. Rien n'en est gardé."
+  ],
+  "Nothing is forgotten at mclo.gs": [
+   "Rien n'est oublié chez mclo.gs",
+   "Là où l'envoi à mclo.gs est activé, les administrateurs voient chaque journal dont le partage est fini ici mais qui n'est pas encore supprimé là-bas, pour tous les serveurs, même supprimés, avec la raison et un moyen de réessayer."
   ]
  }
 }

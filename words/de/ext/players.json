@@ -17,7 +17,7 @@
   ],
   [
    "Kann ich sehen, was ein Minecraft-Spieler bei sich hat?",
-   "Ja, bei Java: was er trägt, dabeihat und in der Endertruhe aufbewahrt, mit Verzauberungen und dem Inhalt von Kisten. Du kannst Gegenstände geben oder das Inventar leeren, aber nicht umräumen."
+   "Ja, bei Java: was jemand trägt, dabeihat und in der Endertruhe aufhebt, mit Verzauberungen und dem Inhalt von Kisten. Solange jemand online ist, kannst du auch etwas wegnehmen, die Anzahl ändern oder etwas auf einen leeren Platz legen."
   ],
   [
    "Kann ein Ban von selbst enden?",
@@ -31,12 +31,12 @@
  "limits": [
   "Keines der 19 anderen Spiele wurde mit einem echten Server ausprobiert. Sie sind nach Dokumenten gebaut und mit nachgestellten Servern ausprobiert, die wie dokumentiert antworten.",
   "Bedrock-Server zeigen die Allowlist, Operatoren und wer online ist, aber kein Leben, keine Gegenstände, keine Statistik und keine Tage.",
-  "Leben, Ort und Gegenstände kommen aus der Datei, die der Server ab und zu speichert. Bei jemandem, der online ist, können sie also ein paar Minuten alt sein.",
+  "Das Inventar von jemandem, der nicht online ist, kann man ansehen, aber nicht ändern. Leben, Ort und Gegenstände kommen dann aus der Datei, die der Server zuletzt gespeichert hat. Vor Minecraft 1.13 gilt das für alle.",
   "Die letzten Besuche und die Tagesansicht kommen aus den Logs. Löscht der Server seine Logs, sind sie auch hier weg.",
   "Antwortet der Server auf einen Befehl nichts, kann die Seite nur sagen, dass er gesendet wurde.",
   "RCON, BattlEye, die Liste von FiveM und die REST-Schnittstelle von TShock sind nicht verschlüsselt. Lass Panel und Node in Netzen, denen du vertraust."
  ],
- "short": "Sieh und betreue die Leute auf einem Gameserver: wer online ist, Kick und Ban, Notizen und Verlauf. Minecraft und 19 weitere Spiele.",
+ "short": "Spielerverwaltung für Minecraft: wer online ist, Kick, Ban, Teleport, Blick ins Inventar, Leben und Statistik. Dazu 19 weitere Spiele.",
  "features": {
   "See who is on and who was there": [
    "Sehen, wer online ist und wer da war",
@@ -85,6 +85,22 @@
   "Settings for the owner": [
    "Einstellungen für den Betreiber",
    "Der Betreiber des Panels entscheidet, was das Panel abfragt und welche Rechte zählen."
+  ],
+  "Teleport to a place": [
+   "An einen Ort teleportieren",
+   "Wähle eine der Welten, die der Server wirklich hat. Der jetzige Ort ist schon eingetragen, und Zahlen außerhalb der Welt werden abgelehnt, bevor etwas gesendet wird."
+  ],
+  "See and change the inventory": [
+   "Das Inventar ansehen und ändern",
+   "Zeig auf einen Platz oder geh mit den Pfeiltasten hin, um zu lesen, was darin liegt. Klick darauf, um es wegzunehmen, die Anzahl zu ändern oder etwas hineinzulegen."
+  ],
+  "Give and take experience": [
+   "Erfahrung geben und nehmen",
+   "Level oder Punkte, zum Geben oder zum Nehmen."
+  ],
+  "Read the statistics": [
+   "Die Statistik lesen",
+   "Die ersten jeder Liste, und alle mit einer Suche."
   ]
  }
 }

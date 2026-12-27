@@ -1,5 +1,5 @@
 {
- "short": "Wipes planifiés ou immédiats, plugins, réglages, joueurs et actions rapides pour les serveurs Rust.",
+ "short": "Le poste de commande d'un serveur Rust : wipes, mises à jour, joueurs, plugins, chiffres et réglages.",
  "title": "Gérer un serveur Rust sur Pterodactyl : wipes et plugins",
  "description": "Planifiez les wipes Rust dans Pterodactyl v2, même le jour du wipe forcé. Plugins Oxide et Carbon, groupes de permissions, réglages, joueurs et retour en arrière.",
  "line": "Wipes, plugins, réglages et joueurs Rust sur une page",
@@ -32,7 +32,7 @@
  "limits": [
   "Des wipes complets ont été testés sur un vrai panel et un vrai nœud, mais avec un serveur qui fait seulement semblant d'être le jeu.",
   "Quels fichiers vont avec quel wipe n'est écrit officiellement nulle part. Là où les guides que nous avons comparés diffèrent, rien n'est coché pour vous et la page dit pourquoi.",
-  "Il n'y a pas de bouton pour un airdrop : nous n'avons pas pu confirmer que la commande fonctionne depuis la console.",
+  "Voir ce que portent les joueurs et où ils sont, les soigner et les téléporter demande notre petit plugin d'aide pour Oxide ou Carbon. Il ne s'installe que quand vous cliquez sur le bouton.",
   "Pour bannir quelqu'un, le serveur doit tourner. Lever un bannissement marche aussi quand il est éteint.",
   "Si le panel a été absent plus d'une heure au moment prévu par un plan, ce wipe est sauté, pas fait en retard."
  ],
@@ -73,9 +73,25 @@
    "Changer les réglages du jeu",
    "Chaque réglage a une phrase, la valeur habituelle et un moyen d'y revenir."
   ],
-  "Look after people": [
-   "S'occuper des joueurs",
-   "Voyez qui est en ligne, excluez, bannissez, et donnez les rôles de propriétaire et de modérateur."
+  "See how the server is": [
+   "Voir comment va le serveur",
+   "Ce qui tourne, qui joue, à quelle vitesse et ce qui ne va pas en ce moment : tout est en haut de chaque onglet. En dessous : le dernier jour, des semaines ou des mois."
+  ],
+  "Everybody who played": [
+   "Tous ceux qui ont joué",
+   "Les joueurs en ligne et tous ceux qui sont connus, avec une recherche. Propriétaires, modérateurs et bannis sont sur la même page."
+  ],
+  "A page for each person": [
+   "Une page pour chaque joueur",
+   "Santé, nourriture, eau, position sur la carte, temps de jeu, et ce qu'il porte, case par case. D'ici, vous pouvez soigner, nourrir, téléporter, écrire, rendre muet ou bannir."
+  ],
+  "Give an item": [
+   "Donner un objet",
+   "Cherchez par nom et choisissez combien. Les objets ont nos propres dessins, un pour chaque sorte."
+  ],
+  "Stay up to date": [
+   "Rester à jour",
+   "Voyez quand le jeu, Oxide ou Carbon a une nouvelle version, et redémarrez pour l'installer avec des messages avant, à la main ou automatiquement."
   ]
  }
 }

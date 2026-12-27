@@ -21,7 +21,7 @@
   ],
   [
    "¿Puedo limitar cuánto pregunta la gente?",
-   "Sí. De entrada son 30 preguntas al día por persona, 60 por servidor y 300 para el panel, y 3000 al mes. Lo que cuesta una pregunta aparece en la cuenta de tu servicio, así que pon un límite allí también."
+   "Sí. De entrada son 30 preguntas al día por persona, 60 por servidor y 300 para el panel, y 3000 al mes. Si escribes los precios de tu servicio, ves lo que cuesta y puedes poner un límite por persona y día. Es una estimación, así que pon también un límite en tu servicio."
   ],
   [
    "¿Puede engañarlo un texto en un log?",
@@ -48,11 +48,23 @@
   ],
   "Press, or undo": [
    "Pulsa, o deshaz",
-   "Un cambio muestra la línea antes y después. Solo se hace cuando pulsas, y un cambio en un archivo se puede deshacer."
+   "Un cambio muestra las líneas antes y después, con las de alrededor, y marca la parte que será distinta. Solo se hace cuando pulsas, y un cambio en un archivo se puede deshacer. Si alguien cambió el archivo entretanto, lo dice y no lo toca."
   ],
   "Connect a service, as the owner of the panel": [
    "Conecta un servicio, como dueño del panel",
    "Anthropic, un servicio con el formato de OpenAI, u Ollama en una máquina tuya. Decide qué puede ver y hacer."
+  ],
+  "Start from what Logs found": [
+   "Empieza por lo que encontró Logs",
+   "Con Logs 1.1 o posterior, «Preguntar al ayudante» junto a un problema te trae aquí con el problema ya en tu pregunta. No tienes que explicarlo."
+  ],
+  "See what was sent": [
+   "Mira lo que se envió",
+   "Cada respuesta tiene «Lo que se envió»: las reglas para el modelo, tu pregunta con el estado del servidor y todo lo que miró, tal como lo recibió el servicio. «Ver lo que se envía» muestra lo mismo antes de preguntar."
+  ],
+  "Know what it costs, as the owner of the panel": [
+   "Sabe cuánto cuesta, si el panel es tuyo",
+   "Escribe los precios de tu servicio y mira el día de hoy, este mes y cada persona. Limita lo que una persona puede gastar al día."
   ]
  }
 }

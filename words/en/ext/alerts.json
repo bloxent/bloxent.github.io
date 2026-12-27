@@ -4,7 +4,7 @@
  "line": "Crash, offline and full disk alerts by webhook or email",
  "problem": [
   "Your game server crashes at night and nobody notices. In the morning the players tell you, or they have already gone somewhere else. The same happens with a full disk or a failed backup: you learn of it when it is too late.",
-  "Alerts puts a page on every server where an alert is one sentence, such as when the server crashes, tell the team. The message goes to a Zrzur webhook, your email or an https address of your own. Repeated crashes become one message with a count, and quiet hours hold the rest back."
+  "Alerts puts a page on every server where an alert is one sentence, such as when the server crashes, tell the team. The message goes to a Zrzur webhook, your email, Telegram, ntfy, Slack or an https address of your own. Repeated crashes become one message with a count, and quiet hours hold the rest back."
  ],
  "qa": [
   [
@@ -29,7 +29,7 @@
   ]
  ],
  "limits": [
-  "Zrzur and the web address were only tried with a pretended receiver that answers as the documentation says, never with the real services.",
+  "Zrzur, the web address, Telegram, ntfy and the format of Slack were only tried with a pretended receiver that answers as the documentation says, never with the real services.",
   "Email was only tried with the mailer that writes into the log.",
   "Crashes were tried with a pretended game on a real node, not with a real Minecraft server.",
   "A game that closes itself without a word looks like a crash.",

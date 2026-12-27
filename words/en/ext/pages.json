@@ -48,6 +48,10 @@
   "Agreeing to a page": [
    "Agreeing to a page",
    "People see the question at their next visit. They agree or sign out."
+  ],
+  "Short links": [
+   "Short links",
+   "`/go/name` leads to an https address you choose. Each link can be switched off and shows how often it was pressed, but not by whom."
   ]
  }
 }

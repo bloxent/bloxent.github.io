@@ -1,11 +1,11 @@
 {
- "short": "Travailler avec les bases de données d'un serveur dans le panel : regarder les tables, modifier des lignes, lancer du SQL, importer, exporter et copier.",
- "title": "Gérer des bases de données MySQL et MariaDB dans Pterodactyl",
- "description": "Gestion de bases de données pour Pterodactyl v2 : parcourir des tables MySQL et MariaDB, modifier des lignes, lancer du SQL, importer, exporter et copier dans le panel.",
+ "short": "MySQL, PostgreSQL, MongoDB et Redis pour chaque serveur, et un endroit pour y travailler : lignes, documents et clés, SQL, import, export et copies selon un plan.",
+ "title": "Bases de données Pterodactyl : MySQL, PostgreSQL, MongoDB",
+ "description": "Gestion de bases pour Pterodactyl v2 : MySQL, MariaDB, PostgreSQL, MongoDB et Redis. Modifiez lignes et documents, lancez du SQL, importez, exportez, gardez des copies.",
  "line": "Parcourir les tables, lancer du SQL, importer et exporter",
  "problem": [
   "Un plugin garde ses données dans une base, et vous devez corriger une valeur pour un joueur. Le panel vous donne une adresse et un mot de passe, mais aucun moyen de regarder dedans. Vous installez donc un autre programme pour une seule ligne.",
-  "Databases montre les tables dans le panel. Vous cherchez une ligne, la modifiez, voyez l'ancienne et la nouvelle valeur côte à côte et pouvez annuler pendant 15 secondes. Vous pouvez aussi lancer votre propre SQL, importer et exporter des fichiers, copier une base dans une autre du même serveur ou la vider."
+  "Databases montre les tables dans le panel. Vous cherchez une ligne, la modifiez, voyez l'ancienne et la nouvelle valeur côte à côte et pouvez annuler pendant 15 secondes. Vous pouvez lancer votre propre SQL, importer, exporter et garder des copies selon un plan. En plus de MySQL et MariaDB, les serveurs peuvent avoir PostgreSQL, MongoDB et Redis."
  ],
  "qa": [
   [
@@ -26,11 +26,11 @@
   ],
   [
    "Mes assistants peuvent-ils voir la base sans la modifier ?",
-   "Oui. Les sous-utilisateurs ont six droits à part, et voir est séparé de modifier. Chacun a aussi besoin du droit du panel de lister les bases de données."
+   "Oui. Les sous-utilisateurs ont sept droits à part, et voir est séparé de modifier. Chacun a aussi besoin du droit du panel de lister les bases de données."
   ]
  ],
  "limits": [
-  "L'extension fonctionne avec MySQL et MariaDB. Les fichiers de PostgreSQL et de SQLite ne sont pas lus.",
+  "PostgreSQL, MongoDB et Redis ne sont pas fournis. C'est vous qui les faites tourner, le panel ne fait que leur parler. Les fichiers de SQLite ne sont pas lus.",
   "Le panel doit pouvoir joindre l'hôte de la base de données, et la base doit accepter les connexions depuis l'adresse du panel.",
   "Les tables sans clé primaire peuvent être lues, mais pas modifiées ligne par ligne.",
   "Un import qui s'arrête à mi-chemin laisse en place ce qui précède la ligne qu'il indique.",
@@ -65,6 +65,38 @@
   "Switch parts off for the panel": [
    "Désactiver certaines parties pour le panel",
    ""
+  ],
+  "Add a host for another kind": [
+   "Ajouter un hôte d'un autre type",
+   "PostgreSQL, MongoDB, Redis ou Valkey. À l'enregistrement, l'hôte est vraiment essayé : s'il répond, sa version, les droits, et une base d'essai créée, utilisée puis supprimée."
+  ],
+  "Make a database of the kind you need": [
+   "Créer une base du type qu'il vous faut",
+   "Sur la page Bases de données du panel. Dès qu'il y a un hôte d'un autre type, un seul bouton crée une base de n'importe quel type, MySQL compris. Sans un tel hôte, la page reste comme avant."
+  ],
+  "Work with documents of MongoDB": [
+   "Travailler avec les documents de MongoDB",
+   "Collections et documents, en formulaire ou en JSON, avec des filtres et des pipelines qui ne font que lire."
+  ],
+  "Work with keys of Redis": [
+   "Travailler avec les clés de Redis",
+   "Les clés par nom et par type, avec leur durée de vie, et une ligne de commande."
+  ],
+  "See how a database is doing": [
+   "Voir comment va une base",
+   "Taille, lignes et connexions ouvertes, maintenant et sur 30 jours. Un bouton ferme une connexion."
+  ],
+  "Keep copies": [
+   "Garder des copies",
+   "Pour tous les types, à la main ou selon un plan. Une copie peut être verrouillée, et avant d'en remettre une, l'état actuel est copié lui aussi."
+  ],
+  "Save a query": [
+   "Enregistrer une requête",
+   "Pour vous, ou pour tous ceux qui peuvent utiliser les bases du serveur."
+  ],
+  "Take a database over from another host": [
+   "Importer une base depuis un autre hôte",
+   "MySQL, MariaDB ou PostgreSQL, après une vérification. C'est désactivé tant que le propriétaire du panel ne l'autorise pas."
   ]
  }
 }

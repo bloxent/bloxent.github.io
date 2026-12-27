@@ -31,11 +31,11 @@
  "limits": [
   "Se probaron wipes completos en un panel y un nodo reales, pero con un servidor que solo finge ser el juego.",
   "Qué archivos corresponden a cada wipe no está escrito oficialmente en ningún sitio. Donde las guías que comparamos no coinciden, no se marca nada por ti y la página dice por qué.",
-  "No hay botón para un airdrop: no pudimos confirmar que el comando funcione desde la consola.",
+  "Para ver qué llevan los jugadores y dónde están, y para curarlos o teletransportarlos, hace falta nuestro pequeño plugin de ayuda para Oxide o Carbon. Solo se instala cuando pulsas el botón.",
   "Para banear a alguien el servidor tiene que estar en marcha. Levantar un ban funciona también con él apagado.",
   "Si el panel estuvo ausente más de una hora a la hora de un plan, ese wipe se salta, no se hace tarde."
  ],
- "short": "Wipes por plan o al momento, plugins, ajustes, gente y acciones rápidas para servidores de Rust.",
+ "short": "El puesto de mando de un servidor de Rust: wipes, actualizaciones, jugadores, plugins, cifras y ajustes.",
  "features": {
   "Plan your wipes": [
    "Programa tus wipes",
@@ -73,9 +73,25 @@
    "Cambia los ajustes del juego",
    "Cada ajuste tiene una frase, lo que es habitual y una forma de volver a eso."
   ],
-  "Look after people": [
-   "Ocúpate de la gente",
-   "Mira quién está en línea, expulsa, banea y da los roles de dueño y moderador."
+  "See how the server is": [
+   "Mira cómo está el servidor",
+   "Qué está en marcha, quién juega, lo rápido que va y qué falla ahora mismo, arriba en todas las pestañas. Debajo: el último día, semanas o meses."
+  ],
+  "Everybody who played": [
+   "Todos los que han jugado",
+   "Quién está en línea y todos los conocidos, con búsqueda. Propietarios, moderadores y bans están en la misma página."
+  ],
+  "A page for each person": [
+   "Una página para cada persona",
+   "Salud, comida, agua, lugar en el mapa, tiempo de juego y lo que lleva, casilla por casilla. Desde aquí puedes curar, alimentar, teletransportar, escribir, silenciar o banear."
+  ],
+  "Give an item": [
+   "Da un objeto",
+   "Busca por el nombre y elige cuántos. Los objetos tienen dibujos nuestros, uno para cada tipo."
+  ],
+  "Stay up to date": [
+   "Mantente al día",
+   "Mira cuándo el juego, Oxide o Carbon tiene una versión nueva, y reinicia para instalarla con mensajes antes, a mano o de forma automática."
   ]
  }
 }

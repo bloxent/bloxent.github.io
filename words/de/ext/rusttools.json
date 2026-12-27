@@ -31,11 +31,11 @@
  "limits": [
   "Ganze Wipes wurden auf einem echten Panel und einer echten Node ausprobiert, aber mit einem Server, der das Spiel nur nachstellt.",
   "Welche Dateien zu welchem Wipe gehören, steht nirgends offiziell. Wo die Anleitungen, die wir verglichen haben, voneinander abweichen, ist nichts für dich angehakt, und die Seite sagt, warum.",
-  "Einen Knopf für einen Airdrop gibt es nicht: Wir konnten nicht bestätigen, dass der Befehl aus der Konsole funktioniert.",
+  "Was Leute tragen und wo sie sind, sowie Heilen und Teleportieren brauchen unser kleines Helfer-Plugin für Oxide oder Carbon. Es wird nur installiert, wenn du auf den Knopf klickst.",
   "Zum Bannen muss der Server laufen. Einen Ban aufheben geht auch, während er aus ist.",
   "War das Panel zum Zeitpunkt eines Plans länger als eine Stunde weg, fällt dieser Wipe aus und wird nicht verspätet gemacht."
  ],
- "short": "Wipes nach Plan oder sofort, Plugins, Einstellungen, Leute und schnelle Aktionen für Rust-Server.",
+ "short": "Die Leitstelle für einen Rust-Server: Wipes, Updates, Leute, Plugins, Zahlen und Einstellungen.",
  "features": {
   "Plan your wipes": [
    "Deine Wipes planen",
@@ -73,9 +73,25 @@
    "Die Einstellungen des Spiels ändern",
    "Zu jeder Einstellung gibt es einen Satz, den üblichen Wert und einen Weg dorthin zurück."
   ],
-  "Look after people": [
-   "Sich um die Leute kümmern",
-   "Sieh, wer online ist, kicke, banne und vergib die Rollen Owner und Moderator."
+  "See how the server is": [
+   "Sehen, wie es dem Server geht",
+   "Was läuft, wer spielt, wie schnell er ist und was gerade nicht stimmt, steht oben über jedem Tab. Darunter: der letzte Tag, Wochen oder Monate."
+  ],
+  "Everybody who played": [
+   "Alle, die gespielt haben",
+   "Wer online ist und alle, die bekannt sind, mit Suche. Owner, Moderatoren und Bans stehen auf derselben Seite."
+  ],
+  "A page for each person": [
+   "Eine Seite für jede Person",
+   "Leben, Essen, Wasser, Ort auf der Karte, Spielzeit und was sie trägt, Platz für Platz. Von hier aus heilen, füttern, teleportieren, schreiben, stummschalten oder bannen."
+  ],
+  "Give an item": [
+   "Einen Gegenstand geben",
+   "Such nach dem Namen und wähle, wie viele. Die Gegenstände haben unsere eigenen Zeichnungen, eine für jede Art."
+  ],
+  "Stay up to date": [
+   "Auf dem neuesten Stand bleiben",
+   "Sieh, wann das Spiel, Oxide oder Carbon eine neue Version hat, und starte dafür neu, mit Nachrichten vorher, von Hand oder von selbst."
   ]
  }
 }

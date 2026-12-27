@@ -64,6 +64,10 @@
   "Set it up for the panel": [
    "Für das Panel einrichten",
    ""
+  ],
+  "Link buttons": [
+   "Link-Buttons",
+   "Buttons, die eine https-Adresse in einem neuen Tab öffnen. Name, ID, Adresse, Port oder Node des Servers werden eingesetzt. Der Besitzer des Panels legt sie unter Admin, Link-Buttons an, für jedes Spiel oder nur für manche."
   ]
  }
 }

@@ -1,5 +1,5 @@
 {
- "short": "Cherchez dans tous les fichiers d'un serveur, voyez ce qui prend la place, récupérez des fichiers depuis une adresse et retrouvez des versions précédentes.",
+ "short": "Dossiers à côté de la liste, onglets, archives, tableaux, NBT et bases de données dans le navigateur, gros envois qui reprennent après une coupure, recherche et versions précédentes.",
  "title": "Chercher dans les fichiers d'un serveur Pterodactyl : Files",
  "description": "Recherche de fichiers pour Pterodactyl v2 : du texte dans tous les fichiers, ce qui remplit le disque, téléchargement depuis une URL et retour aux versions précédentes.",
  "line": "Chercher, voir l'espace disque, retrouver d'anciennes versions",
@@ -25,8 +25,8 @@
    "Oui. Collez un lien https, regardez le nom et la taille, et choisissez le dossier. C'est le nœud qui charge le fichier, pas votre ordinateur. L'hôte doit indiquer la taille du fichier."
   ],
   [
-   "Est-ce que je suis averti des erreurs dans le YAML ou le JSON ?",
-   "Oui. JSON, YAML et `.properties` sont vérifiés pendant la saisie et avant l'enregistrement, avec la ligne de l'erreur. Vous pouvez enregistrer quand même."
+   "Puis-je envoyer de gros fichiers si la connexion coupe ?",
+   "Oui. L'envoi se fait par morceaux et reprend après une coupure, un rechargement ou un autre jour. Au départ, vous avez 48 heures pour revenir. Pendant que les morceaux sont assemblés, le serveur a besoin de deux fois la place du fichier."
   ]
  ],
  "limits": [
@@ -92,6 +92,42 @@
   "Set the limits": [
    "Fixer les limites",
    "Le propriétaire du panel fixe les limites et désactive des parties sous Admin, Extensions."
+  ],
+  "Go to a file by its name": [
+   "Aller à un fichier par son nom",
+   "Ctrl+P ouvre un champ. Tapez une partie du nom, ou `>` pour les actions. `:` et un nombre mènent à une ligne."
+  ],
+  "Two files side by side": [
+   "Deux fichiers côte à côte",
+   "Placez un deuxième fichier à côté du premier, modifiez les deux et enregistrez chacun séparément."
+  ],
+  "Look into an archive": [
+   "Regarder dans une archive",
+   "zip, jar, tar, tar.gz et gz. Ouvrez les dossiers qu'elle contient, lisez un texte, téléchargez un seul fichier ou placez-le dans un dossier du serveur."
+  ],
+  "Edit CSV as a table": [
+   "Modifier un CSV en tableau",
+   "Cliquez dans une cellule et tapez. Seules les lignes que vous changez sont réécrites, le reste du fichier demeure tel quel."
+  ],
+  "Change values in NBT files": [
+   "Changer des valeurs dans des fichiers NBT",
+   "`level.dat` et d'autres fichiers `.dat` et `.nbt`, compressés ou non. Les grands nombres gardent tous leurs chiffres."
+  ],
+  "Read a database": [
+   "Lire une base de données",
+   "Les tables d'un fichier SQLite, 100 lignes par page, avec une recherche. En lecture seule : un serveur en marche garde le fichier ouvert, et une modification de l'extérieur pourrait l'abîmer."
+  ],
+  "See the end of a large log": [
+   "Voir la fin d'un gros journal",
+   "La dernière partie d'un fichier bien trop gros pour l'éditeur. Avec l'extension Node, vous pouvez remonter plus haut et le suivre."
+  ],
+  "Upload large files": [
+   "Envoyer de gros fichiers",
+   "Si la connexion coupe, l'envoi reprend tout seul. Après un rechargement de la page, choisissez de nouveau le même fichier et il repart de là où il s'était arrêté."
+  ],
+  "Share one file": [
+   "Partager un seul fichier",
+   "Choisissez la durée et le nombre de téléchargements. Le lien est montré une seule fois. Les liens ouverts du serveur sont listés en dessous, chacun avec un bouton pour y mettre fin."
   ]
  }
 }

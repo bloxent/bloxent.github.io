@@ -1,11 +1,11 @@
 {
- "short": "Soyez averti tout de suite quand il arrive quelque chose à votre serveur : sur Zrzur, par e-mail ou à votre propre adresse.",
+ "short": "Soyez averti tout de suite quand il arrive quelque chose à votre serveur : sur Zrzur, par e-mail, Telegram, ntfy, Slack ou à votre propre adresse.",
  "title": "Alertes serveur Pterodactyl : crash et disque plein",
  "description": "Alertes pour Pterodactyl v2 : soyez averti quand un serveur de jeu plante, reste hors ligne ou se remplit, sur Zrzur, par e-mail ou à votre propre adresse webhook.",
  "line": "Alertes de crash, hors ligne et disque plein, webhook ou e-mail",
  "problem": [
   "Votre serveur de jeu plante la nuit et personne ne le remarque. Le matin, les joueurs vous le disent, ou ils sont déjà partis ailleurs. C'est pareil avec un disque plein ou une sauvegarde ratée : vous l'apprenez quand il est trop tard.",
-  "Alerts ajoute à chaque serveur une page où une alerte est une phrase, par exemple : quand le serveur plante, prévenir l'équipe. Le message part vers un webhook Zrzur, votre e-mail ou une adresse https à vous. Des crashs répétés deviennent un seul message avec un compteur, et les heures calmes retiennent le reste."
+  "Alerts ajoute à chaque serveur une page où une alerte est une phrase, par exemple : quand le serveur plante, prévenir l'équipe. Le message part vers un webhook Zrzur, votre e-mail, Telegram, ntfy, Slack ou une adresse https à vous. Des crashs répétés deviennent un seul message avec un compteur, et les heures calmes retiennent le reste."
  ],
  "qa": [
   [
@@ -30,7 +30,7 @@
   ]
  ],
  "limits": [
-  "Zrzur et l'adresse web n'ont été testés qu'avec un destinataire simulé qui répond comme le dit la documentation, jamais avec les vrais services.",
+  "Zrzur, l'adresse web, Telegram, ntfy et le format de Slack n'ont été essayés qu'avec un récepteur simulé qui répond comme le dit la documentation, jamais avec les vrais services.",
   "L'e-mail n'a été testé qu'avec le mode d'envoi qui écrit dans le journal.",
   "Les crashs ont été testés avec un jeu simulé sur un vrai nœud, pas avec un vrai serveur Minecraft.",
   "Un jeu qui se ferme tout seul sans un mot ressemble à un crash.",
@@ -61,6 +61,14 @@
   "Watch the whole panel": [
    "Surveiller tout le panel",
    "Le propriétaire a la même page pour tous les serveurs ensemble, et pour les nœuds."
+  ],
+  "Telegram, ntfy and Slack's format": [
+   "Telegram, ntfy et le format de Slack",
+   "Trois destinations de plus. Elles n'ont été essayées qu'avec des services simulés, pas avec les vrais : envoyez un test après en avoir ajouté une."
+  ],
+  "An open alert above the console": [
+   "Une alerte en cours au-dessus de la console",
+   "Tant que quelque chose que surveille une de vos alertes ne va pas, la page de la console dit quoi et depuis quand."
   ]
  }
 }

@@ -4,7 +4,7 @@
  "line": "Meldung bei Absturz, Ausfall und voller Platte, auch per E-Mail",
  "problem": [
   "Dein Gameserver stürzt nachts ab und niemand merkt es. Am Morgen sagen es dir die Spieler, oder sie sind schon woanders. Mit einer vollen Festplatte oder einem fehlgeschlagenen Backup ist es genauso: Du erfährst davon, wenn es zu spät ist.",
-  "Alerts bringt eine Seite auf jeden Server. Dort ist eine Benachrichtigung ein Satz, zum Beispiel: Wenn der Server abstürzt, sag dem Team Bescheid. Die Nachricht geht an einen Zrzur-Webhook, an deine E-Mail oder an eine eigene https-Adresse. Aus wiederholten Abstürzen wird eine Nachricht mit Anzahl, und in den Ruhezeiten wartet der Rest."
+  "Alerts bringt eine Seite auf jeden Server. Dort ist eine Benachrichtigung ein Satz, zum Beispiel: Wenn der Server abstürzt, sag dem Team Bescheid. Die Nachricht geht an einen Zrzur-Webhook, an deine E-Mail, an Telegram, ntfy, Slack oder an eine eigene https-Adresse. Aus wiederholten Abstürzen wird eine Nachricht mit Anzahl, und in den Ruhezeiten wartet der Rest."
  ],
  "qa": [
   [
@@ -29,14 +29,14 @@
   ]
  ],
  "limits": [
-  "Zrzur und die Webadresse wurden nur mit einem nachgestellten Empfänger ausprobiert, der so antwortet, wie es in der Dokumentation steht, nie mit den echten Diensten.",
+  "Zrzur, die Webadresse, Telegram, ntfy und das Format von Slack wurden nur mit einem nachgestellten Empfänger ausprobiert, der so antwortet, wie es die Dokumentation sagt, nie mit den echten Diensten.",
   "E-Mail wurde nur mit dem Mailer ausprobiert, der ins Protokoll schreibt.",
   "Abstürze wurden mit einem nachgestellten Spiel auf einer echten Node ausprobiert, nicht mit einem echten Minecraft-Server.",
   "Ein Spiel, das sich ohne ein Wort selbst beendet, sieht wie ein Absturz aus.",
   "Was passiert ist, während eine Node oder das Panel länger als drei Minuten weg war, wird nicht erraten.",
   "Aufgerufen werden nur https auf Port 443 und öffentliche Adressen, außer der Betreiber des Panels erlaubt weitere Ports."
  ],
- "short": "Erfahre sofort, wenn mit deinem Server etwas passiert: auf Zrzur, per E-Mail oder an einer eigenen Adresse.",
+ "short": "Erfahre sofort, wenn mit deinem Server etwas passiert: auf Zrzur, per E-Mail, Telegram, ntfy, Slack oder an einer eigenen Adresse.",
  "features": {
   "Take a ready set": [
    "Ein fertiges Paket nehmen",
@@ -61,6 +61,14 @@
   "Watch the whole panel": [
    "Das ganze Panel im Blick haben",
    "Der Betreiber hat dieselbe Seite für alle Server zusammen und für die Nodes."
+  ],
+  "Telegram, ntfy and Slack's format": [
+   "Telegram, ntfy und das Format von Slack",
+   "Drei weitere Orte. Sie wurden nur mit nachgestellten Diensten ausprobiert, nicht mit den echten: Sende nach dem Hinzufügen einen Test."
+  ],
+  "An open alert above the console": [
+   "Eine offene Warnung über der Konsole",
+   "Solange etwas nicht stimmt, das eine deiner Benachrichtigungen beobachtet, sagt die Konsolenseite, was es ist und seit wann."
   ]
  }
 }

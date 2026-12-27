@@ -64,6 +64,10 @@
   "Set it up for the panel": [
    "Configurer l'extension pour le panel",
    ""
+  ],
+  "Link buttons": [
+   "Boutons de lien",
+   "Des boutons qui ouvrent une adresse https dans un nouvel onglet, avec le nom, l'identifiant, l'adresse, le port ou le nœud du serveur déjà remplis. Le propriétaire du panel les crée sous Admin, Boutons de lien, pour tous les jeux ou pour certains."
   ]
  }
 }

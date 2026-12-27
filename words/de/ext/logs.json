@@ -4,7 +4,7 @@
  "line": "Server-Logs und Absturzberichte erklärt und bereit zum Teilen",
  "problem": [
   "Der Server ist aus, und der Grund steht irgendwo in einem Log mit Tausenden Zeilen, vielleicht in einer gepackten Datei von gestern. Und wenn du jemanden um Hilfe bittest, fügst du das Log irgendwo ein, samt Adressen und Passwörtern.",
-  "Logs findet alle Logs und Absturzberichte eines Servers und listet sie nach Tagen auf. 75 Regeln kennen die üblichen Probleme und sagen, was zu tun ist, mit der Zeile, die es beweist. Teilst du ein Log, werden Adressen und bekannte Arten von Geheimnissen vorher herausgenommen, und du siehst, was andere sehen werden."
+  "Logs findet alle Logs und Absturzberichte eines Servers und listet sie nach Tagen auf. 138 Regeln kennen die üblichen Probleme und sagen, was zu tun ist, mit der Zeile, die es beweist. Manche Probleme reparierst du mit einem Klick. Teilst du ein Log, werden Adressen und bekannte Arten von Geheimnissen vorher herausgenommen, und du siehst, was andere sehen werden."
  ],
  "qa": [
   [
@@ -39,7 +39,7 @@
  "features": {
   "See why the server does not run": [
    "Sehen, warum der Server nicht läuft",
-   "Die Seite sieht sich das neueste Log an und sagt, was nicht stimmt, was zu tun ist und welche Zeile es beweist. Ist ein Server wegen so eines Problems aus, steht das auch auf seiner Konsolenseite."
+   "Die Seite sieht sich das neueste Log an und sagt, was nicht stimmt, was zu tun ist und welche Zeile es beweist."
   ],
   "Read every log": [
    "Jedes Log lesen",
@@ -68,6 +68,26 @@
   "Set it up for the panel": [
    "Für das Panel einrichten",
    "Der Betreiber kann Orte für Logs hinzufügen, die größte Dateigröße festlegen, eigene Regeln schreiben und Links ausschalten."
+  ],
+  "Know how the server is": [
+   "Wissen, wie es dem Server geht",
+   "Ein Satz, und dahinter, worauf er sich stützt: welches Log, wie viele Fehler, ein Absturzbericht, wie das Programm endete. Was sich nicht sehen ließ, wird auch gesagt."
+  ],
+  "Repair it": [
+   "Reparieren",
+   "Den Knopf gibt es nur, wo die Reparatur sicher ist und du dasselbe im Panel von Hand tun darfst. Zuerst siehst du genau, was sich ändert, und danach kannst du es zurücknehmen. Für alles andere gibt es nur einen Rat."
+  ],
+  "See the reason above the console": [
+   "Den Grund über der Konsole sehen",
+   "Sobald ein bekanntes Problem in der Konsole steht, steht der Grund darüber."
+  ],
+  "Check any other log": [
+   "Ein anderes Log prüfen",
+   "Füge ein Log ein oder wähle eine Datei von deinem Computer (auch `.gz`) oder vom Server, eingefügt bis 4 MB. Nichts davon wird aufgehoben."
+  ],
+  "Nothing is forgotten at mclo.gs": [
+   "Bei mclo.gs wird nichts vergessen",
+   "Wo das Senden an mclo.gs eingeschaltet ist, sehen Administratoren jedes geteilte Log, das hier beendet, dort aber noch nicht gelöscht ist, von allen Servern, auch von gelöschten, mit dem Grund und einem Weg, es noch einmal zu versuchen."
   ]
  }
 }

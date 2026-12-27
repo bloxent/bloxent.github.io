@@ -27,7 +27,7 @@
  "windows": ["minecraft", "rust", "ark", "fivem", "satisfactory", "project-zomboid"],
  "games": {
   "minecraft": ["Minecraft", ["versions", "market", "worlds", "players", "config", "motd", "network"]],
-  "minecraft-bedrock": ["Minecraft Bedrock", ["players", "config"]],
+  "minecraft-bedrock": ["Minecraft Bedrock", ["players", "market", "versions", "config"]],
   "rust": ["Rust", ["rusttools", "players", "config", "market"]],
   "ark": ["ARK", ["arktools", "players", "config"]],
   "fivem": ["FiveM", ["cfxtools", "players", "config"]],

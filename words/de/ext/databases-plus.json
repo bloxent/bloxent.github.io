@@ -1,10 +1,10 @@
 {
- "title": "MySQL und MariaDB in Pterodactyl verwalten",
- "description": "Datenbanken in Pterodactyl v2 verwalten: Tabellen von MySQL und MariaDB ansehen, Zeilen ändern, SQL ausführen, Datenbanken importieren, exportieren und kopieren.",
+ "title": "Pterodactyl-Datenbanken: MySQL, PostgreSQL, MongoDB, Redis",
+ "description": "Datenbanken in Pterodactyl v2 verwalten: MySQL, MariaDB, PostgreSQL, MongoDB und Redis. Zeilen und Dokumente ändern, SQL ausführen, Import, Export und Kopien.",
  "line": "Tabellen ansehen, SQL ausführen, Import und Export im Panel",
  "problem": [
   "Ein Plugin legt seine Daten in einer Datenbank ab, und du musst bei einem Spieler einen Wert korrigieren. Das Panel gibt dir eine Adresse und ein Passwort, aber keinen Blick hinein. Also richtest du für eine einzige Zeile ein weiteres Programm ein.",
-  "Databases zeigt die Tabellen direkt im Panel. Du suchst eine Zeile, änderst sie, siehst alt und neu nebeneinander und kannst es 15 Sekunden lang rückgängig machen. Du kannst auch eigenes SQL ausführen, Dateien importieren und exportieren, eine Datenbank in eine andere desselben Servers kopieren oder sie leeren."
+  "Databases zeigt die Tabellen direkt im Panel. Du suchst eine Zeile, änderst sie, siehst alt und neu nebeneinander und kannst es 15 Sekunden lang rückgängig machen. Du kannst eigenes SQL ausführen, importieren, exportieren und nach Plan Kopien aufheben. Neben MySQL und MariaDB können Server auch PostgreSQL, MongoDB und Redis haben."
  ],
  "qa": [
   [
@@ -25,18 +25,18 @@
   ],
   [
    "Können meine Helfer die Datenbank sehen, ohne sie zu ändern?",
-   "Ja. Für Subuser gibt es sechs eigene Rechte, und Sehen ist von Ändern getrennt. Jedes braucht zusätzlich das Recht des Panels, Datenbanken aufzulisten."
+   "Ja. Für Subuser gibt es sieben eigene Rechte, und Sehen ist von Ändern getrennt. Jedes braucht zusätzlich das Recht des Panels, Datenbanken aufzulisten."
   ]
  ],
  "limits": [
-  "Es funktioniert mit MySQL und MariaDB. Dateien von PostgreSQL und SQLite werden nicht gelesen.",
+  "PostgreSQL, MongoDB und Redis sind nicht enthalten. Du betreibst sie selbst, das Panel spricht nur mit ihnen. Dateien von SQLite werden nicht gelesen.",
   "Das Panel muss den Datenbank-Host erreichen können, und die Datenbank muss Verbindungen von der Adresse des Panels annehmen.",
   "Tabellen ohne Primärschlüssel lassen sich lesen, aber nicht Zeile für Zeile ändern.",
   "Bricht ein Import auf halbem Weg ab, bleibt stehen, was vor der genannten Zeile kam.",
   "Während ein Export läuft, schreibt das Spiel vielleicht weiter, deshalb können Tabellen um diese Momente voneinander abweichen.",
   "Werte über 1 MiB lassen sich exportieren, aber nicht auf der Seite bearbeiten."
  ],
- "short": "Arbeite im Panel mit den Datenbanken eines Servers: Tabellen ansehen, Zeilen ändern, SQL ausführen, importieren, exportieren und kopieren.",
+ "short": "MySQL, PostgreSQL, MongoDB und Redis für jeden Server und ein Arbeitsplatz dafür: Zeilen, Dokumente und Schlüssel, SQL, Import, Export und Kopien nach Plan.",
  "features": {
   "Open the tools": [
    "Die Werkzeuge öffnen",
@@ -65,6 +65,38 @@
   "Switch parts off for the panel": [
    "Teile für das Panel ausschalten",
    ""
+  ],
+  "Add a host for another kind": [
+   "Einen Host für eine andere Art hinzufügen",
+   "PostgreSQL, MongoDB, Redis oder Valkey. Beim Speichern wird der Host wirklich ausprobiert: ob er antwortet, seine Version, die Rechte und eine Probedatenbank, die angelegt, benutzt und wieder entfernt wird."
+  ],
+  "Make a database of the kind you need": [
+   "Eine Datenbank der Art anlegen, die du brauchst",
+   "Auf der Seite Datenbanken des Panels. Sobald es einen Host einer anderen Art gibt, legt ein Knopf eine Datenbank jeder Art an, auch MySQL. Ohne so einen Host bleibt die Seite, wie sie war."
+  ],
+  "Work with documents of MongoDB": [
+   "Mit Dokumenten von MongoDB arbeiten",
+   "Sammlungen und Dokumente, als Formular oder als JSON, mit Filtern und Pipelines, die nur lesen."
+  ],
+  "Work with keys of Redis": [
+   "Mit Schlüsseln von Redis arbeiten",
+   "Schlüssel nach Name und Typ, mit der Zeit bis zum Ablauf, und eine Kommandozeile."
+  ],
+  "See how a database is doing": [
+   "Sehen, wie es einer Datenbank geht",
+   "Größe, Zeilen und offene Verbindungen, jetzt und über 30 Tage. Ein Knopf schließt eine Verbindung."
+  ],
+  "Keep copies": [
+   "Kopien aufheben",
+   "Für jede Art, von Hand oder nach Plan. Eine Kopie lässt sich sperren, und bevor eine zurückgeholt wird, wird auch der jetzige Stand kopiert."
+  ],
+  "Save a query": [
+   "Eine Abfrage speichern",
+   "Für dich oder für alle, die die Datenbanken des Servers benutzen dürfen."
+  ],
+  "Take a database over from another host": [
+   "Eine Datenbank von einem anderen Host holen",
+   "MySQL, MariaDB oder PostgreSQL, nach einer Prüfung. Das ist aus, bis der Besitzer des Panels es erlaubt."
   ]
  }
 }

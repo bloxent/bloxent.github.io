@@ -53,6 +53,10 @@
   "Look back": [
    "Zurückblicken",
    "Wer wann was gemacht hat und was daraus wurde."
+  ],
+  "End dates": [
+   "Enddaten",
+   "Gib Servern einen Tag, an dem sie enden: Mails davor, Kulanztage, dann die Sperre, und eine Verlängerung holt sie zurück. Ein weiteres Bild zeigt einen Befehl an viele Server und was auf jedem daraus wurde."
   ]
  }
 }

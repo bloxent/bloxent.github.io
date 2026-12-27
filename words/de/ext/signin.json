@@ -1,6 +1,6 @@
 {
  "title": "Pterodactyl SSO und Social Login: Google, GitHub, OIDC",
- "description": "Social Login und SSO für Pterodactyl v2. Anmelden mit Zrzur, Google, GitHub oder deinem eigenen Anbieter mit OpenID Connect oder OAuth 2, mit Regeln für jeden.",
+ "description": "Social Login, SSO und Passkeys für Pterodactyl v2. Anmelden mit Zrzur, Google, Microsoft, GitHub, GitLab, Steam oder deinem eigenen Anbieter mit OpenID Connect.",
  "line": "Mit Zrzur, Google, GitHub oder eigenem Anbieter anmelden",
  "problem": [
   "Deine Leute haben schon irgendwo ein Konto, bei Google, GitHub oder in deinem eigenen Keycloak. Für das Panel brauchen sie noch ein Passwort, und das vergessen sie. Dann schreiben sie dir, und du setzt es von Hand zurück.",
@@ -9,7 +9,7 @@
  "qa": [
   [
    "Welche Anbieter kann ich benutzen?",
-   "Zrzur, Google, GitHub, jeden Anbieter mit OpenID Connect, der mit einem Schlüssel signiert, und Dienste, die nur OAuth 2 sprechen. Du kannst mehrere derselben Art hinzufügen."
+   "Zrzur, Google, Microsoft, GitHub, GitLab, Twitch, Steam, jeder Anbieter mit OpenID Connect, der mit einem Schlüssel signiert, und Dienste, die nur OAuth 2 sprechen. Du kannst auch Passkeys einschalten: Finger, Gesicht oder PIN statt eines Passworts."
   ],
   [
    "Können neue Leute von selbst ein Konto bekommen?",
@@ -29,18 +29,18 @@
   ]
  ],
  "limits": [
-  "Google, GitHub, Authentik, Keycloak und Paymenter wurden noch nicht mit einem echten Konto ausprobiert. Ausprobiert wurde es mit einem nachgestellten Anbieter und mit einem Zrzur 27.0.0 auf einem Computer von uns.",
+  "Google, Microsoft, GitHub, GitLab, Twitch, Steam, Authentik, Keycloak und Paymenter wurden noch nicht mit einem echten Konto ausprobiert, Passkeys noch nicht mit einem echten Handy oder Sicherheitsschlüssel. Ausprobiert wurde es mit nachgestellten und mit einem Zrzur 27.0.0 auf einem Computer von uns.",
   "Wer beim Anbieter entfernt wird, behält hier sein Konto, und offene Sitzungen laufen weiter.",
   "Das Panel kann Konten nicht sperren, also kann es diese Erweiterung auch nicht.",
   "Die Adresse eines Anbieters lässt sich nicht ändern, solange Leute mit ihm verknüpft sind.",
   "Das Panel braucht eine https-Adresse, und `APP_URL` muss genau die Adresse sein, die die Leute öffnen.",
   "Anbieter mit OpenID Connect, die mit dem Client-Secret signieren (HS256), werden abgelehnt."
  ],
- "short": "Man meldet sich im Panel mit einem Konto an, das man schon hat: Zrzur, Google, GitHub oder dein eigener Anbieter mit OpenID Connect oder OAuth 2.",
+ "short": "Man meldet sich im Panel mit einem Konto an, das man schon hat: Zrzur, Google, Microsoft, GitHub, GitLab, Twitch, Steam oder dein eigener Anbieter mit OpenID Connect oder OAuth 2. Oder mit einem Passkey.",
  "features": {
   "Add a provider": [
    "Einen Anbieter hinzufügen",
-   "Fünf Arten, Zrzur zuerst."
+   "Neun Arten, Zrzur zuerst."
   ],
   "Copy the redirect address and enter the keys": [
    "Die Weiterleitungsadresse kopieren und die Schlüssel eintragen",
@@ -81,6 +81,30 @@
   "Unlink with your password": [
    "Mit dem Passwort die Verknüpfung lösen",
    ""
+  ],
+  "Microsoft: say which accounts may come": [
+   "Microsoft: sagen, welche Konten kommen dürfen",
+   "Alle, Konten von Arbeit und Schule, private Konten oder nur eine Organisation."
+  ],
+  "GitLab: gitlab.com or your own": [
+   "GitLab: gitlab.com oder dein eigenes",
+   "Schalte dein eigenes GitLab ein und trag seine Adresse ein."
+  ],
+  "Steam: nothing to enter": [
+   "Steam: nichts einzutragen",
+   "Steam gibt dafür keine Schlüssel aus."
+  ],
+  "Add a passkey": [
+   "Einen Passkey hinzufügen",
+   "Man gibt ihm einen Namen und zeigt einmal, wer man ist. Dann fragt das Gerät nach Finger, Gesicht oder PIN."
+  ],
+  "Sign in with a passkey": [
+   "Mit einem Passkey anmelden",
+   "Ein Knopf neben den anderen. Das Gerät zeigt die Passkeys, die es für dieses Panel hat, also muss niemand einen Namen tippen."
+  ],
+  "See who has passkeys": [
+   "Sehen, wer Passkeys hat",
+   "Der Schalter für alle steht auf der Seite für den Besitzer. Hier kannst du einzelne wegnehmen."
   ]
  }
 }

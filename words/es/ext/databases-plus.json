@@ -1,10 +1,10 @@
 {
- "title": "Gestor de bases de datos MySQL y MariaDB para Pterodactyl",
- "description": "Gestor de bases de datos para Pterodactyl v2: mira tablas de MySQL y MariaDB, cambia filas, ejecuta SQL e importa, exporta y copia bases dentro del panel.",
+ "title": "Bases de datos en Pterodactyl: MySQL, PostgreSQL, MongoDB",
+ "description": "Gestor de bases de datos para Pterodactyl v2: MySQL, MariaDB, PostgreSQL, MongoDB y Redis. Cambia filas y documentos, ejecuta SQL, importa, exporta y guarda copias.",
  "line": "Mira tablas, ejecuta SQL, importa y exporta en el panel",
  "problem": [
   "Un plugin guarda sus datos en una base de datos, y tienes que corregir un valor de un jugador. El panel te da una dirección y una contraseña, pero ninguna forma de mirar dentro. Así que montas otro programa para una sola fila.",
-  "Databases muestra las tablas en el panel. Buscas una fila, la cambias, ves lo viejo y lo nuevo uno al lado del otro y puedes deshacerlo durante 15 segundos. También puedes ejecutar tu propio SQL, importar y exportar archivos, copiar una base de datos en otra del mismo servidor o vaciarla."
+  "Databases muestra las tablas en el panel. Buscas una fila, la cambias, ves lo viejo y lo nuevo uno al lado del otro y puedes deshacerlo durante 15 segundos. Puedes ejecutar tu propio SQL, importar, exportar y guardar copias por plan. Además de MySQL y MariaDB, los servidores pueden tener PostgreSQL, MongoDB y Redis."
  ],
  "qa": [
   [
@@ -25,18 +25,18 @@
   ],
   [
    "¿Pueden mis ayudantes ver la base de datos sin cambiarla?",
-   "Sí. Los subusuarios tienen seis permisos propios, y ver está separado de cambiar. Cada uno necesita también el permiso del panel para listar bases de datos."
+   "Sí. Los subusuarios tienen siete permisos propios, y ver está separado de cambiar. Cada uno necesita también el permiso del panel para listar bases de datos."
   ]
  ],
  "limits": [
-  "Funciona con MySQL y MariaDB. Los archivos de PostgreSQL y SQLite no se leen.",
+  "PostgreSQL, MongoDB y Redis no vienen incluidos. Los pones en marcha tú, y el panel solo habla con ellos. Los archivos de SQLite no se leen.",
   "El panel tiene que poder llegar al host de bases de datos, y la base de datos tiene que aceptar conexiones desde la dirección del panel.",
   "Las tablas sin clave primaria se pueden leer, pero no cambiar fila por fila.",
   "Una importación que se para a medias deja puesto lo que iba antes de la línea que nombra.",
   "Mientras corre una exportación el juego puede seguir escribiendo, así que las tablas pueden diferir en esos momentos.",
   "Los valores de más de 1 MiB se pueden exportar, pero no editar en la página."
  ],
- "short": "Trabaja con las bases de datos de un servidor en el panel: mira tablas, cambia filas, ejecuta SQL, importa, exporta y copia.",
+ "short": "MySQL, PostgreSQL, MongoDB y Redis para cada servidor, y un sitio para trabajar con ellas: filas, documentos y claves, SQL, importar, exportar y copias por plan.",
  "features": {
   "Open the tools": [
    "Abre las herramientas",
@@ -65,6 +65,38 @@
   "Switch parts off for the panel": [
    "Desactiva partes para el panel",
    ""
+  ],
+  "Add a host for another kind": [
+   "Añade un host de otro tipo",
+   "PostgreSQL, MongoDB, Redis o Valkey. Al guardar, el host se prueba de verdad: si responde, su versión, los permisos y una base de datos de prueba que se crea, se usa y se quita."
+  ],
+  "Make a database of the kind you need": [
+   "Crea una base de datos del tipo que necesitas",
+   "En la página Bases de datos del propio panel. En cuanto hay un host de otro tipo, un botón crea una base de datos de cualquier tipo, también MySQL. Sin un host así, la página sigue como estaba."
+  ],
+  "Work with documents of MongoDB": [
+   "Trabaja con documentos de MongoDB",
+   "Colecciones y documentos, como formulario o como JSON, con filtros y pipelines que solo leen."
+  ],
+  "Work with keys of Redis": [
+   "Trabaja con claves de Redis",
+   "Claves por nombre y tipo, con el tiempo que les queda, y una línea de comandos."
+  ],
+  "See how a database is doing": [
+   "Mira cómo está una base de datos",
+   "Tamaño, filas y conexiones abiertas, ahora y en los últimos 30 días. Un botón cierra una conexión."
+  ],
+  "Keep copies": [
+   "Guarda copias",
+   "De todos los tipos, a mano o por plan. Una copia se puede bloquear, y antes de recuperar una se copia también el estado actual."
+  ],
+  "Save a query": [
+   "Guarda una consulta",
+   "Para ti, o para todos los que pueden usar las bases de datos del servidor."
+  ],
+  "Take a database over from another host": [
+   "Trae una base de datos de otro host",
+   "MySQL, MariaDB o PostgreSQL, después de una comprobación. Está desactivado hasta que el dueño del panel lo permita."
   ]
  }
 }

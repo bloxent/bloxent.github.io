@@ -1,29 +1,31 @@
 {
  "title": "Minecraft Bedrock Server mit Pterodactyl v2 verwalten",
- "description": "Werkzeuge für einen Minecraft-Bedrock-Server auf Pterodactyl v2: wer online ist, Allowlist und Operatoren, und server.properties als Formular mit einem Weg zurück.",
- "line": "Spieler und Einstellungen eines Bedrock-Servers ohne Konsole",
+ "description": "Werkzeuge für einen Minecraft-Bedrock-Server auf Pterodactyl v2: wer online ist, Allowlist und Operatoren, Add-ons, andere Versionen und server.properties als Formular.",
+ "line": "Spieler, Add-ons, Version und Einstellungen ohne Konsole",
  "problem": [
   "Die meisten Werkzeuge für Minecraft denken an die Java Edition. Ein Bedrock-Server hat andere Dateien und andere Befehle, und oft bleibt ihm nur die Konsole.",
-  "Zwei unserer Erweiterungen kennen Bedrock: eine für die Leute, eine für die Einstellungen."
+  "Vier unserer Erweiterungen kennen Bedrock: eine für die Leute, eine für die Add-ons, eine für die Version und eine für die Einstellungen."
  ],
  "helps": {
   "players": "Wer gerade online ist, dazu die Allowlist und die Operatoren. Es fragt den Server so, wie es ein Spiel-Client tut.",
-  "config": "`server.properties` von Bedrock als Formular mit verständlichen Namen, und die Datei, wie sie vor jedem Speichern war."
+  "config": "`server.properties` von Bedrock als Formular mit verständlichen Namen, und die Datei, wie sie vor jedem Speichern war.",
+  "market": "Verhaltens- und Ressourcenpakete für den Bedrock Dedicated Server: hochladen, für jede Welt ein- und ausschalten, ordnen und zurücknehmen.",
+  "versions": "Eine andere Version des Bedrock Dedicated Server. Deine Welten, Einstellungen und Pakete bleiben, und die Welt wird vorher kopiert."
  },
  "qa": [
   [
    "Kann ich im Panel Add-ons für Bedrock installieren?",
-   "Nein. Market sucht Plugins, Mods und Pakete für die Java Edition. Add-ons für Bedrock musst du von Hand hochladen."
+   "Ja. Market nimmt Dateien mit `.mcpack`, `.mcaddon` und `.zip`, die du hochlädst, und zeigt, was darin ist, bevor sich etwas ändert. Add-ons aus dem Marktplatz des Spiels lassen sich nicht auf einen Server legen."
   ],
   [
    "Können Leute mit Bedrock damit auf meinen Java-Server?",
-   "Nein, das gehört nicht zu diesen Erweiterungen."
+   "Ja. Auf dem Java-Server richtet Market Geyser und Floodgate mit einem Klick ein. Dafür braucht es einen zweiten Port, und dein Hoster muss UDP durchlassen."
   ]
  ],
  "limits": [
   "Bedrock hat keine Ban-Liste, also bietet die Seite Players keine an.",
   "Leben, Gegenstände und Statistik einer Person gibt es nur bei der Java Edition.",
-  "Die Weltenverwaltung Worlds und der Versionswechsel Versions sind für die Java Edition gemacht.",
+  "Die Weltenverwaltung Worlds ist für die Java Edition gemacht. Welten von Bedrock werden dort nur gezeigt und lassen sich herunterladen.",
   "Manche Spiele lesen ihre Einstellungsdatei nur beim Start oder schreiben sie beim Stoppen. Die Seite sagt, wann ein Neustart nötig ist."
  ]
 }

@@ -24,8 +24,8 @@
    "Sí. Pega un enlace https, mira el nombre y el tamaño, y elige la carpeta. El archivo lo descarga el nodo, no tu equipo. El host tiene que decir cuánto ocupa el archivo."
   ],
   [
-   "¿Me avisa de errores en YAML o JSON?",
-   "Sí. JSON, YAML y `.properties` se comprueban mientras escribes y antes de guardar, con la línea del error. Puedes guardar de todos modos."
+   "¿Puedo subir archivos grandes si se corta la conexión?",
+   "Sí. La subida va por partes y sigue después de un corte, de recargar la página o al día siguiente. De entrada tienes 48 horas para volver. Mientras se juntan las partes, el servidor necesita espacio para el doble del archivo."
   ]
  ],
  "limits": [
@@ -35,7 +35,7 @@
   "Las contraseñas en resultados y comparaciones se tapan por el nombre de su clave. Una dentro de una frase o con un nombre inofensivo no se reconoce.",
   "Los archivos de direcciones en redes privadas se rechazan."
  ],
- "short": "Busca en todos los archivos de un servidor, mira qué ocupa el espacio, trae archivos desde una dirección y recupera versiones anteriores.",
+ "short": "Carpetas junto a la lista, pestañas, archivos comprimidos, tablas, NBT y bases de datos en el navegador, subidas grandes que siguen tras un corte, búsqueda y versiones anteriores.",
  "features": {
   "Find things in the file manager": [
    "Encuentra cosas en el gestor de archivos",
@@ -92,6 +92,42 @@
   "Set the limits": [
    "Pon los límites",
    "El dueño del panel pone los límites y desactiva partes en Admin, Extensiones."
+  ],
+  "Go to a file by its name": [
+   "Ve a un archivo por su nombre",
+   "Ctrl+P abre un campo. Escribe una parte del nombre, o `>` para las acciones. `:` y un número lleva a una línea."
+  ],
+  "Two files side by side": [
+   "Dos archivos lado a lado",
+   "Pon un segundo archivo al lado del primero, cambia los dos y guarda cada uno por separado."
+  ],
+  "Look into an archive": [
+   "Mira dentro de un archivo comprimido",
+   "zip, jar, tar, tar.gz y gz. Abre sus carpetas, lee un texto, descarga un solo archivo o ponlo en una carpeta del servidor."
+  ],
+  "Edit CSV as a table": [
+   "Edita un CSV como tabla",
+   "Haz clic en una celda y escribe. Solo se vuelven a escribir las líneas que cambias; el resto del archivo queda como estaba."
+  ],
+  "Change values in NBT files": [
+   "Cambia valores en archivos NBT",
+   "`level.dat` y otros archivos `.dat` y `.nbt`, comprimidos o no. Los números grandes conservan todas sus cifras."
+  ],
+  "Read a database": [
+   "Lee una base de datos",
+   "Las tablas de un archivo SQLite, 100 filas por página, con búsqueda. Solo para leer: un servidor en marcha tiene el archivo abierto, y un cambio desde fuera podría romperlo."
+  ],
+  "See the end of a large log": [
+   "Mira el final de un log grande",
+   "La última parte de un archivo demasiado grande para el editor. Con la extensión Node puedes subir más y seguirlo."
+  ],
+  "Upload large files": [
+   "Sube archivos grandes",
+   "Si se corta la conexión, la subida continúa sola. Después de recargar la página, elige otra vez el mismo archivo y sigue donde se quedó."
+  ],
+  "Share one file": [
+   "Comparte un solo archivo",
+   "Elige cuánto tiempo y cuántas descargas. El enlace se muestra una vez; los enlaces abiertos del servidor están debajo, cada uno con un botón para terminarlo."
   ]
  }
 }

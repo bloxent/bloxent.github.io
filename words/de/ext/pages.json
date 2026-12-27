@@ -36,7 +36,7 @@
   "API-Schlüssel und SFTP funktionieren weiter, auch wenn jemand noch nicht zugestimmt hat.",
   "Beim Entfernen werden Seiten, Versionen und Zustimmungen gelöscht. Exportiere die Zustimmungen vorher."
  ],
- "short": "Eigene Seiten im Panel: Impressum, Datenschutz, AGB, Regeln und Hilfe.",
+ "short": "Eigene Seiten im Panel: Impressum, Datenschutz, AGB, Regeln und Hilfe, verlinkt, wo Leute hinsehen, und mit Zustimmung, wenn du sie verlangst.",
  "features": {
   "The list, in your order": [
    "Die Liste in deiner Reihenfolge",
@@ -49,6 +49,10 @@
   "Agreeing to a page": [
    "Einer Seite zustimmen",
    "Die Leute sehen die Frage beim nächsten Besuch. Sie stimmen zu oder melden sich ab."
+  ],
+  "Short links": [
+   "Kurzlinks",
+   "`/go/name` führt zu einer https-Adresse, die du wählst. Jeder Link lässt sich ausschalten und zeigt, wie oft er aufgerufen wurde, aber nicht von wem."
   ]
  }
 }

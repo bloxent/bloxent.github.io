@@ -1,5 +1,5 @@
 {
- "short": "Voyez et gérez les joueurs d'un serveur de jeu : qui est en ligne, exclusion et bannissement, notes et historique. Minecraft et 19 autres jeux.",
+ "short": "Gestion des joueurs Minecraft : qui est en ligne, expulsion, bannissement, téléportation, vue de l'inventaire, santé et statistiques. Et 19 autres jeux.",
  "title": "Gérer les joueurs sur Pterodactyl : kick, ban, liste blanche",
  "description": "Gestion des joueurs pour Pterodactyl v2. Voyez qui est en ligne, excluez, bannissez, liste blanche et visites. Minecraft Java et Bedrock, et 19 autres jeux.",
  "line": "Voir qui est en ligne, exclure et bannir depuis le panel",
@@ -18,7 +18,7 @@
   ],
   [
    "Puis-je voir ce qu'un joueur Minecraft a sur lui ?",
-   "Oui, sur Java : ce qu'il porte, transporte et garde dans son coffre de l'End, avec les enchantements et le contenu des boîtes. Vous pouvez donner des objets ou vider l'inventaire, mais pas le réorganiser."
+   "Oui, sur Java : ce qu'il porte, transporte et garde dans son coffre de l'Ender, avec les enchantements et le contenu des boîtes. Tant qu'il est en ligne, vous pouvez aussi retirer un objet, changer sa quantité ou mettre quelque chose dans une case vide."
   ],
   [
    "Un bannissement peut-il se terminer tout seul ?",
@@ -32,7 +32,7 @@
  "limits": [
   "Aucun des 19 autres jeux n'a été testé avec un vrai serveur. Ils sont construits d'après des documentations et testés avec des serveurs simulés qui répondent comme documenté.",
   "Les serveurs Bedrock montrent la liste d'autorisation, les opérateurs et qui est en ligne, mais ni santé, ni objets, ni statistiques, ni jours.",
-  "La santé, la position et les objets viennent du fichier que le serveur enregistre de temps en temps, ils peuvent donc dater de quelques minutes pour un joueur en ligne.",
+  "L'inventaire d'un joueur hors ligne se regarde, mais ne se modifie pas. La santé, la position et les objets viennent alors du dernier fichier enregistré par le serveur. Avant Minecraft 1.13, c'est le cas pour tout le monde.",
   "Les dernières visites et la vue par jour viennent des journaux. Quand le serveur supprime ses journaux, elles disparaissent ici aussi.",
   "Quand le serveur ne répond rien à une commande, la page peut seulement dire qu'elle a été envoyée.",
   "RCON, BattlEye, la liste de FiveM et l'API REST de TShock ne sont pas chiffrés. Gardez le panel et le nœud sur des réseaux de confiance."
@@ -85,6 +85,22 @@
   "Settings for the owner": [
    "Réglages pour le propriétaire",
    "Le propriétaire du panel décide de ce que le panel demande et des droits qui comptent."
+  ],
+  "Teleport to a place": [
+   "Téléporter à un endroit",
+   "Choisissez un des mondes que le serveur a vraiment. La position actuelle est déjà remplie, et les nombres hors du monde sont refusés avant tout envoi."
+  ],
+  "See and change the inventory": [
+   "Voir et modifier l'inventaire",
+   "Pointez une case, ou allez-y avec les flèches du clavier, pour lire ce qu'elle contient. Cliquez pour retirer l'objet, changer la quantité ou y mettre quelque chose."
+  ],
+  "Give and take experience": [
+   "Donner et retirer de l'expérience",
+   "Des niveaux ou des points, à donner ou à retirer."
+  ],
+  "Read the statistics": [
+   "Lire les statistiques",
+   "Les premiers de chaque liste, et tous avec une recherche."
   ]
  }
 }

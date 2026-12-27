@@ -9,7 +9,7 @@
  "qa": [
   [
    "Welche Server-Software kann ich wählen?",
-   "Paper, Purpur, Folia, Vanilla, Fabric, Mohist, Velocity und Waterfall. Quilt, NeoForge und Forge gehen über ein Egg mit ihrem Installer, wenn der Betreiber des Panels den Wechsel dorthin erlaubt hat."
+   "Paper, Purpur, Folia, Vanilla, Fabric, Mohist, Velocity, Waterfall und den Bedrock Dedicated Server. Quilt, NeoForge und Forge gehen über ein Egg mit ihrem Installer, wenn der Betreiber des Panels den Wechsel dorthin erlaubt hat."
   ],
   [
    "Kann ich zur alten Version zurück?",
@@ -30,11 +30,11 @@
  ],
  "limits": [
   "Welten gehen nicht mit der Software auf eine ältere Version zurück, außer wo die Welt in einen anderen Aufbau überführt und die alte aufgehoben wurde. Für die anderen stelle das Backup wieder her.",
-  "Bedrock und Geyser sind nicht dabei.",
+  "Für Bedrock stehen nur die neueste Version und die Vorschau in der Liste. Für eine ältere gibst du ihre Nummer ein. Geyser, für Leute mit Bedrock auf einem Java-Server, richtet die Erweiterung Market ein.",
   "Quilt, NeoForge und Forge brauchen ein Egg mit ihrem Installer. Dessen eigenes Skript entscheidet, was mit anderen Dateien passiert.",
   "Alte Dateien liegen im Ordner `.versions` des Servers und zählen zu seinem Speicherplatz.",
   "Bei Dateien, die älter als Minecraft 1.18 sind, kann die Seite Paper und Purpur nicht unterscheiden. Sie sagt Paper.",
-  "Sind auf einer Node Downloads aus dem Netz ausgeschaltet, lässt sich dort nur Fabric holen."
+  "Sind auf einer Node Downloads aus dem Netz ausgeschaltet, lassen sich dort nur Fabric und Bedrock holen."
  ],
  "short": "Wechsle Software und Version eines Minecraft-Servers mit wenigen Klicks, und geh zurück, wenn es schiefgeht.",
  "features": {
@@ -69,6 +69,10 @@
   "Lists for one egg": [
    "Listen für ein Egg",
    "Auf der Seite jedes Eggs kann der Betreiber ihm eine eigene Softwareliste geben und Eggs nennen, zu denen andere Server wechseln dürfen."
+  ],
+  "Another version for a Bedrock server": [
+   "Eine andere Version für einen Bedrock-Server",
+   "Die neueste Version und die Vorschau stehen in der Liste. Für eine ältere gibst du ihre Nummer ein. Die Übersicht sagt, was bleibt und was mit der Welt passiert, und fragt nach der Lizenz."
   ]
  }
 }

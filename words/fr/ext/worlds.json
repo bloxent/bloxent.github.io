@@ -10,7 +10,7 @@
  "qa": [
   [
    "Comment envoyer un monde sur mon serveur ?",
-   "Choisissez un `.zip` ou un `.tar.gz`, ou une archive déjà présente sur le serveur. Elle est vérifiée avant d'être décompressée, et le monde est trouvé quel que soit son dossier dans l'archive."
+   "Choisissez un `.zip` ou un `.tar.gz`, ou une archive déjà présente sur le serveur, ou collez un lien vers une archive. Elle est vérifiée avant d'être décompressée, et le monde est trouvé quel que soit son dossier dans l'archive."
   ],
   [
    "Puis-je réinitialiser seulement le Nether ou l'End ?",
@@ -113,6 +113,10 @@
   "Set the limits for your panel": [
    "Fixer les limites pour votre panel",
    "Sous Admin, Extensions, Worlds : la taille des archives, la durée de conservation et la carte."
+  ],
+  "World from a link": [
+   "Un monde depuis un lien",
+   "En envoyant un monde, collez l'adresse de l'archive elle-même. Le panel la charge et la transmet au serveur sans en garder de copie. La page montre ce qui est déjà arrivé, et « Annuler » le retire. Si l'archive contient plusieurs mondes, elle attend votre choix. Seules les adresses publiques sont appelées, et l'autre serveur doit indiquer la taille du fichier."
   ]
  }
 }

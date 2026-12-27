@@ -53,6 +53,10 @@
   "Look back": [
    "Revenir sur le passé",
    "Qui a fait quoi, quand, et avec quel résultat."
+  ],
+  "End dates": [
+   "Dates de fin",
+   "Donnez aux serveurs un jour où ils prennent fin : des e-mails avant, des jours de grâce, puis la suspension, et un renouvellement les fait revenir. Une autre image montre une commande envoyée à de nombreux serveurs et ce qu'elle a donné sur chacun."
   ]
  }
 }

@@ -10,7 +10,7 @@
  "qa": [
   [
    "Quels logiciels de serveur puis-je choisir ?",
-   "Paper, Purpur, Folia, Vanilla, Fabric, Mohist, Velocity et Waterfall. Quilt, NeoForge et Forge passent par un egg avec leur installateur, si le propriétaire du panel a autorisé le passage à cet egg."
+   "Paper, Purpur, Folia, Vanilla, Fabric, Mohist, Velocity, Waterfall et le Bedrock Dedicated Server. Quilt, NeoForge et Forge passent par un egg avec leur installateur, si le propriétaire du panel a autorisé le passage à cet egg."
   ],
   [
    "Puis-je revenir à l'ancienne version ?",
@@ -31,11 +31,11 @@
  ],
  "limits": [
   "Les mondes ne reviennent pas à une version plus ancienne avec le logiciel, sauf quand le monde est passé à une autre organisation des fichiers et que l'ancienne a été gardée. Pour les autres, restaurez la sauvegarde.",
-  "Bedrock et Geyser ne sont pas inclus.",
+  "Pour Bedrock, la liste n'a que la version la plus récente et la préversion. Pour une plus ancienne, vous entrez son numéro. Geyser, pour les joueurs Bedrock sur un serveur Java, est installé par l'extension Market.",
   "Quilt, NeoForge et Forge ont besoin d'un egg avec leur installateur. C'est le script de cet egg qui décide de ce que deviennent les autres fichiers.",
   "Les anciens fichiers sont dans le dossier `.versions` du serveur et comptent dans son espace disque.",
   "La page ne peut pas distinguer Paper de Purpur quand le fichier est plus ancien que Minecraft 1.18. Elle dit Paper.",
-  "Si les téléchargements distants sont désactivés sur un nœud, seul Fabric peut y être récupéré."
+  "Si les téléchargements distants sont désactivés sur un nœud, seuls Fabric et Bedrock peuvent y être récupérés."
  ],
  "features": {
   "See what runs and choose other software": [
@@ -69,6 +69,10 @@
   "Lists for one egg": [
    "Des listes pour un egg",
    "Sur la page de chaque egg, le propriétaire peut lui donner sa propre liste de logiciels et nommer les eggs vers lesquels d'autres serveurs peuvent passer."
+  ],
+  "Another version for a Bedrock server": [
+   "Une autre version pour un serveur Bedrock",
+   "La version la plus récente et la préversion sont dans la liste. Pour une plus ancienne, entrez son numéro. Le résumé dit ce qui reste et ce qui arrive au monde, et demande d'accepter la licence."
   ]
  }
 }

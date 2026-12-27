@@ -77,6 +77,10 @@
   "Set the limits": [
    "Fixer les limites",
    "Le propriétaire du panel fixe les jours, la part du disque et les noms qui ne sont jamais gardés, sous Admin, Extensions."
+  ],
+  "Off for one server": [
+   "Désactivée pour un serveur",
+   "La corbeille peut être désactivée pour un seul serveur, sur la page de ce serveur dans l'administration."
   ]
  }
 }

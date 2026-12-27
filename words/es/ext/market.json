@@ -17,7 +17,7 @@
   ],
   [
    "¿Instala modpacks?",
-   "Sí, paquetes `.mrpack` de Modrinth. Primero se lee el paquete, y no cambia nada hasta que decides sobre una copia de seguridad y sobre los mods que ya están. Los paquetes de CurseForge no se instalan."
+   "Sí, de Modrinth, y de CurseForge con una clave tuya. Primero se lee el paquete, y no cambia nada hasta que aceptas. Si necesita otro software de servidor, la extensión Versions lo trae."
   ],
   [
    "¿Ve los plugins que subí yo?",
@@ -29,13 +29,13 @@
   ]
  ],
  "limits": [
-  "No cambia el software del servidor. Cuando un modpack necesita otro, lo dice.",
+  "Sin la extensión Versions no cambia el software del servidor. Cuando un modpack necesita otro, lo dice y explica qué hacer.",
   "SpigotMC no da sumas de verificación y solo versiones aproximadas. Los proyectos de pago son solo enlaces.",
   "CurseForge se hizo a partir de su documentación y se probó con respuestas simuladas, no con una clave real.",
   "Los ajustes que escribió el propio plugin se quedan como están cuando deshaces un cambio.",
   "Los paquetes de Thunderstore que traen algo más que plugins hay que instalarlos a mano."
  ],
- "short": "Encuentra, instala, actualiza y quita plugins, mods, modpacks, paquetes de datos y paquetes de recursos de un servidor.",
+ "short": "Encuentra, instala, actualiza y quita plugins, mods, modpacks, paquetes de datos y de recursos, deja entrar a la gente de Bedrock y cuida los add-ons de un servidor Bedrock.",
  "features": {
   "Find add-ons for this server": [
    "Encuentra complementos para este servidor",
@@ -63,11 +63,27 @@
   ],
   "Take a change back": [
    "Deshaz un cambio",
-   "Cada cambio se guarda unos días y se puede deshacer."
+   "Cada cambio se guarda unos días y se puede deshacer. Las carpetas que un pack apartó enteras (plugins, mods, mundos) se quedan hasta que las borres; la pestaña «Cambios» muestra cuánto ocupan."
   ],
   "Settings for the owner": [
    "Ajustes para el dueño",
    "El dueño del panel elige las fuentes y pone los límites."
+  ],
+  "A modpack for a server with other software": [
+   "Un modpack para un servidor con otro software",
+   "El resumen dice qué llega, qué se aparta y qué necesita el servidor, antes de que pase nada."
+  ],
+  "Which mods are in a pack": [
+   "Qué mods hay en un pack",
+   "Elige la versión del pack y mira qué mods trae antes de instalarlo."
+  ],
+  "Let Bedrock players in": [
+   "Deja entrar a la gente de Bedrock",
+   "Geyser y Floodgate se configuran con una pulsación. La página dice si el puerto responde y qué tienen que escribir los jugadores. El puerto es uno que ya tiene el servidor o uno nuevo que da el panel."
+  ],
+  "Add-ons of a Bedrock server": [
+   "Add-ons de un servidor Bedrock",
+   "Activa y desactiva paquetes para un mundo y ponlos en orden."
   ]
  }
 }

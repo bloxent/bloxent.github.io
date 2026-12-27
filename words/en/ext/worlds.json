@@ -9,7 +9,7 @@
  "qa": [
   [
    "How do I upload a world to my server?",
-   "Pick a `.zip` or `.tar.gz`, or an archive that is already on the server. It is checked before it is unpacked, and the world is found in whatever folder of the archive it lies."
+   "Pick a `.zip` or `.tar.gz`, an archive that is already on the server, or paste a link to one. It is checked before it is unpacked, and the world is found in whatever folder of the archive it lies."
   ],
   [
    "Can I reset only the Nether or the End?",

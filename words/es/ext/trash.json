@@ -77,6 +77,10 @@
   "Set the limits": [
    "Pon los límites",
    "El dueño del panel pone los días, la parte del disco y los nombres que no se guardan nunca, en Admin, Extensiones."
+  ],
+  "Off for one server": [
+   "Desactívala en un servidor",
+   "La papelera se puede desactivar para un solo servidor, en la página de ese servidor en la zona de administración."
   ]
  }
 }

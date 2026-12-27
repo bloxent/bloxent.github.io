@@ -64,6 +64,10 @@
   "Set it up for the panel": [
    "Configúralo para el panel",
    ""
+  ],
+  "Link buttons": [
+   "Botones de enlace",
+   "Botones que abren una dirección https en una pestaña nueva, con el nombre, el ID, la dirección, el puerto o el nodo del servidor ya puestos. El dueño del panel los crea en Admin, Botones de enlace, para todos los juegos o para algunos."
   ]
  }
 }

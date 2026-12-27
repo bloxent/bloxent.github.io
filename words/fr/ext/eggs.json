@@ -69,6 +69,10 @@
   "See every change": [
    "Voir tous les changements",
    "Tous les changements sur tous les serveurs."
+  ],
+  "Rules for a change": [
+   "Des règles pour un changement",
+   "Pour chaque jeu, si son script d'installation s'exécute, et dans les réglages un temps d'attente entre deux changements et des groupes qui restent séparés."
   ]
  }
 }

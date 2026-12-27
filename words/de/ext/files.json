@@ -24,8 +24,8 @@
    "Ja. Füge einen https-Link ein, sieh dir Name und Größe an und wähle den Ordner. Die Node lädt die Datei, nicht dein Computer. Der Host muss sagen, wie groß die Datei ist."
   ],
   [
-   "Warnt es mich vor Fehlern in YAML oder JSON?",
-   "Ja. JSON, YAML und `.properties` werden beim Tippen und vor dem Speichern geprüft, mit der Zeile des Fehlers. Speichern kannst du trotzdem."
+   "Kann ich große Dateien hochladen, wenn die Verbindung abbricht?",
+   "Ja. Ein Upload läuft in Teilen und geht nach einer Unterbrechung, einem Neuladen oder an einem anderen Tag weiter. Anfangs hast du dafür 48 Stunden Zeit. Während die Teile zusammengesetzt werden, braucht der Server Platz für das Doppelte der Datei."
   ]
  ],
  "limits": [
@@ -35,7 +35,7 @@
   "Passwörter in Treffern und Vergleichen werden am Namen ihres Schlüssels erkannt und verdeckt. Eines in einem Satz oder unter einem harmlosen Namen wird nicht erkannt.",
   "Dateien von Adressen in privaten Netzwerken werden abgelehnt."
  ],
- "short": "Durchsuche alle Dateien eines Servers, sieh, was den Platz belegt, hole Dateien von einer Adresse und bekomme frühere Versionen zurück.",
+ "short": "Ordner neben der Liste, Tabs, Archive, Tabellen, NBT und Datenbanken im Browser, große Uploads, die nach einer Unterbrechung weitergehen, Suche und frühere Versionen.",
  "features": {
   "Find things in the file manager": [
    "Im Dateimanager etwas finden",
@@ -92,6 +92,42 @@
   "Set the limits": [
    "Die Grenzen festlegen",
    "Der Betreiber des Panels legt unter Admin, Extensions die Grenzen fest und schaltet Teile aus."
+  ],
+  "Go to a file by its name": [
+   "Mit dem Namen zu einer Datei springen",
+   "Strg+P öffnet ein Feld. Tippe einen Teil des Namens oder `>` für Aktionen. `:` und eine Zahl führt zu einer Zeile."
+  ],
+  "Two files side by side": [
+   "Zwei Dateien nebeneinander",
+   "Leg eine zweite Datei neben die erste, ändere beide und speichere jede für sich."
+  ],
+  "Look into an archive": [
+   "In ein Archiv hineinsehen",
+   "zip, jar, tar, tar.gz und gz. Öffne die Ordner darin, lies einen Text, lade eine Datei herunter oder leg sie in einen Ordner des Servers."
+  ],
+  "Edit CSV as a table": [
+   "CSV als Tabelle bearbeiten",
+   "Klick in eine Zelle und tippe. Nur die Zeilen, die du änderst, werden neu geschrieben, der Rest der Datei bleibt, wie er war."
+  ],
+  "Change values in NBT files": [
+   "Werte in NBT-Dateien ändern",
+   "`level.dat` und andere `.dat`- und `.nbt`-Dateien, gepackt oder nicht. Große Zahlen behalten jede Stelle."
+  ],
+  "Read a database": [
+   "Eine Datenbank lesen",
+   "Die Tabellen einer SQLite-Datei, 100 Zeilen je Seite, mit Suche. Nur zum Lesen: Ein laufender Server hält die Datei offen, und eine Änderung von außen könnte sie beschädigen."
+  ],
+  "See the end of a large log": [
+   "Das Ende eines großen Logs sehen",
+   "Der letzte Teil einer Datei, die für den Editor viel zu groß ist. Mit der Erweiterung Node kannst du weiter nach oben gehen und mitlesen."
+  ],
+  "Upload large files": [
+   "Große Dateien hochladen",
+   "Bricht die Verbindung ab, geht der Upload von selbst weiter. Nach dem Neuladen wählst du dieselbe Datei noch einmal, und er macht dort weiter, wo er aufgehört hat."
+  ],
+  "Share one file": [
+   "Eine einzelne Datei teilen",
+   "Wähle, wie lange und wie viele Downloads. Der Link wird einmal gezeigt. Die offenen Links des Servers stehen darunter, jeder mit einem Knopf zum Beenden."
   ]
  }
 }

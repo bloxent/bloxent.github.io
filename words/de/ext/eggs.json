@@ -69,6 +69,10 @@
   "See every change": [
    "Jeden Wechsel sehen",
    "Alle Wechsel auf allen Servern."
+  ],
+  "Rules for a change": [
+   "Regeln für einen Wechsel",
+   "Für jedes Spiel, ob sein Installationsskript läuft, und in den Einstellungen eine Wartezeit zwischen zwei Wechseln und Gruppen, die getrennt bleiben."
   ]
  }
 }

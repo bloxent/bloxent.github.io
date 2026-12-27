@@ -1,29 +1,31 @@
 {
- "title": "Serveur Minecraft Bedrock sur Pterodactyl v2 : joueurs, réglages",
- "description": "Outils pour un serveur Minecraft Bedrock sur Pterodactyl v2 : joueurs en ligne, liste d'autorisation et opérateurs, server.properties en formulaire avec retour en arrière.",
- "line": "Joueurs et réglages d'un serveur Bedrock sans la console",
+ "title": "Serveur Minecraft Bedrock sur Pterodactyl v2 : add-ons",
+ "description": "Outils pour un serveur Minecraft Bedrock sur Pterodactyl v2 : joueurs en ligne, liste d'autorisation, opérateurs, add-ons, autre version et server.properties en formulaire.",
+ "line": "Joueurs, add-ons, version et réglages sans la console",
  "problem": [
   "La plupart des outils pour Minecraft pensent à l'édition Java. Un serveur Bedrock a d'autres fichiers et d'autres commandes, et il ne lui reste souvent que la console.",
-  "Deux de nos extensions connaissent Bedrock : une pour les joueurs, une pour les réglages."
+  "Quatre de nos extensions connaissent Bedrock : une pour les joueurs, une pour les add-ons, une pour la version et une pour les réglages."
  ],
  "helps": {
   "players": "Qui est en ligne en ce moment, avec la liste d'autorisation et les opérateurs. L'extension interroge le serveur comme le fait un client du jeu.",
-  "config": "Le `server.properties` de Bedrock en formulaire avec des noms clairs, et le fichier tel qu'il était avant chaque enregistrement."
+  "config": "Le `server.properties` de Bedrock en formulaire avec des noms clairs, et le fichier tel qu'il était avant chaque enregistrement.",
+  "market": "Packs de comportement et de ressources pour le Bedrock Dedicated Server : envoyez-les, activez-les ou non pour chaque monde, ordonnez-les et revenez en arrière.",
+  "versions": "Une autre version du Bedrock Dedicated Server. Vos mondes, réglages et packs restent, et le monde est copié avant."
  },
  "qa": [
   [
    "Puis-je installer des add-ons Bedrock depuis le panel ?",
-   "Non. Market cherche des plugins, des mods et des packs pour l'édition Java. Les add-ons Bedrock doivent être envoyés à la main."
+   "Oui. Market accepte les fichiers `.mcpack`, `.mcaddon` et `.zip` que vous envoyez, et montre ce qu'ils contiennent avant tout changement. Les add-ons achetés dans la boutique du jeu ne peuvent pas être mis sur un serveur."
   ],
   [
    "Les joueurs Bedrock peuvent-ils rejoindre mon serveur Java avec ça ?",
-   "Non, cela ne fait pas partie de ces extensions."
+   "Oui. Sur le serveur Java, Market installe Geyser et Floodgate en un clic. Il faut un deuxième port, et votre hébergeur doit laisser passer UDP."
   ]
  ],
  "limits": [
   "Bedrock n'a pas de liste de bannis, la page Players n'en propose donc pas.",
   "La santé, les objets et les statistiques d'un joueur n'existent que pour l'édition Java.",
-  "Le gestionnaire de mondes Worlds et le changeur de version Versions sont faits pour l'édition Java.",
+  "Le gestionnaire de mondes Worlds est fait pour l'édition Java. Les mondes Bedrock y sont seulement affichés et peuvent être téléchargés.",
   "Un jeu peut ne lire son fichier de réglages qu'au démarrage, ou l'écrire à l'arrêt. La page indique quand un redémarrage est nécessaire."
  ]
 }

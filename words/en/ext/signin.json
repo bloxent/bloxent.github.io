@@ -1,6 +1,6 @@
 {
  "title": "Pterodactyl SSO and social login: Google, GitHub, OIDC",
- "description": "Social login and SSO for Pterodactyl v2. Sign in with Zrzur, Google, GitHub, or your own OpenID Connect or OAuth 2 provider, with rules for each one.",
+ "description": "Social login, SSO and passkeys for Pterodactyl v2. Sign in with Zrzur, Google, Microsoft, GitHub, GitLab, Steam or your own OpenID Connect provider.",
  "line": "Sign in with Zrzur, Google, GitHub or your own provider",
  "problem": [
   "Your people already have an account somewhere, at Google, GitHub or in your own Keycloak. For the panel they need one more password, and they forget it. Then they write to you, and you reset it by hand.",
@@ -9,7 +9,7 @@
  "qa": [
   [
    "Which providers can I use?",
-   "Zrzur, Google, GitHub, any OpenID Connect provider that signs with a key, and services that only speak OAuth 2. You can add several of the same kind."
+   "Zrzur, Google, Microsoft, GitHub, GitLab, Twitch, Steam, any OpenID Connect provider that signs with a key, and services that only speak OAuth 2. You can also switch on passkeys: a finger, a face or a PIN instead of a password."
   ],
   [
    "Can new people get an account by themselves?",
@@ -29,7 +29,7 @@
   ]
  ],
  "limits": [
-  "Google, GitHub, Authentik, Keycloak and Paymenter have not been tried with a real account yet. It was tried with a pretended provider and with a Zrzur 27.0.0 on a computer of ours.",
+  "Google, Microsoft, GitHub, GitLab, Twitch, Steam, Authentik, Keycloak and Paymenter have not been tried with a real account yet, and passkeys not with a real phone or security key. It was tried with pretended ones and with a Zrzur 27.0.0 on a computer of ours.",
   "Removing somebody at the provider does not delete the account here, and sessions that are open go on.",
   "The panel cannot lock accounts, so this extension cannot either.",
   "The address of a provider cannot change while people are linked with it.",

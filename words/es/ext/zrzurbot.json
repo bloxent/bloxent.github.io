@@ -35,7 +35,7 @@
  "limits": [
   "Quien se haga con la cuenta de chat de alguien puede hacer lo que esa persona tiene permitido a través del bot. Limita las acciones, los canales y los roles a lo que necesitas.",
   "Una tarjeta en un canal muestra el estado, la carga y los jugadores a todo el que puede leer ese canal, tenga los permisos que tenga en el panel.",
-  "Hay un bot del panel con un servidor de chat, y un bot con un servidor de chat por cada servidor de juego.",
+  "Cada bot trabaja en un servidor de chat. El panel puede tener hasta 20 más además del primero, y cada servidor de juego puede tener uno propio.",
   "La lista de jugadores funciona con servidores de Minecraft Java a los que el panel puede llegar por su dirección principal.",
   "Los botones de un mensaje privado funcionan 15 minutos. Después, usa el comando otra vez.",
   "Después de arrancar, parar o reiniciar, el mensaje sigue al servidor unos diez segundos. Con servidores más lentos pulsa Actualizar."
@@ -56,11 +56,7 @@
   ],
   "Choose your notices": [
    "Elige tus avisos",
-   "Una cuenta conectada elige qué llega por Zrzur y por correo."
-  ],
-  "Allow commands and set limits": [
-   "Permite comandos y pon límites",
-   "Cada comando se puede limitar a roles y canales."
+   "Cada persona elige qué llega por Zrzur y por correo. Cada grupo se abre con una pulsación."
   ],
   "Let the bot tell what happens": [
    "Deja que el bot cuente lo que pasa",
@@ -73,10 +69,6 @@
   "Say where and how": [
    "Di dónde y cómo",
    "Canal, mención, horas de silencio, tus propias palabras y una vista previa."
-  ],
-  "Keep live cards in channels": [
-   "Mantén tarjetas en vivo en los canales",
-   ""
   ],
   "Add a card": [
    "Añade una tarjeta",
@@ -93,6 +85,30 @@
   "Give one server its own bot": [
    "Dale a un servidor su propio bot",
    "La página Zrzur Bot de un servidor dice para qué sirve y empieza con el token. Después el propietario ve que el bot está en línea, quién puede usarlo y qué avisa por sí solo."
+  ],
+  "Look after several bots": [
+   "Atiende varios bots",
+   "Cada uno tiene su propio servidor de chat y su idioma. El primer mensaje con botones se hace en la misma primera página."
+  ],
+  "Set up the commands": [
+   "Prepara los comandos",
+   "Activa o desactiva cada uno y mira quién puede usarlo y dónde."
+  ],
+  "See who may do what where": [
+   "Mira quién puede hacer qué y dónde",
+   "Canales frente a comandos. Elige roles o una persona, y la tabla muestra qué se puede y por qué no lo demás. Pulsa una casilla para abrir o cerrar un comando en ese canal."
+  ],
+  "Write a message with buttons": [
+   "Escribe un mensaje con botones",
+   "Un título, un texto, una imagen y hasta diez botones. Mientras escribes ves cómo quedará."
+  ],
+  "Keep messages and live cards in channels": [
+   "Mantén mensajes y tarjetas en vivo en los canales",
+   "Mensajes con botones y tarjetas en vivo que muestran cómo están los servidores, en los canales que elijas."
+  ],
+  "Give it your own words": [
+   "Dale tus propias palabras",
+   "Cada frase, botón y título del chat se puede cambiar, para cada idioma y cada bot. Con una pulsación vuelve el original."
   ]
  }
 }

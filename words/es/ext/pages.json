@@ -36,7 +36,7 @@
   "Las claves de API y el SFTP siguen funcionando para quien aún no ha aceptado.",
   "Al quitarla se borran las páginas, las versiones y las aceptaciones. Exporta antes las aceptaciones."
  ],
- "short": "Tus propias páginas en el panel: aviso legal, privacidad, términos, normas y ayuda.",
+ "short": "Tus propias páginas en el panel: aviso legal, privacidad, términos, normas y ayuda, enlazadas donde la gente mira, y con aceptación si la pides.",
  "features": {
   "The list, in your order": [
    "La lista, en tu orden",
@@ -49,6 +49,10 @@
   "Agreeing to a page": [
    "Aceptar una página",
    "La gente ve la pregunta en su próxima visita. Aceptan o cierran sesión."
+  ],
+  "Short links": [
+   "Enlaces cortos",
+   "`/go/name` lleva a la dirección https que elijas. Cada enlace se puede desactivar y muestra cuántas veces se pulsó, pero no quién lo hizo."
   ]
  }
 }

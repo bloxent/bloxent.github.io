@@ -22,7 +22,7 @@
   ],
   [
    "Puis-je limiter le nombre de questions ?",
-   "Oui. Au départ, c'est 30 questions par jour et par personne, 60 par serveur et 300 pour le panel, et 3 000 par mois. Le coût d'une question se lit dans votre compte chez le service, fixez donc une limite là aussi."
+   "Oui. Au départ, c'est 30 questions par jour et par personne, 60 par serveur et 300 pour le panel, et 3000 par mois. Entrez les prix de votre service : vous voyez ce que ça coûte et pouvez fixer une limite par personne et par jour. C'est une estimation, fixez donc aussi une limite chez votre service."
   ],
   [
    "Un texte dans un journal peut-il le tromper ?",
@@ -48,11 +48,23 @@
   ],
   "Press, or undo": [
    "Cliquer, ou annuler",
-   "Un changement montre la ligne avant et après. Il ne se fait que quand vous cliquez, et la modification d'un fichier peut être annulée."
+   "Un changement montre les lignes avant et après, avec celles qui les entourent, et marque la partie qui devient différente. Il ne se fait que quand vous cliquez, et la modification d'un fichier peut être annulée. Si quelqu'un a changé le fichier entre-temps, l'assistant le dit et n'y touche pas."
   ],
   "Connect a service, as the owner of the panel": [
    "Relier un service, en tant que propriétaire du panel",
    "Anthropic, un service au format OpenAI, ou Ollama sur une machine à vous. Décidez de ce qu'il peut voir et faire."
+  ],
+  "Start from what Logs found": [
+   "Partir de ce que Logs a trouvé",
+   "Avec Logs 1.1 ou plus récent, « Interroger l'assistant » à côté d'un problème vous amène ici avec le problème déjà dans votre question. Vous n'avez pas à l'expliquer."
+  ],
+  "See what was sent": [
+   "Voir ce qui a été envoyé",
+   "Chaque réponse a « Ce qui a été envoyé » : les règles pour le modèle, votre question avec l'état du serveur et tout ce qu'il a regardé, tel que le service l'a reçu. « Voir ce qui est envoyé » montre la même chose avant votre question."
+  ],
+  "Know what it costs, as the owner of the panel": [
+   "Savoir ce que ça coûte, si le panel est à vous",
+   "Entrez les prix de votre service et voyez la journée, le mois et chaque personne. Limitez ce qu'une personne peut consommer par jour."
   ]
  }
 }

@@ -17,7 +17,7 @@
   ],
   [
    "Can I see what a Minecraft player carries?",
-   "Yes, on Java: what they wear, carry and keep in the ender chest, with enchantments and the contents of boxes. You can give items or empty the inventory, but not rearrange it."
+   "Yes, on Java: what they wear, carry and keep in the ender chest, with enchantments and the contents of boxes. While somebody is on, you can also take a thing away, change its number or put something into an empty place."
   ],
   [
    "Can a ban end by itself?",
@@ -31,7 +31,7 @@
  "limits": [
   "None of the 19 other games was tried with a real server. They are built from documents and tried against pretended servers that answer as documented.",
   "Bedrock servers show the allowlist, operators and who is on, but no health, things, statistics or days.",
-  "Health, place and things come from the file the server saves now and then, so for somebody who is on they can be some minutes old.",
+  "The inventory of somebody who is not on can be seen, not changed. Health, place and things then come from the file the server saved last. Before Minecraft 1.13 that is so for everybody.",
   "The last visits and the day view come from the logs. When the server deletes its logs, they are gone here too.",
   "When the server answers nothing to a command, the page can only say that it was sent.",
   "RCON, BattlEye, the list of FiveM and the REST of TShock are not encrypted. Keep the panel and the node on networks you trust."

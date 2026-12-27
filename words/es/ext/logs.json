@@ -4,7 +4,7 @@
  "line": "Logs e informes de caídas explicados y listos para compartir",
  "problem": [
   "El servidor está apagado y el motivo está en algún lugar de un log de miles de líneas, quizá en un archivo comprimido de ayer. Y cuando pides ayuda a alguien, pegas el log en algún sitio con direcciones y contraseñas todavía dentro.",
-  "Logs encuentra todos los logs e informes de caídas de un servidor y los lista por días. 75 reglas conocen los problemas habituales y dicen qué hacer, con la línea que lo demuestra. Cuando compartes un log, antes se quitan las direcciones y los tipos conocidos de secretos, y ves lo que verán los demás."
+  "Logs encuentra todos los logs e informes de caídas de un servidor y los lista por días. 138 reglas conocen los problemas habituales y dicen qué hacer, con la línea que lo demuestra. Algunos los reparas con una pulsación. Cuando compartes un log, antes se quitan las direcciones y los tipos conocidos de secretos, y ves lo que verán los demás."
  ],
  "qa": [
   [
@@ -39,7 +39,7 @@
  "features": {
   "See why the server does not run": [
    "Mira por qué no funciona el servidor",
-   "La página mira el log más nuevo y dice qué está mal, qué hacer y qué línea lo demuestra. Un servidor apagado por un problema así lo dice también en su página de consola."
+   "La página mira el log más nuevo y dice qué está mal, qué hacer y qué línea lo demuestra."
   ],
   "Read every log": [
    "Lee todos los logs",
@@ -68,6 +68,26 @@
   "Set it up for the panel": [
    "Configúralo para el panel",
    "El dueño puede añadir sitios para logs, fijar el archivo más grande, escribir reglas propias y desactivar los enlaces."
+  ],
+  "Know how the server is": [
+   "Sabe cómo está el servidor",
+   "Una frase, y detrás en qué se basa: qué log, cuántos errores, un informe de caída, cómo terminó el programa. También se dice lo que no se pudo ver."
+  ],
+  "Repair it": [
+   "Repáralo",
+   "El botón solo aparece donde la reparación es segura y tú puedes hacer lo mismo a mano en el panel. Primero ves exactamente qué va a cambiar, y después puedes deshacerlo. Para todo lo demás solo hay un consejo."
+  ],
+  "See the reason above the console": [
+   "Mira el motivo encima de la consola",
+   "En cuanto un problema conocido aparece en la consola, su motivo está encima."
+  ],
+  "Check any other log": [
+   "Revisa cualquier otro log",
+   "Pega un log, o elige un archivo de tu ordenador (también `.gz`) o del servidor, hasta 4 MB si lo pegas. No se guarda nada."
+  ],
+  "Nothing is forgotten at mclo.gs": [
+   "Nada se olvida en mclo.gs",
+   "Donde está activado el envío a mclo.gs, los administradores ven cada log compartido que aquí ya terminó y allí aún no se ha borrado, de todos los servidores, también de los eliminados, con el motivo y una forma de volver a intentarlo."
   ]
  }
 }

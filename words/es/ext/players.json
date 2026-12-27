@@ -17,7 +17,7 @@
   ],
   [
    "¿Puedo ver qué lleva un jugador de Minecraft?",
-   "Sí, en Java: lo que lleva puesto, lo que carga y lo que guarda en el cofre de ender, con los encantamientos y el contenido de las cajas. Puedes dar objetos o vaciar el inventario, pero no reordenarlo."
+   "Sí, en Java: lo que lleva puesto, lo que carga y lo que guarda en el cofre de ender, con los encantamientos y el contenido de las cajas. Mientras está en línea, también puedes quitar un objeto, cambiar su cantidad o poner algo en una casilla vacía."
   ],
   [
    "¿Puede un ban terminar solo?",
@@ -31,12 +31,12 @@
  "limits": [
   "Ninguno de los otros 19 juegos se probó con un servidor real. Están hechos a partir de documentos y probados contra servidores simulados que responden como está documentado.",
   "Los servidores Bedrock muestran la allowlist, los operadores y quién está, pero no la salud, los objetos, las estadísticas ni los días.",
-  "La salud, el lugar y los objetos salen del archivo que el servidor guarda de vez en cuando, así que para alguien que está en línea pueden tener unos minutos.",
+  "El inventario de quien no está en línea se puede ver, pero no cambiar. La salud, el lugar y los objetos salen entonces del último archivo que guardó el servidor. Antes de Minecraft 1.13 es así para todos.",
   "Las últimas visitas y la vista por días salen de los logs. Cuando el servidor borra sus logs, aquí también desaparecen.",
   "Cuando el servidor no responde nada a un comando, la página solo puede decir que se envió.",
   "RCON, BattlEye, la lista de FiveM y el REST de TShock no van cifrados. Ten el panel y el nodo en redes de confianza."
  ],
- "short": "Mira y atiende a la gente de un servidor de juegos: quién está, expulsar y banear, notas e historial. Minecraft y 19 juegos más.",
+ "short": "Gestor de jugadores de Minecraft: quién está, expulsar, banear, teletransportar, ver el inventario, salud y estadísticas. Y 19 juegos más.",
  "features": {
   "See who is on and who was there": [
    "Mira quién está y quién estuvo",
@@ -85,6 +85,22 @@
   "Settings for the owner": [
    "Ajustes para el dueño",
    "El dueño del panel decide qué pregunta el panel y qué permisos cuentan."
+  ],
+  "Teleport to a place": [
+   "Teletransporta a un lugar",
+   "Elige uno de los mundos que el servidor tiene de verdad. El lugar actual ya está puesto, y los números fuera del mundo se rechazan antes de enviar nada."
+  ],
+  "See and change the inventory": [
+   "Mira y cambia el inventario",
+   "Señala una casilla, o ve a ella con las flechas del teclado, para leer qué hay. Haz clic para quitarlo, cambiar la cantidad o poner algo."
+  ],
+  "Give and take experience": [
+   "Da y quita experiencia",
+   "Niveles o puntos, para dar o para quitar."
+  ],
+  "Read the statistics": [
+   "Lee las estadísticas",
+   "Los primeros de cada lista, y todos con una búsqueda."
   ]
  }
 }

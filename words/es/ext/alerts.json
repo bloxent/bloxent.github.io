@@ -4,7 +4,7 @@
  "line": "Avisos de caídas, apagados y disco lleno por webhook o correo",
  "problem": [
   "Tu servidor de juegos se cae de noche y nadie se da cuenta. Por la mañana te lo dicen los jugadores, o ya se han ido a otro sitio. Con un disco lleno o una copia de seguridad fallida pasa lo mismo: te enteras cuando ya es tarde.",
-  "Alerts pone en cada servidor una página donde una alerta es una frase, por ejemplo: cuando el servidor se caiga, avisa al equipo. El mensaje va a un webhook de Zrzur, a tu correo o a una dirección https tuya. Varias caídas seguidas se juntan en un solo mensaje con su número, y las horas de silencio retienen lo demás."
+  "Alerts pone en cada servidor una página donde una alerta es una frase, por ejemplo: cuando el servidor se caiga, avisa al equipo. El mensaje va a un webhook de Zrzur, a tu correo, a Telegram, ntfy, Slack o a una dirección https tuya. Varias caídas seguidas se juntan en un solo mensaje con su número, y las horas de silencio retienen lo demás."
  ],
  "qa": [
   [
@@ -29,14 +29,14 @@
   ]
  ],
  "limits": [
-  "Zrzur y la dirección web solo se probaron con un receptor simulado que responde como dice la documentación, nunca con los servicios reales.",
+  "Zrzur, la dirección web, Telegram, ntfy y el formato de Slack solo se probaron con un receptor simulado que responde como dice la documentación, nunca con los servicios reales.",
   "El correo solo se probó con el modo de envío que escribe en el log.",
   "Las caídas se probaron con un juego simulado en un nodo real, no con un servidor de Minecraft real.",
   "Un juego que se cierra solo sin decir nada parece una caída.",
   "Lo que pasó mientras un nodo o el panel estuvo ausente más de tres minutos no se adivina.",
   "Solo se llama a direcciones públicas por https en el puerto 443, salvo que el dueño del panel permita más puertos."
  ],
- "short": "Entérate enseguida cuando le pase algo a tu servidor: por Zrzur, por correo o en una dirección tuya.",
+ "short": "Entérate enseguida cuando le pase algo a tu servidor: por Zrzur, correo, Telegram, ntfy, Slack o en una dirección tuya.",
  "features": {
   "Take a ready set": [
    "Toma un conjunto preparado",
@@ -61,6 +61,14 @@
   "Watch the whole panel": [
    "Vigila todo el panel",
    "El dueño tiene la misma página para todos los servidores juntos y para los nodos."
+  ],
+  "Telegram, ntfy and Slack's format": [
+   "Telegram, ntfy y el formato de Slack",
+   "Tres sitios más. Solo se probaron con servicios simulados, no con los reales: envía una prueba después de añadir uno."
+  ],
+  "An open alert above the console": [
+   "Una alerta abierta encima de la consola",
+   "Mientras algo que vigila una de tus alertas vaya mal, la página de la consola dice qué es y desde cuándo."
   ]
  }
 }

@@ -4,7 +4,7 @@
  "line": "Reinicios programados, copias y reglas para caídas sin cron",
  "problem": [
   "Un reinicio nocturno necesita una línea de cron, y antes habría que avisar a los jugadores. Arrancar tras una caída, o parar cuando nadie juega, ni siquiera depende del reloj. Así que alguien se queda ahí y lo hace a mano.",
-  "En Automation una regla es una frase: cuándo pasa, una condición si quieres, y luego un paso tras otro. La montas eligiendo, o tomas una ya preparada. Una prueba enseña qué pasaría ahora sin hacerlo, y un historial dice qué salió mal."
+  "En Automation una regla se lee de arriba abajo: cuándo pasa, una condición si quieres, y luego un paso tras otro. La montas eligiendo, o tomas una ya preparada. Una prueba enseña qué pasaría ahora sin hacerlo, y un historial dice qué salió mal."
  ],
  "qa": [
   [
@@ -17,7 +17,7 @@
   ],
   [
    "¿Qué puede poner en marcha una regla?",
-   "Una hora, un arranque, una parada o una caída, un uso alto de procesador, memoria o disco, un texto en la consola, que no haya nadie en línea, o una copia de seguridad que terminó o falló. También puedes ejecutarla a mano."
+   "Una hora, un arranque, una parada o una caída, una instalación, un uso alto de procesador, memoria o disco, un texto en la consola, cuánta gente está en línea, o una copia de seguridad que terminó o falló. También puedes ejecutarla a mano."
   ],
   [
    "¿Puedo pasar aquí mis programaciones del panel?",
@@ -30,7 +30,7 @@
  ],
  "limits": [
   "Se probaron ejecuciones completas en un panel y un nodo reales, pero con un servidor que solo finge ser el juego.",
-  "Saber que no hay nadie en línea solo funciona con servidores de Minecraft Java.",
+  "Cuánta gente está en línea se sabe en los servidores de Minecraft Java. Para otros juegos hace falta la extensión Players.",
   "De la consola se leen las últimas 100 líneas tres veces por minuto. Cuando se escribe más que eso, algunas líneas no se ven, y la página lo dice.",
   "Si el panel estuvo ausente más de 10 minutos, una hora programada se salta y no se recupera.",
   "Los archivos viejos se borran para siempre, salvo que la extensión Trash esté ahí para guardarlos.",
@@ -40,7 +40,7 @@
  "features": {
   "Take a ready rule": [
    "Toma una regla preparada",
-   "Un servidor sin reglas ofrece algunas ya hechas. Usa una tal cual o cámbiala antes. El editor muestra la regla como una frase, encima de las opciones que la forman."
+   "Un servidor sin reglas ofrece algunas ya hechas. Usa una tal cual o cámbiala antes. El editor muestra la regla como una lista, encima de las opciones que la forman."
   ],
   "Make your own rule": [
    "Crea tu propia regla",
@@ -57,6 +57,10 @@
   "Set the limits for the panel": [
    "Pon los límites del panel",
    ""
+  ],
+  "Two ways through one rule": [
+   "Dos caminos en una regla",
+   "«Si» y «Si no» tienen cada uno sus pasos, y «Esperar hasta» detiene la regla hasta que algo se cumpla. La lista encima de las opciones la muestra tal como se ejecutará."
   ]
  }
 }

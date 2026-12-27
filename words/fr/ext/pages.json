@@ -36,7 +36,7 @@
   "Les clés API et le SFTP continuent de marcher pour qui n'a pas encore accepté.",
   "Si vous la retirez, les pages, versions et accords sont supprimés. Exportez d'abord les accords."
  ],
- "short": "Vos propres pages sur le panel : mentions légales, confidentialité, CGU, règlement et aide.",
+ "short": "Vos propres pages sur le panel : mentions légales, confidentialité, CGU, règlement et aide, liées là où les gens regardent, avec un accord si vous le demandez.",
  "features": {
   "The list, in your order": [
    "La liste, dans votre ordre",
@@ -49,6 +49,10 @@
   "Agreeing to a page": [
    "Accepter une page",
    "Les gens voient la question à leur prochaine visite. Ils acceptent ou se déconnectent."
+  ],
+  "Short links": [
+   "Liens courts",
+   "`/go/name` mène à une adresse https de votre choix. Chaque lien peut être désactivé et montre combien de fois il a été cliqué, mais pas par qui."
   ]
  }
 }

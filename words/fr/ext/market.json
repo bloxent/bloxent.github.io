@@ -1,5 +1,5 @@
 {
- "short": "Trouver, installer, mettre à jour et retirer des plugins, mods, modpacks, packs de données et packs de ressources pour un serveur.",
+ "short": "Trouvez, installez, mettez à jour et retirez plugins, mods, modpacks, packs de données et de ressources, laissez entrer les joueurs Bedrock et gérez les add-ons d'un serveur Bedrock.",
  "title": "Installer des plugins et mods Minecraft sur Pterodactyl : Market",
  "description": "Installateur de plugins et de mods pour Pterodactyl v2. Cherchez sur Modrinth, Hangar, SpigotMC, uMod et CurseForge, installez des modpacks, annulez un changement.",
  "line": "Installer plugins, mods et modpacks depuis le panel",
@@ -18,7 +18,7 @@
   ],
   [
    "Est-ce que ça installe des modpacks ?",
-   "Oui, les packs `.mrpack` de Modrinth. Le pack est lu d'abord et rien ne change avant que vous ayez décidé pour une sauvegarde et pour les mods déjà présents. Les packs de CurseForge ne sont pas installés."
+   "Oui, depuis Modrinth, et depuis CurseForge avec une clé à vous. Le pack est lu d'abord et rien ne change avant votre accord. S'il demande un autre logiciel de serveur, l'extension Versions l'apporte."
   ],
   [
    "Les plugins que j'ai envoyés moi-même sont-ils vus ?",
@@ -30,7 +30,7 @@
   ]
  ],
  "limits": [
-  "L'extension ne change pas le logiciel du serveur. Quand un modpack en demande un autre, elle le dit.",
+  "Sans l'extension Versions, le logiciel du serveur ne change pas. Quand un modpack en demande un autre, Market le dit et explique quoi faire.",
   "SpigotMC n'indique pas de sommes de contrôle et seulement des versions approximatives. Les projets payants ne sont que des liens.",
   "CurseForge a été construit d'après sa documentation et testé avec des réponses simulées, pas avec une vraie clé.",
   "Les réglages qu'un plugin a écrits lui-même restent tels quels quand vous annulez un changement.",
@@ -63,11 +63,27 @@
   ],
   "Take a change back": [
    "Annuler un changement",
-   "Chaque changement est gardé quelques jours et peut être annulé."
+   "Chaque changement est gardé quelques jours et peut être annulé. Les dossiers qu'un pack a mis de côté en entier (plugins, mods, mondes) restent jusqu'à ce que vous les supprimiez. L'onglet « Modifications » montre leur taille."
   ],
   "Settings for the owner": [
    "Réglages pour le propriétaire",
    "Le propriétaire du panel choisit les sources et fixe les limites."
+  ],
+  "A modpack for a server with other software": [
+   "Un modpack pour un serveur avec un autre logiciel",
+   "Le résumé dit ce qui arrive, ce qui est mis de côté et ce qu'il faut au serveur, avant que quoi que ce soit ne se passe."
+  ],
+  "Which mods are in a pack": [
+   "Quels mods sont dans un pack",
+   "Choisissez la version du pack et voyez quels mods il contient avant de l'installer."
+  ],
+  "Let Bedrock players in": [
+   "Laisser entrer les joueurs Bedrock",
+   "Geyser et Floodgate s'installent en un clic. La page dit si le port répond et ce que les joueurs doivent taper. Le port est un de ceux du serveur, ou un nouveau donné par le panel."
+  ],
+  "Add-ons of a Bedrock server": [
+   "Add-ons d'un serveur Bedrock",
+   "Activez et désactivez des packs pour un monde et mettez-les dans l'ordre."
   ]
  }
 }

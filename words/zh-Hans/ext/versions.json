@@ -2,25 +2,15 @@
  "title": "Pterodactyl 更换 Minecraft 版本和服务端",
  "description": "Pterodactyl v2 的 Minecraft 版本切换：在 Paper、Purpur、Folia、Fabric、原版、Velocity 之间更换，可先备份，也能退回。",
  "line": "更换 Minecraft 服务端和版本，不满意就退回",
- "problem": [
-  "Minecraft 出新版本了。手动的话，你得找对 jar、上传、改启动命令和 Java 镜像，然后祈祷世界没事。如果服务器启动不了，就得努力回想原来写的是什么。",
-  "Versions 从服务器文件本身读出现在运行的是什么，让你选择服务端、版本和构建。摘要会说明需要哪个 Java，以及世界、插件和模组会怎样。新文件在服务器还运行时就会下载并检查好，旧文件会保留。"
- ],
+ "problem": ["Minecraft 出新版本了。手动的话，你得找对 jar、上传、改启动命令和 Java 镜像，然后祈祷世界没事。如果服务器启动不了，就得努力回想原来写的是什么。", "Versions 从服务器文件本身读出现在运行的是什么，让你选择服务端、版本和构建。摘要会说明需要哪个 Java，以及世界、插件和模组会怎样。新文件在服务器还运行时就会下载并检查好，旧文件会保留。"],
  "qa": [
-  ["可以选哪些服务端？", "Paper、Purpur、Folia、Vanilla、Fabric、Mohist、Velocity 和 Waterfall。Quilt、NeoForge 和 Forge 要通过带有安装程序的 Egg，前提是面板管理员允许换到那个 Egg。"],
+  ["可以选哪些服务端？", "Paper、Purpur、Folia、Vanilla、Fabric、Mohist、Velocity、Waterfall 和 Bedrock Dedicated Server。Quilt、NeoForge 和 Forge 要通过带有安装程序的 Egg，前提是面板管理员允许换到那个 Egg。"],
   ["能退回旧版本吗？", "能。旧文件、启动命令、镜像和变量会保留到下一次更换。只保留一次退路，不会更多。"],
   ["Java 版本也会一起换吗？", "需要时会换。镜像里没有需要的 Java 时，服务器会换成它的 Egg 里的另一个镜像。"],
   ["更换失败怎么办？", "只要有一步失败，就会自动全部恢复。三分钟内停不下来的服务器不会被强制结束，也什么都不会动。"],
   ["它会替我同意 Minecraft 的 EULA 吗？", "不会。如果服务器还没有同意，Versions 就不会启动它。你要在控制台里启动，面板会在那里问你。"]
  ],
- "limits": [
-  "换回旧版本时，世界不会跟着退回，除非世界换过存储结构，并且旧的那份保留着。其他世界请恢复备份。",
-  "不包括 Bedrock 和 Geyser。",
-  "Quilt、NeoForge 和 Forge 需要带有安装程序的 Egg。其他文件怎么处理，由那个 Egg 自己的脚本决定。",
-  "旧文件放在服务器的 `.versions` 文件夹里，会占用磁盘额度。",
-  "Minecraft 1.18 之前的文件，页面分不出是 Paper 还是 Purpur，会显示为 Paper。",
-  "如果节点关闭了远程下载，那里就只能获取 Fabric。"
- ],
+ "limits": ["换回旧版本时，世界不会跟着退回，除非世界换过存储结构，并且旧的那份保留着。其他世界请恢复备份。", "Bedrock 的列表里只有最新版和预览版，更早的版本要输入版本号。让基岩版玩家加入 Java 服务器的 Geyser，由扩展 Market 设置。", "Quilt、NeoForge 和 Forge 需要带有安装程序的 Egg。其他文件怎么处理，由那个 Egg 自己的脚本决定。", "旧文件放在服务器的 `.versions` 文件夹里，会占用磁盘额度。", "Minecraft 1.18 之前的文件，页面分不出是 Paper 还是 Purpur，会显示为 Paper。", "如果节点关闭了远程下载，那里就只能获取 Fabric 和 Bedrock。"],
  "short": "点几下就能更换 Minecraft 服务器的服务端和版本，出问题还能退回。",
  "features": {
   "See what runs and choose other software": ["查看现在运行什么，选择其他服务端", "页面从服务器文件里读出现在运行的是什么。先选服务端，再选版本和构建，还能看到有哪些新内容。"],
@@ -30,6 +20,7 @@
   "Go back": ["退回", "旧文件会保留到下一次更换。摘要会说明退回对世界和配置文件意味着什么。"],
   "Read the history": ["查看历史", "列出每次更换的结果、是谁做的、什么时候。"],
   "Settings for the owner": ["管理员设置", "面板管理员选择用户可以用哪些服务端，以及这些列表怎么维护。"],
-  "Lists for one egg": ["单个 Egg 的列表", "在每个 Egg 的页面上，管理员可以给它单独设服务端列表，并指定其他服务器可以换到哪些 Egg。"]
+  "Lists for one egg": ["单个 Egg 的列表", "在每个 Egg 的页面上，管理员可以给它单独设服务端列表，并指定其他服务器可以换到哪些 Egg。"],
+  "Another version for a Bedrock server": ["给基岩版服务器换版本", "列表里有最新版和预览版。要用更早的版本，就输入它的版本号。摘要会说明什么会保留、世界会怎样，并请你同意许可协议。"]
  }
 }

@@ -1,10 +1,10 @@
 {
- "title": "MySQL and MariaDB database manager for Pterodactyl",
- "description": "Database manager for Pterodactyl v2: look into MySQL and MariaDB tables, change rows, run SQL, import, export and copy databases inside the panel.",
+ "title": "Pterodactyl databases: MySQL, PostgreSQL, MongoDB, Redis",
+ "description": "Database manager for Pterodactyl v2: MySQL, MariaDB, PostgreSQL, MongoDB and Redis. Change rows and documents, run SQL, import, export and keep copies.",
  "line": "Browse tables, run SQL, import and export in the panel",
  "problem": [
   "A plugin keeps its data in a database, and you need to correct one value for one player. The panel gives you an address and a password, but no way to look inside. So you set up another program for a single row.",
-  "Databases shows the tables in the panel. You search for a row, change it, see old and new side by side and can undo it for 15 seconds. You can also run your own SQL, import and export files, copy a database into another one of the same server or empty it."
+  "Databases shows the tables in the panel. You search for a row, change it, see old and new side by side and can undo it for 15 seconds. You can run your own SQL, import, export and keep copies by plan. Beside MySQL and MariaDB, servers can also have PostgreSQL, MongoDB and Redis."
  ],
  "qa": [
   [
@@ -25,15 +25,45 @@
   ],
   [
    "Can my helpers see the database without changing it?",
-   "Yes. Subusers have six rights of their own, and seeing is separate from changing. Each also needs the right of the panel to list databases."
+   "Yes. Subusers have seven rights of their own, and seeing is separate from changing. Each also needs the right of the panel to list databases."
   ]
  ],
  "limits": [
-  "It works with MySQL and MariaDB. Files of PostgreSQL and SQLite are not read.",
+  "PostgreSQL, MongoDB and Redis are not part of it. You run them yourself, and the panel only talks to them. Files of SQLite are not read.",
   "The panel must be able to reach the database host, and the database must accept connections from the address of the panel.",
   "Tables without a primary key can be read, but not changed row by row.",
   "An import that stops half way leaves behind what came before the line it names.",
   "While an export runs, the game may go on writing, so tables can differ by those moments.",
   "Values longer than 1 MiB can be exported, but not edited in the page."
- ]
+ ],
+ "features": {
+  "Add a host for another kind": [
+   "Add a host for another kind",
+   "PostgreSQL, MongoDB, Redis or Valkey. When you save, the host is tried for real: whether it answers, its version, the rights, and a trial database that is made, used and removed."
+  ],
+  "Work with documents of MongoDB": [
+   "Work with documents of MongoDB",
+   "Collections and documents, as a form or as JSON, with filters and pipelines that only read."
+  ],
+  "Work with keys of Redis": [
+   "Work with keys of Redis",
+   "Keys by name and type, with their time to live, and a command line."
+  ],
+  "See how a database is doing": [
+   "See how a database is doing",
+   "Size, rows and open connections, now and over 30 days. One button closes a connection."
+  ],
+  "Keep copies": [
+   "Keep copies",
+   "For every kind, by hand or by plan. A copy can be locked, and before one is brought back the present state is copied too."
+  ],
+  "Save a query": [
+   "Save a query",
+   "For yourself, or for everybody who may use the databases of the server."
+  ],
+  "Take a database over from another host": [
+   "Take a database over from another host",
+   "MySQL, MariaDB or PostgreSQL, after a check. It is off until the owner of the panel allows it."
+  ]
+ }
 }

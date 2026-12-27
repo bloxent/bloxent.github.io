@@ -9,7 +9,7 @@
  "qa": [
   [
    "¿Cómo subo un mundo a mi servidor?",
-   "Elige un `.zip` o `.tar.gz`, o un archivo comprimido que ya esté en el servidor. Se comprueba antes de descomprimirlo, y el mundo se encuentra en cualquier carpeta del archivo donde esté."
+   "Elige un `.zip` o `.tar.gz`, o un archivo comprimido que ya esté en el servidor, o pega un enlace a uno. Se comprueba antes de descomprimirlo, y el mundo se encuentra en cualquier carpeta del archivo donde esté."
   ],
   [
    "¿Puedo reiniciar solo el Nether o el End?",
@@ -113,6 +113,10 @@
   "Set the limits for your panel": [
    "Pon los límites de tu panel",
    "En Admin, Extensiones, Worlds: tamaños de archivos comprimidos, cuánto tiempo se guardan las cosas y el mapa."
+  ],
+  "World from a link": [
+   "Un mundo desde un enlace",
+   "Al subir un mundo, pega la dirección del propio archivo comprimido. El panel lo carga y lo pasa al servidor sin quedarse con una copia. La página muestra cuánto ha llegado, y «Cancelar» lo quita. Si hay varios mundos dentro, espera a que elijas. Solo se usan direcciones públicas, y el otro servidor tiene que decir el tamaño del archivo."
   ]
  }
 }

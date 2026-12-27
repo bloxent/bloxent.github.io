@@ -9,7 +9,7 @@
  "qa": [
   [
    "¿Qué software de servidor puedo elegir?",
-   "Paper, Purpur, Folia, Vanilla, Fabric, Mohist, Velocity y Waterfall. Quilt, NeoForge y Forge funcionan a través de un egg con su instalador, si el dueño del panel ha permitido el paso a él."
+   "Paper, Purpur, Folia, Vanilla, Fabric, Mohist, Velocity, Waterfall y el Bedrock Dedicated Server. Quilt, NeoForge y Forge funcionan a través de un egg con su instalador, si el dueño del panel ha permitido el paso a él."
   ],
   [
    "¿Puedo volver a la versión anterior?",
@@ -30,11 +30,11 @@
  ],
  "limits": [
   "Los mundos no vuelven a una versión anterior con el software, salvo cuando el mundo pasó a otra estructura y se conservó la vieja. Para los demás, restaura la copia de seguridad.",
-  "Bedrock y Geyser no están incluidos.",
+  "Para Bedrock, la lista solo tiene la versión más nueva y la preliminar. Para una anterior escribes su número. Geyser, para la gente de Bedrock en un servidor Java, lo configura la extensión Market.",
   "Quilt, NeoForge y Forge necesitan un egg con su instalador. El script de ese egg decide qué pasa con los demás archivos.",
   "Los archivos viejos están en la carpeta `.versions` del servidor y cuentan en su espacio de disco.",
   "La página no distingue Paper de Purpur cuando el archivo es anterior a Minecraft 1.18. Dice Paper.",
-  "Si las descargas remotas están desactivadas en un nodo, allí solo se puede traer Fabric."
+  "Si las descargas remotas están desactivadas en un nodo, allí solo se pueden traer Fabric y Bedrock."
  ],
  "short": "Cambia el software y la versión de un servidor de Minecraft en unos clics, y vuelve si sale mal.",
  "features": {
@@ -69,6 +69,10 @@
   "Lists for one egg": [
    "Listas para un egg",
    "En la página de cada egg el dueño puede darle su propia lista de software y nombrar los eggs a los que otros servidores pueden pasar."
+  ],
+  "Another version for a Bedrock server": [
+   "Otra versión para un servidor Bedrock",
+   "La versión más nueva y la preliminar están en la lista. Para una anterior, escribe su número. El resumen dice qué se queda y qué pasa con el mundo, y pide aceptar la licencia."
   ]
  }
 }

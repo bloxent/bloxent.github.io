@@ -35,9 +35,27 @@
  "limits": [
   "Whoever takes over somebody's chat account can do what that person may do through the bot. Limit actions, channels and roles to what you need.",
   "A card in a channel shows state, load and players to everybody who can read that channel, whatever their rights in the panel.",
-  "There is one bot of the panel with one chat server, and one bot with one chat server for each game server.",
+  "Each bot works in one chat server. The panel can have up to 20 more beside the first, and each game server can have one of its own.",
   "The list of players works for Minecraft Java servers the panel can reach on their main address.",
   "Buttons under a private message work for 15 minutes. After that, use the command again.",
   "After start, stop or restart the message follows the server for about ten seconds. For slower servers press Refresh."
- ]
+ ],
+ "features": {
+  "See who may do what where": [
+   "See who may do what where",
+   "Channels against commands. Choose roles or a person, and the table shows what they can do and why not. Press a field to open or close a command in that channel."
+  ],
+  "Write a message with buttons": [
+   "Write a message with buttons",
+   "A title, a text, a picture and up to ten buttons. You see how it will look while you write."
+  ],
+  "Keep messages and live cards in channels": [
+   "Keep messages and live cards in channels",
+   "Messages with buttons and live cards that show how servers are, in the channels you choose."
+  ],
+  "Give it your own words": [
+   "Give it your own words",
+   "Every sentence, button and title of the chat can be changed, for each language and each bot. One press goes back to the original."
+  ]
+ }
 }

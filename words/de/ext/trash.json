@@ -77,6 +77,10 @@
   "Set the limits": [
    "Die Grenzen festlegen",
    "Der Betreiber des Panels legt unter Admin, Extensions die Tage, den Anteil an der Festplatte und Namen fest, die nie aufgehoben werden."
+  ],
+  "Off for one server": [
+   "Für einen Server ausschalten",
+   "Der Papierkorb lässt sich für einen einzelnen Server ausschalten, auf der Seite dieses Servers im Adminbereich."
   ]
  }
 }
