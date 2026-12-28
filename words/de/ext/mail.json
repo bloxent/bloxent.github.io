@@ -1,0 +1,78 @@
+{
+ "title": "Pterodactyl E-Mail-Vorlagen und Rundmails: Mail",
+ "description": "Schreib die E-Mails von Pterodactyl v2 in deinen Worten und deinem Aussehen, ohne HTML. Dazu Rundmails an alle oder einige, mit Liste, was ankam und was nicht.",
+ "line": "E-Mails des Panels ändern und deinen Leuten schreiben",
+ "short": "Die E-Mails des Panels in deinen Worten und deinem Aussehen, geschrieben wie ein Brief. Dazu E-Mails an alle oder einige Leute, in kleinen Schritten verschickt, und eine Liste, was hinausging und was nicht.",
+ "problem": [
+  "Jemand vergisst sein Passwort und bekommt eine E-Mail in den Worten und im Aussehen des Panels. Für ein fehlgeschlagenes Backup oder einen gesperrten Server hat das Panel gar keine E-Mail. Und willst du allen auf einem Node schreiben, sammelst du die Adressen von Hand.",
+  "Mit Mail schreibst du diese E-Mails wie einen Brief und siehst sofort, wie sie am Computer und am Handy aussehen. Dazu kommen vier, die das Panel nicht hat, E-Mails in kleinen Schritten an Leute, die du auswählst, und eine Liste, was hinausging und was nicht."
+ ],
+ "qa": [
+  [
+   "Brauche ich HTML, um die E-Mails des Panels zu ändern?",
+   "Nein. Du klickst in die Überschrift, einen Satz oder den Knopf und schreibst. Bilder, Knöpfe und Listen mit Angaben sind Teile, die du hinzufügst und verschiebst."
+  ],
+  [
+   "Was ist, wenn mit meiner Passwort-E-Mail etwas nicht stimmt?",
+   "Dann geht die eigene E-Mail des Panels hinaus. Nach dem Installieren bleibt jede E-Mail in den Worten des Panels, bis du eine von deinen einschaltest."
+  ],
+  [
+   "Kann ich allen Nutzern meines Panels schreiben?",
+   "Ja, oder nur einem Teil: Administratoren, Besitzern, Besitzern auf einem Node, Leuten ohne Server oder Leuten, die du auswählst. Du siehst vorher Zahl und Namen, kannst pausieren und stoppen, und niemand bekommt sie doppelt."
+  ],
+  [
+   "Wird verfolgt, wer eine E-Mail geöffnet hat?",
+   "Nein. Es gibt keine Zählbilder und keine Umwege für Links. „Verschickt“ heißt, dass der Mailserver sie angenommen hat."
+  ],
+  [
+   "Welchen Mailserver benutzt es?",
+   "Den, den du im Panel unter Admin, Settings, Mail eingerichtet hast. Sein Passwort wird nie gezeigt. Queue Worker und Scheduler des Panels müssen laufen."
+  ]
+ ],
+ "limits": [
+  "Noch keine E-Mail hat unseren eigenen Computer verlassen. Getestet wurde auf einem echten Panel mit einem Mailserver von uns. Wie ein Anbieter oder sein Spamfilter sie aufnimmt, können wir nicht sagen.",
+  "Die E-Mails wurden in Chrome angesehen, hell und dunkel. In Outlook, Gmail oder einem anderen Mailprogramm haben wir sie nicht geöffnet.",
+  "Die vier E-Mails zu einem fehlgeschlagenen Backup und einem gesperrten, wieder offenen oder umgezogenen Server wurden nur mit Ereignissen aus unseren Tests ausprobiert.",
+  "Verschlüsselung zum Mailserver, eine echte Anmeldung dort und der Versand ohne SMTP wurden nicht getestet.",
+  "Mehr als ein paar hundert Leute auf einmal wurden nicht getestet.",
+  "Eine verschickte E-Mail lässt sich nicht zurückholen. Stoppen hält nur auf, was noch wartet."
+ ],
+ "features": {
+  "Write it like a letter": [
+   "Schreiben wie einen Brief",
+   "Klick in die Überschrift, einen Satz oder den Knopf und schreib. Daneben siehst du die E-Mail am Computer, am Handy, in einem dunklen Mailprogramm und auf Arabisch."
+  ],
+  "Values with words of your own": [
+   "Werte mit eigenen Worten",
+   "Drück auf einen Wert und sag, was dort steht, wenn er nicht bekannt ist."
+  ],
+  "Who gets this": [
+   "Wer sie bekommt",
+   "Alle, Administratoren, Besitzer, Leute ohne Server oder Leute, die du auswählst. Sie werden gezählt und mit Namen gezeigt."
+  ],
+  "Before it goes out": [
+   "Bevor sie hinausgeht",
+   "Die Zahl steht auf dem Knopf. Hat sie sich geändert, seit du nachgesehen hast, geht nichts hinaus, und du wirst noch einmal gefragt."
+  ],
+  "Small steps, and nobody is lost": [
+   "Kleine Schritte, und niemand geht verloren",
+   "Bei einem vollen Postfach wird es von selbst noch einmal versucht. Eine falsche Adresse wird dir gesagt, und die anderen bekommen ihre E-Mail."
+  ],
+  "In the language of whoever gets it": [
+   "In der Sprache dessen, der sie bekommt",
+   "Die E-Mails des Panels gibt es in sieben Sprachen. Arabisch läuft von rechts nach links."
+  ],
+  "What went out, and what did not": [
+   "Was hinausging und was nicht",
+   "Jede E-Mail mit ihrem Stand und, wenn es nicht geklappt hat, dem Grund in klaren Worten. Mit einem Klick schickst du sie noch einmal."
+  ],
+  "One look for all": [
+   "Ein Aussehen für alle",
+   "Wähle Farbe, Logo und Fußzeile einmal. Mit dem Theme Roost werden dessen Farben übernommen."
+  ],
+  "Can letters go out at all?": [
+   "Können überhaupt E-Mails hinaus?",
+   "Die Seite prüft den Mailserver, den Absender, die Warteschlange und was deine Domain zu SPF, DKIM und DMARC sagt. Sie liest nur."
+  ]
+ }
+}

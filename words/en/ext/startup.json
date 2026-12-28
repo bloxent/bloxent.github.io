@@ -1,0 +1,38 @@
+{
+ "title": "Pterodactyl startup command editor with checks: Startup",
+ "description": "Change the start command of a server in Pterodactyl v2 as blocks that explain themselves. Mistakes show before the start, and a trial goes back by itself.",
+ "line": "Edit Java flags and start arguments, with a way back",
+ "problem": [
+  "The start command is one long line. You paste flags from a forum, the server does not come up, and the console says little. Which of the twenty flags was it, and what stood there before?",
+  "Startup takes the line apart into blocks and says in plain words what each one does. It shows before the start what is wrong, for example more memory than the server has. With a trial start, what worked before comes back by itself when the server does not come up."
+ ],
+ "qa": [
+  [
+   "Can I use Aikar's flags?",
+   "Yes. They are there as a set, as PaperMC publishes them, fitted to the memory and the Java version of the server. There is also a set with ZGC, one for Velocity and a plain one."
+  ],
+  [
+   "Which games does it know?",
+   "Java, Node and Python programs, Rust, ARK, Valheim, Source games, Terraria, Palworld and others. A command of a shape it does not know is shown and compared, but not taken apart."
+  ],
+  [
+   "What happens if the server does not start any more?",
+   "In a trial start the command from before comes back by itself, with the reason from the log, also when you have closed the browser. Every change stands in a list with the way back."
+  ],
+  [
+   "Can my users change the command?",
+   "Only when you open it, for all eggs or for one. You say which blocks they may change, what is fixed and what is never allowed. Quotes, semicolons and other signs that mean something to a shell are refused."
+  ],
+  [
+   "What happens to the commands when I remove it?",
+   "You choose before: servers keep their commands, or get the command of the egg back where Startup had changed it."
+  ]
+ ],
+ "limits": [
+  "A program can read all variables it is started with, also the secret ones. Whoever may see its files or console may find them there.",
+  "The game counts as up when the node says so. For some eggs that is as soon as the program runs.",
+  "After a trial that failed, a server that ran before starts again about a minute later. If you stopped it meanwhile, it stays off.",
+  "What it says about flags was tried with Java 11, 17, 21 and 25. For other versions it says less.",
+  "The line \"Bloxent by Zrzur\" has to stay. Without it the extension stops until it is back. The panel goes on."
+ ]
+}

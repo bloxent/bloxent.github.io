@@ -14,7 +14,7 @@
   ["h", "Look around"],
   ["steps", ["Reload the panel. If you still see the old look, press Stop preview under Admin, Themes.", "Open a server. The new entries stand in its menu.", "Open Admin, Bloxent. It shows whether everything runs and what was changed last.", "Open Admin, Extensions. Each extension with settings of its own has them there."]],
   ["h", "Set up the one thing that tells you about trouble"],
-  ["p", "Open Alerts on a server and choose where messages go: to Zrzur, by email or to a web address of yours. There are ready sets, so you do not have to begin with an empty page. More about it: [Alerts](/extensions/alerts)."],
+  ["p", "Open Alerts on a server and choose where messages go: to Zrzur, by email or to a web address of yours. There are ready sets, so you do not have to begin with an empty page. More about it: [Alerts](/extensions/alerts). If they go by email, the page Check of [Mail](/extensions/mail) tells you whether the panel can send any."],
   ["h", "Add what your games need"],
   ["p", "The [pages for each game](/games) say which extension helps with which game. A server only shows what fits its game."],
   ["h", "Try the way back once"],

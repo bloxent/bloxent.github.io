@@ -1,0 +1,38 @@
+{
+ "title": "Comparte servidores de Pterodactyl con tu equipo: Teams",
+ "description": "Da a todo un equipo los permisos justos sobre un grupo de servidores en Pterodactyl v2 trazando una línea. Los invitados tienen una llave que termina sola.",
+ "line": "Subusuarios en muchos servidores a la vez, y enlaces de invitado",
+ "short": "Traza una línea de un equipo a un grupo de servidores, y todos en él tienen los permisos justos. Una llave deja entrar a un invitado por un tiempo y termina sola.",
+ "problem": [
+  "Tienes ocho servidores y cinco ayudantes. En cada servidor añades a cada uno en la página Users y marcas otra vez los permisos. Cuando alguien se va, repasas los ocho, y es fácil olvidar uno.",
+  "Teams pone a la gente a un lado de un mapa y los grupos de servidores al otro. Trazas una línea, eliges lo que da, y todo el equipo lo tiene en cada servidor del grupo. Un servidor nuevo o una persona nueva entra por sí solo. Si quitas la línea, se van los permisos."
+ ],
+ "qa": [
+  [
+   "¿Puedo dejar entrar a alguien solo por una noche?",
+   "Sí. Crea una llave de invitado: un enlace con código QR para un servidor o un grupo, con un final y un número de personas. Puedes terminarla en cualquier momento, sacar a un invitado o dar más tiempo."
+  ],
+  [
+   "¿Qué pasa con los subusuarios que añadí a mano?",
+   "Se quedan. Lo que se dio en la página Users nunca se sobrescribe ni se quita."
+  ],
+  [
+   "¿Qué permisos puedo dar?",
+   "Cuatro niveles: mirar, manejar, construir, todo. O cada permiso por separado, también los de otras extensiones. Nadie puede dar un permiso que no tiene, y un invitado nunca recibe permisos sobre usuarios."
+  ],
+  [
+   "¿Qué queda cuando quito Teams?",
+   "Lo eliges antes. Los permisos duraderos se retiran o se quedan como entradas normales en la página Users. Lo que tiene un final se retira siempre, y lo que diste a mano se queda."
+  ],
+  [
+   "¿Puede otra persona cuidar del equipo?",
+   "Sí. Quien dirige un equipo mete y saca gente, y no cambia nada más."
+  ]
+ ],
+ "limits": [
+  "Lo que un invitado hizo o vio sigue ahí después de la llave: archivos, tareas programadas, una contraseña que leyó. Da solo lo necesario.",
+  "Si no se puede llegar a un nodo, los permisos desaparecen del panel al momento, y el panel intenta tres veces avisar al nodo.",
+  "Si el planificador no funciona y nadie usa el panel, una consola abierta puede durar hasta diez minutos más.",
+  "La línea «Bloxent by Zrzur» tiene que quedarse. Sin ella la extensión se para hasta que vuelva, y mientras tanto se queda lo que tiene un final."
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "title": "Share Pterodactyl servers with a team or a guest: Teams",
+ "description": "Give a whole team the right rights on a group of servers in Pterodactyl v2 by drawing one line. Guests get a key with an end, and it is taken back by itself.",
+ "line": "Subusers for many servers at once, and guest links",
+ "problem": [
+  "You have eight servers and five helpers. On each server you add each of them on the page Users and tick the rights again. When somebody leaves, you go through all eight, and one is easily forgotten.",
+  "Teams puts people on one side of a map and groups of servers on the other. You draw a line, choose what it gives, and everybody in the team has it on every server of the group. A new server or a new person is taken in by itself, and pulling the line off takes the rights away."
+ ],
+ "qa": [
+  [
+   "Can I let somebody in for one evening only?",
+   "Yes. Make a guest key: a link with a QR code for one server or a group, with an end and a number of people. You can end it at any moment, take one guest out or give more time."
+  ],
+  [
+   "What happens to subusers I added by hand?",
+   "They stay. What was given on the page Users is never overwritten or taken away."
+  ],
+  [
+   "Which rights can I give?",
+   "Four steps: look, run, build, everything. Or each right by itself, also those of other extensions. Nobody can give a right they do not have, and a guest never gets rights over users."
+  ],
+  [
+   "What is left when I remove Teams?",
+   "You choose before. The rights that last are taken back or stay as ordinary entries on the page Users. What has an end is always taken back, and what you gave by hand stays."
+  ],
+  [
+   "Can somebody else look after the team?",
+   "Yes. A person who leads a team takes people in and out, and changes nothing else."
+  ]
+ ],
+ "limits": [
+  "What a guest did or saw outlives the key: files, schedules, a password they read. Give only what is needed.",
+  "If a node cannot be reached, the rights are gone in the panel at once, and the panel tries three times to tell the node.",
+  "If the scheduler does not run and nobody uses the panel, an open console can live up to ten minutes longer.",
+  "The line \"Bloxent by Zrzur\" has to stay. Without it the extension stops until it is back, and what has an end stays that long."
+ ]
+}

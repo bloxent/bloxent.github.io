@@ -1,0 +1,39 @@
+{
+ "title": "Modifier la commande de démarrage de Pterodactyl : Startup",
+ "description": "Modifiez la commande de démarrage dans Pterodactyl v2 avec des blocs qui s'expliquent. Les erreurs se voient avant, et un essai raté revient tout seul.",
+ "line": "Flags Java et arguments de démarrage, avec retour en arrière",
+ "short": "La commande de démarrage en blocs. Chacun dit ce qu'il fait et ce qui ne va pas. Essayez un changement : s'il échoue, ce qui marchait revient tout seul.",
+ "problem": [
+  "La commande de démarrage est une seule longue ligne. Vous y collez des flags trouvés sur un forum, le serveur ne démarre plus et la console dit peu de choses. Lequel des vingt flags est en cause, et qu'y avait-il avant ?",
+  "Startup découpe la ligne en blocs et dit en mots simples ce que fait chacun. Avant le démarrage, il montre ce qui ne va pas, par exemple plus de mémoire que le serveur n'en a. Avec un démarrage d'essai, ce qui marchait revient tout seul si le serveur ne démarre pas."
+ ],
+ "qa": [
+  [
+   "Puis-je utiliser les flags d'Aikar ?",
+   "Oui. Ils sont là comme modèle, tels que PaperMC les publie, adaptés à la mémoire et à la version de Java du serveur. Il y a aussi un modèle avec ZGC, un pour Velocity et un simple."
+  ],
+  [
+   "Quels jeux connaît-il ?",
+   "Les programmes Java, Node et Python, Rust, ARK, Valheim, les jeux Source, Terraria, Palworld et d'autres. Une commande d'une forme inconnue est affichée et comparée, mais pas découpée."
+  ],
+  [
+   "Que se passe-t-il si le serveur ne démarre plus ?",
+   "Lors d'un démarrage d'essai, la commande d'avant revient toute seule, avec la raison tirée du journal, même si vous avez fermé le navigateur. Chaque changement figure dans une liste, avec le retour en arrière."
+  ],
+  [
+   "Mes utilisateurs peuvent-ils changer la commande ?",
+   "Seulement quand vous l'ouvrez, pour tous les eggs ou pour un seul. Vous dites quels blocs ils peuvent changer, ce qui est fixe et ce qui n'est jamais permis. Les guillemets, les points-virgules et les autres signes qui ont un sens pour un shell sont refusés."
+  ],
+  [
+   "Que deviennent les commandes si je le retire ?",
+   "Vous le choisissez avant : les serveurs gardent leurs commandes, ou retrouvent celle de l'egg là où Startup l'avait changée."
+  ]
+ ],
+ "limits": [
+  "Un programme peut lire toutes les variables avec lesquelles il démarre, même les secrètes. Qui voit ses fichiers ou sa console peut les y trouver.",
+  "Le jeu compte comme démarré quand le node le dit. Pour certains eggs, c'est dès que le programme tourne.",
+  "Après un essai raté, un serveur qui tournait avant redémarre environ une minute plus tard. Si vous l'avez arrêté entre-temps, il reste éteint.",
+  "Ce qu'il dit des flags a été essayé avec Java 11, 17, 21 et 25. Pour les autres versions, il en dit moins.",
+  "La ligne « Bloxent by Zrzur » doit rester. Sans elle, l'extension s'arrête jusqu'à son retour. Le panel continue."
+ ]
+}

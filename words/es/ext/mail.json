@@ -1,0 +1,78 @@
+{
+ "title": "Plantillas de correo y envíos masivos en Pterodactyl: Mail",
+ "description": "Escribe los correos de Pterodactyl v2 con tus palabras y tu aspecto, sin HTML. Escribe a todos o a algunos, y mira qué salió y qué falló.",
+ "line": "Edita los correos del panel y escribe a tus usuarios",
+ "short": "Los correos del panel con tus palabras y tu aspecto, escritos como una carta. Correos a todos o a algunos, enviados en pasos pequeños, y una lista de lo que salió y lo que falló.",
+ "problem": [
+  "Alguien olvida su contraseña y recibe un correo con las palabras y el aspecto del panel. Para una copia fallida o un servidor suspendido el panel no tiene ningún correo. Y para escribir a todos los de un nodo, reúnes las direcciones a mano.",
+  "Con Mail escribes estos correos como una carta y ves al momento cómo quedan en el ordenador y en el móvil. Añade cuatro que el panel no tiene, escribe en pasos pequeños a la gente que eliges y muestra qué salió y qué falló."
+ ],
+ "qa": [
+  [
+   "¿Necesito HTML para cambiar los correos del panel?",
+   "No. Haces clic en el título, en una frase o en el botón y escribes. Las imágenes, los botones y las listas de datos son piezas que añades y mueves."
+  ],
+  [
+   "¿Qué pasa si mi correo de contraseña tiene un error?",
+   "Entonces sale el correo del propio panel. Después de instalar, todos los correos siguen con las palabras del panel hasta que actives uno de los tuyos."
+  ],
+  [
+   "¿Puedo escribir a todos los usuarios de mi panel?",
+   "Sí, o solo a una parte: administradores, dueños, dueños en un nodo, gente sin servidor o personas que elijas. Antes ves el número y los nombres, puedes pausar y parar, y nadie lo recibe dos veces."
+  ],
+  [
+   "¿Rastrea quién abrió un correo?",
+   "No. No hay imágenes de seguimiento ni desvíos en los enlaces. «Enviada» significa que el servidor de correo la aceptó."
+  ],
+  [
+   "¿Qué servidor de correo usa?",
+   "El que configuraste en el panel en Admin, Settings, Mail. Nunca muestra su contraseña. El proceso de colas y el planificador del panel tienen que estar funcionando."
+  ]
+ ],
+ "limits": [
+  "Ningún correo ha salido todavía de nuestro ordenador. Se probó en un panel real con un servidor de correo nuestro, así que no podemos decir cómo los recibe un proveedor o su filtro de spam.",
+  "Los correos se vieron en Chrome, en claro y en oscuro. No los abrimos en Outlook, Gmail ni en otro programa de correo.",
+  "Los cuatro correos sobre una copia fallida y un servidor suspendido, reabierto o trasladado se probaron solo con eventos creados por nuestras pruebas.",
+  "No se probaron el cifrado hacia el servidor de correo, un inicio de sesión real en él ni el envío sin SMTP.",
+  "No se probó con más de unos cientos de personas a la vez.",
+  "Un correo que ya salió no se puede recuperar. Parar solo detiene los que aún esperan."
+ ],
+ "features": {
+  "Write it like a letter": [
+   "Escríbelo como una carta",
+   "Haz clic en el título, en una frase o en el botón y escribe. Al lado ves el correo en el ordenador, en el móvil, en un programa de correo oscuro y en árabe."
+  ],
+  "Values with words of your own": [
+   "Valores con tus propias palabras",
+   "Pulsa un valor y di qué aparece cuando no se conoce."
+  ],
+  "Who gets this": [
+   "Quién lo recibe",
+   "Todos, administradores, dueños, gente sin servidor o personas que elijas. Se cuentan y se muestran con su nombre."
+  ],
+  "Before it goes out": [
+   "Antes de que salga",
+   "El número está en el botón. Si ha cambiado desde que miraste, no sale nada y se te pregunta otra vez."
+  ],
+  "Small steps, and nobody is lost": [
+   "Pasos pequeños, y nadie se pierde",
+   "Con un buzón lleno se vuelve a intentar por sí solo. De una dirección equivocada se te avisa, y los demás reciben el suyo."
+  ],
+  "In the language of whoever gets it": [
+   "En el idioma de quien lo recibe",
+   "Los correos del panel existen en siete idiomas. El árabe va de derecha a izquierda."
+  ],
+  "What went out, and what did not": [
+   "Qué salió y qué no",
+   "Cada correo con su estado y, si falló, el motivo en palabras claras. Lo envías otra vez con un clic."
+  ],
+  "One look for all": [
+   "Un mismo aspecto para todos",
+   "Elige una vez el color, el logo y el pie. Con el tema Roost se toman sus colores."
+  ],
+  "Can letters go out at all?": [
+   "¿Pueden salir los correos?",
+   "La página comprueba el servidor de correo, el remitente, la cola y lo que dice tu dominio sobre SPF, DKIM y DMARC. Solo lee."
+  ]
+ }
+}

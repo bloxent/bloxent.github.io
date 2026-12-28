@@ -1,0 +1,39 @@
+{
+ "title": "Pterodactyl Startbefehl bearbeiten und prüfen: Startup",
+ "description": "Ändere den Startbefehl eines Servers in Pterodactyl v2 als Bausteine, die sich selbst erklären. Fehler siehst du vor dem Start, ein Probestart geht von selbst zurück.",
+ "line": "Java-Flags und Startargumente ändern, mit Weg zurück",
+ "short": "Der Startbefehl in Bausteinen. Jeder sagt, was er tut und was daran nicht stimmt. Probier eine Änderung aus, und klappt sie nicht, kommt von selbst zurück, was funktioniert hat.",
+ "problem": [
+  "Der Startbefehl ist eine einzige lange Zeile. Du fügst Flags aus einem Forum ein, der Server kommt nicht hoch, und die Konsole sagt wenig. Welches der zwanzig Flags war es, und was stand vorher da?",
+  "Startup zerlegt die Zeile in Bausteine und sagt in klaren Worten, was jeder tut. Vor dem Start zeigt es, was nicht stimmt, zum Beispiel mehr Speicher, als der Server hat. Beim Probestart kommt von selbst zurück, was vorher funktioniert hat, wenn der Server nicht hochkommt."
+ ],
+ "qa": [
+  [
+   "Kann ich Aikars Flags benutzen?",
+   "Ja. Sie sind als Vorlage da, so wie PaperMC sie veröffentlicht, angepasst an Speicher und Java-Version des Servers. Dazu gibt es eine Vorlage mit ZGC, eine für Velocity und eine schlichte."
+  ],
+  [
+   "Welche Spiele kennt es?",
+   "Programme in Java, Node und Python, Rust, ARK, Valheim, Source-Spiele, Terraria, Palworld und andere. Einen Befehl in unbekannter Form zeigt und vergleicht es, zerlegt ihn aber nicht."
+  ],
+  [
+   "Was passiert, wenn der Server nicht mehr startet?",
+   "Beim Probestart kommt der vorherige Befehl von selbst zurück, mit dem Grund aus dem Log, auch wenn du den Browser geschlossen hast. Jede Änderung steht in einer Liste, mit dem Weg zurück."
+  ],
+  [
+   "Können meine Nutzer den Befehl ändern?",
+   "Erst wenn du es freigibst, für alle Eggs oder für eines. Du sagst, welche Bausteine sie ändern dürfen, was fest ist und was nie erlaubt ist. Anführungszeichen, Strichpunkte und andere Zeichen, die für eine Shell etwas bedeuten, werden abgelehnt."
+  ],
+  [
+   "Was wird aus den Befehlen, wenn ich es entferne?",
+   "Das wählst du vorher: Server behalten ihre Befehle, oder sie bekommen den Befehl des Eggs zurück, wo Startup ihn geändert hatte."
+  ]
+ ],
+ "limits": [
+  "Ein Programm kann alle Variablen lesen, mit denen es gestartet wird, auch die geheimen. Wer seine Dateien oder die Konsole sehen darf, findet sie dort vielleicht.",
+  "Das Spiel gilt als gestartet, wenn der Node es sagt. Bei manchen Eggs ist das, sobald das Programm läuft.",
+  "Nach einem misslungenen Probestart startet ein Server, der vorher lief, etwa eine Minute später wieder. Hast du ihn inzwischen gestoppt, bleibt er aus.",
+  "Was es zu Flags sagt, wurde mit Java 11, 17, 21 und 25 getestet. Zu anderen Versionen sagt es weniger.",
+  "Die Zeile „Bloxent by Zrzur“ muss bleiben. Ohne sie hält die Erweiterung an, bis sie wieder da ist. Das Panel läuft weiter."
+ ]
+}

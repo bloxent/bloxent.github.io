@@ -1,0 +1,78 @@
+{
+ "title": "Modèles d'e-mails et envois groupés pour Pterodactyl : Mail",
+ "description": "Écrivez les e-mails de Pterodactyl v2 avec vos mots et votre style, sans HTML. Écrivez à tous ou à certains, et voyez ce qui est parti et ce qui a échoué.",
+ "line": "Modifier les e-mails du panel et écrire à vos utilisateurs",
+ "short": "Les e-mails du panel avec vos mots et votre style, écrits comme une lettre. Des e-mails à tous ou à certains, envoyés par petites étapes, et une liste de ce qui est parti et de ce qui a échoué.",
+ "problem": [
+  "Quelqu'un oublie son mot de passe et reçoit un e-mail avec les mots et l'apparence du panel. Pour une sauvegarde ratée ou un serveur suspendu, le panel n'a aucun e-mail. Et pour écrire à tous ceux d'un node, vous rassemblez les adresses à la main.",
+  "Avec Mail, vous écrivez ces e-mails comme une lettre et voyez tout de suite leur apparence sur ordinateur et sur téléphone. L'extension en ajoute quatre que le panel n'a pas, écrit par petites étapes aux personnes choisies et montre ce qui est parti et ce qui a échoué."
+ ],
+ "qa": [
+  [
+   "Faut-il du HTML pour changer les e-mails du panel ?",
+   "Non. Vous cliquez dans le titre, une phrase ou le bouton et vous écrivez. Les images, les boutons et les listes d'informations sont des éléments que vous ajoutez et déplacez."
+  ],
+  [
+   "Et si mon e-mail de mot de passe a un problème ?",
+   "L'e-mail du panel part à sa place. Après l'installation, tous les e-mails gardent les mots du panel jusqu'à ce que vous activiez l'un des vôtres."
+  ],
+  [
+   "Puis-je écrire à tous les utilisateurs du panel ?",
+   "Oui, ou à une partie : administrateurs, propriétaires, propriétaires sur un node, personnes sans serveur ou personnes choisies. Vous voyez d'abord le nombre et les noms, vous pouvez mettre en pause et arrêter, et personne ne le reçoit deux fois."
+  ],
+  [
+   "Est-ce que l'extension suit qui a ouvert un e-mail ?",
+   "Non. Il n'y a ni image de suivi ni détour pour les liens. « Envoyée » veut dire que le serveur de messagerie l'a acceptée."
+  ],
+  [
+   "Quel serveur de messagerie utilise-t-elle ?",
+   "Celui que vous avez réglé dans le panel sous Admin, Settings, Mail. Son mot de passe n'est jamais montré. Le queue worker et le planificateur du panel doivent tourner."
+  ]
+ ],
+ "limits": [
+  "Aucun e-mail n'a encore quitté notre ordinateur. L'essai a été fait sur un vrai panel avec un serveur de messagerie à nous. Nous ne pouvons donc pas dire comment un fournisseur ou son filtre antispam les reçoit.",
+  "Les e-mails ont été affichés dans Chrome, en clair et en sombre. Nous ne les avons pas ouverts dans Outlook, Gmail ou un autre logiciel de messagerie.",
+  "Les quatre e-mails sur une sauvegarde ratée et un serveur suspendu, rouvert ou déplacé n'ont été essayés qu'avec des événements créés par nos tests.",
+  "Le chiffrement vers le serveur de messagerie, une vraie connexion à celui-ci et l'envoi sans SMTP n'ont pas été essayés.",
+  "Plus de quelques centaines de personnes à la fois n'ont pas été essayées.",
+  "Un e-mail parti ne peut pas être repris. Arrêter ne retient que ceux qui attendent encore."
+ ],
+ "features": {
+  "Write it like a letter": [
+   "Écrire comme une lettre",
+   "Cliquez dans le titre, une phrase ou le bouton et écrivez. À côté, vous voyez l'e-mail sur ordinateur, sur téléphone, dans une messagerie sombre et en arabe."
+  ],
+  "Values with words of your own": [
+   "Des valeurs avec vos propres mots",
+   "Appuyez sur une valeur et dites ce qui s'affiche quand elle n'est pas connue."
+  ],
+  "Who gets this": [
+   "Qui le reçoit",
+   "Tout le monde, les administrateurs, les propriétaires, les personnes sans serveur ou celles que vous choisissez. Elles sont comptées, avec leurs noms."
+  ],
+  "Before it goes out": [
+   "Avant l'envoi",
+   "Le nombre est écrit sur le bouton. S'il a changé depuis que vous avez regardé, rien ne part et la question est posée de nouveau."
+  ],
+  "Small steps, and nobody is lost": [
+   "De petites étapes, et personne n'est oublié",
+   "Une boîte pleine est réessayée toute seule. Une mauvaise adresse est signalée, et les autres reçoivent leur e-mail."
+  ],
+  "In the language of whoever gets it": [
+   "Dans la langue de celui qui le reçoit",
+   "Les e-mails du panel existent en sept langues. L'arabe se lit de droite à gauche."
+  ],
+  "What went out, and what did not": [
+   "Ce qui est parti et ce qui ne l'est pas",
+   "Chaque e-mail avec son état et, en cas d'échec, la raison en mots simples. Un clic suffit pour le renvoyer."
+  ],
+  "One look for all": [
+   "Un seul style pour tous",
+   "Choisissez une fois la couleur, le logo et le pied de page. Avec le thème Roost, ses couleurs sont reprises."
+  ],
+  "Can letters go out at all?": [
+   "Les e-mails peuvent-ils partir ?",
+   "La page vérifie le serveur de messagerie, l'expéditeur, la file d'attente et ce que dit votre domaine sur SPF, DKIM et DMARC. Elle ne fait que lire."
+  ]
+ }
+}

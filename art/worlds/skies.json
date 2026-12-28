@@ -294,6 +294,21 @@
   "edge": "#656c8a",
   "near": "#292d4c"
  },
+ "mail": {
+  "sky": "#312a4f",
+  "edge": "#524d73",
+  "near": "#17152e"
+ },
+ "teams": {
+  "sky": "#664c55",
+  "edge": "#756376",
+  "near": "#201e38"
+ },
+ "startup": {
+  "sky": "#44546f",
+  "edge": "#5f6887",
+  "near": "#21243a"
+ },
  "backups-plus": {
   "sky": "#4d566c",
   "edge": "#656a85",

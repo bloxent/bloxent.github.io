@@ -14,7 +14,7 @@
   ["h", "Sieh dich um"],
   ["steps", ["Lade das Panel neu. Siehst du noch das alte Aussehen, klicke unter Admin, Themes auf Stop preview.", "Öffne einen Server. Die neuen Einträge stehen in seinem Menü.", "Öffne Admin, Bloxent. Dort steht, ob alles läuft und was zuletzt geändert wurde.", "Öffne Admin, Extensions. Jede Erweiterung mit eigenen Einstellungen hat sie dort."]],
   ["h", "Richte das eine ein, das dir Probleme meldet"],
-  ["p", "Öffne Alerts auf einem Server und wähle, wohin Nachrichten gehen: auf Zrzur, per E-Mail oder an eine eigene Webadresse. Es gibt fertige Pakete, du musst also nicht mit einer leeren Seite anfangen. Mehr dazu: [Alerts](/extensions/alerts)."],
+  ["p", "Öffne Alerts auf einem Server und wähle, wohin Nachrichten gehen: auf Zrzur, per E-Mail oder an eine eigene Webadresse. Es gibt fertige Pakete, du musst also nicht mit einer leeren Seite anfangen. Mehr dazu: [Alerts](/extensions/alerts). Gehen sie per E-Mail, sagt dir die Seite Prüfen in [Mail](/extensions/mail), ob das Panel überhaupt welche verschicken kann."],
   ["h", "Füge hinzu, was deine Spiele brauchen"],
   ["p", "Die [Seiten für jedes Spiel](/games) sagen, welche Erweiterung bei welchem Spiel hilft. Ein Server zeigt nur, was zu seinem Spiel passt."],
   ["h", "Probiere den Weg zurück einmal aus"],

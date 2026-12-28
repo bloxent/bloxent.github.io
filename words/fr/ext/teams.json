@@ -1,0 +1,38 @@
+{
+ "title": "Partager des serveurs Pterodactyl avec une équipe : Teams",
+ "description": "Donnez à toute une équipe les bons droits sur un groupe de serveurs dans Pterodactyl v2 en traçant une ligne. Les invités ont une clé qui prend fin seule.",
+ "line": "Des sous-utilisateurs sur plusieurs serveurs, et des invités",
+ "short": "Tracez une ligne d'une équipe vers un groupe de serveurs, et chacun y a les bons droits. Une clé laisse entrer un invité pour un temps, puis prend fin toute seule.",
+ "problem": [
+  "Vous avez huit serveurs et cinq assistants. Sur chaque serveur, vous ajoutez chacun d'eux à la page Users et cochez de nouveau les droits. Quand quelqu'un part, vous repassez sur les huit, et on en oublie vite un.",
+  "Teams place les personnes d'un côté d'une carte et les groupes de serveurs de l'autre. Vous tracez une ligne, choisissez ce qu'elle donne, et toute l'équipe l'a sur chaque serveur du groupe. Un nouveau serveur ou une nouvelle personne suit tout seul. Retirez la ligne, et les droits partent."
+ ],
+ "qa": [
+  [
+   "Puis-je laisser entrer quelqu'un pour une seule soirée ?",
+   "Oui. Créez une clé d'invité : un lien avec un code QR pour un serveur ou un groupe, avec une fin et un nombre de personnes. Vous pouvez y mettre fin à tout moment, retirer un invité ou donner plus de temps."
+  ],
+  [
+   "Que deviennent les sous-utilisateurs ajoutés à la main ?",
+   "Ils restent. Ce qui a été donné à la page Users n'est jamais remplacé ni retiré."
+  ],
+  [
+   "Quels droits puis-je donner ?",
+   "Quatre niveaux : regarder, piloter, construire, tout. Ou chaque droit séparément, y compris ceux d'autres extensions. Personne ne peut donner un droit qu'il n'a pas, et un invité ne reçoit jamais de droits sur les utilisateurs."
+  ],
+  [
+   "Que reste-t-il quand je retire Teams ?",
+   "Vous le choisissez avant. Les droits durables sont repris ou restent comme des entrées ordinaires à la page Users. Ce qui a une fin est toujours repris, et ce que vous avez donné à la main reste."
+  ],
+  [
+   "Quelqu'un d'autre peut-il s'occuper de l'équipe ?",
+   "Oui. La personne qui dirige une équipe y fait entrer et sortir des gens, et ne change rien d'autre."
+  ]
+ ],
+ "limits": [
+  "Ce qu'un invité a fait ou vu reste après la clé : des fichiers, des tâches planifiées, un mot de passe lu. Ne donnez que le nécessaire.",
+  "Si un node est injoignable, les droits disparaissent tout de suite du panel, et le panel essaie trois fois de prévenir le node.",
+  "Si le planificateur ne tourne pas et que personne n'utilise le panel, une console ouverte peut durer jusqu'à dix minutes de plus.",
+  "La ligne « Bloxent by Zrzur » doit rester. Sans elle, l'extension s'arrête jusqu'à son retour, et ce qui a une fin reste pendant ce temps."
+ ]
+}

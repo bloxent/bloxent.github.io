@@ -1,0 +1,38 @@
+{
+ "title": "Pterodactyl-Server mit Team oder Gast teilen: Teams",
+ "description": "Gib einem ganzen Team mit einer Linie die passenden Rechte auf eine Gruppe von Servern in Pterodactyl v2. Gäste bekommen einen Schlüssel, der von selbst endet.",
+ "line": "Subuser für viele Server auf einmal, und Links für Gäste",
+ "short": "Zieh eine Linie von einem Team zu einer Gruppe von Servern, und alle darin haben die passenden Rechte. Ein Schlüssel lässt einen Gast für eine Weile herein und endet von selbst.",
+ "problem": [
+  "Du hast acht Server und fünf Helfer. Auf jedem Server trägst du jeden auf der Seite Users ein und hakst die Rechte neu an. Geht jemand, gehst du alle acht durch, und einer ist schnell vergessen.",
+  "Teams stellt auf einer Karte die Leute auf die eine Seite und Gruppen von Servern auf die andere. Du ziehst eine Linie, wählst, was sie gibt, und alle im Team haben es auf jedem Server der Gruppe. Neue Server und neue Leute kommen von selbst dazu. Ziehst du die Linie ab, sind die Rechte weg."
+ ],
+ "qa": [
+  [
+   "Kann ich jemanden nur für einen Abend hereinlassen?",
+   "Ja. Mach einen Gastschlüssel: einen Link mit QR-Code für einen Server oder eine Gruppe, mit einem Ende und einer Zahl von Leuten. Du kannst ihn jederzeit beenden, einen Gast herausnehmen oder mehr Zeit geben."
+  ],
+  [
+   "Was passiert mit Subusern, die ich von Hand eingetragen habe?",
+   "Sie bleiben. Was auf der Seite Users vergeben wurde, wird nie überschrieben oder weggenommen."
+  ],
+  [
+   "Welche Rechte kann ich geben?",
+   "Vier Stufen: Zusehen, Bedienen, Bauen, Alles. Oder jedes Recht einzeln, auch die anderer Erweiterungen. Niemand kann ein Recht geben, das er nicht hat, und ein Gast bekommt nie Rechte über Nutzer."
+  ],
+  [
+   "Was bleibt, wenn ich Teams entferne?",
+   "Das wählst du vorher. Dauerhafte Rechte werden zurückgenommen oder bleiben als normale Einträge auf der Seite Users. Was ein Ende hat, wird immer zurückgenommen, und was du von Hand gegeben hast, bleibt."
+  ],
+  [
+   "Kann sich jemand anderes um das Team kümmern?",
+   "Ja. Wer ein Team leitet, nimmt Leute auf und heraus und ändert sonst nichts."
+  ]
+ ],
+ "limits": [
+  "Was ein Gast getan oder gesehen hat, bleibt nach dem Schlüssel: Dateien, Zeitpläne, ein gelesenes Passwort. Gib nur, was nötig ist.",
+  "Ist ein Node nicht erreichbar, sind die Rechte im Panel sofort weg, und das Panel versucht dreimal, es dem Node zu sagen.",
+  "Läuft der Scheduler nicht und benutzt niemand das Panel, kann eine offene Konsole bis zu zehn Minuten länger leben.",
+  "Die Zeile „Bloxent by Zrzur“ muss bleiben. Ohne sie hält die Erweiterung an, bis sie wieder da ist, und so lange bleibt auch, was ein Ende hat."
+ ]
+}

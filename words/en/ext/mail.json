@@ -1,0 +1,77 @@
+{
+ "title": "Pterodactyl email templates and mass email: Mail",
+ "description": "Write the emails of Pterodactyl v2 in your own words and look, without HTML. Send letters to all or some people, and see what went out and what failed.",
+ "line": "Edit the panel's emails and write to your users",
+ "problem": [
+  "Somebody forgets their password and gets an email in the panel's words and the panel's look. For a failed backup or a suspended server the panel has no email at all. And to write to everybody on one node, you collect the addresses by hand.",
+  "With Mail you write these emails like a letter and see at once how they look on a computer and on a phone. It adds four the panel does not have, sends letters to the people you choose in small steps, and lists what went out and what failed."
+ ],
+ "qa": [
+  [
+   "Do I need HTML to change the panel's emails?",
+   "No. You click into the heading, a sentence or the button and type. Pictures, buttons and lists of facts are parts you add and move."
+  ],
+  [
+   "What if something is wrong with my password email?",
+   "Then the panel's own email goes out instead. After installing, every email stays in the panel's words until you switch one of yours on."
+  ],
+  [
+   "Can I email all users of my panel?",
+   "Yes, or only some: administrators, owners, owners on one node, people without a server, or people you choose. You see the number and the names first, you can pause and stop, and nobody gets it twice."
+  ],
+  [
+   "Does it track who opened an email?",
+   "No. There are no tracking pictures and no detours for links. \"Sent\" means that the mail server took it."
+  ],
+  [
+   "Which mail server does it use?",
+   "The one you set up in the panel under Admin, Settings, Mail. It never shows the password. The queue worker and the scheduler of the panel have to run."
+  ]
+ ],
+ "limits": [
+  "No email has left our own computer yet. It was tried on a real panel with a mail server of ours, so we cannot say how a mail provider or its spam filter takes them.",
+  "The emails were drawn in Chrome, light and dark. We did not open them in Outlook, Gmail or another mail program.",
+  "The four emails about a failed backup and a suspended, reopened or moved server were tried only with events our tests made.",
+  "Encryption towards the mail server, a real sign-in there, and sending without SMTP were not tried.",
+  "More than a few hundred people at once were not tried.",
+  "An email that has gone out cannot be taken back. Stop only holds those that are still waiting."
+ ],
+ "features": {
+  "Write it like a letter": [
+   "Write it like a letter",
+   "Click into the heading, a sentence or the button and type. Beside it you see the email on a computer, on a phone, in a dark mail program and in Arabic."
+  ],
+  "Values with words of your own": [
+   "Values with words of your own",
+   "Press a value and you say what stands there when it is not known."
+  ],
+  "Who gets this": [
+   "Who gets this",
+   "Everybody, administrators, owners, people without a server, or people you choose. They are counted, with their names."
+  ],
+  "Before it goes out": [
+   "Before it goes out",
+   "The number stands on the button. If it has changed since you looked, nothing goes out, and you are asked again."
+  ],
+  "Small steps, and nobody is lost": [
+   "Small steps, and nobody is lost",
+   "A full mailbox is tried again by itself. A wrong address is said, and the others get theirs."
+  ],
+  "In the language of whoever gets it": [
+   "In the language of whoever gets it",
+   "The panel's emails exist in seven languages. Arabic runs from right to left."
+  ],
+  "What went out, and what did not": [
+   "What went out, and what did not",
+   "Each email with its state and, when it failed, the reason in plain words. Send it again with one press."
+  ],
+  "One look for all": [
+   "One look for all",
+   "Choose colour, logo and footer once. With the theme Roost, its colours are taken."
+  ],
+  "Can letters go out at all?": [
+   "Can letters go out at all?",
+   "The page checks the mail server, the sender, the queue and what your domain says about SPF, DKIM and DMARC. It only reads."
+  ]
+ }
+}

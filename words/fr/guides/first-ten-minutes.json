@@ -51,7 +51,7 @@
   ],
   [
    "p",
-   "Ouvrez Alerts sur un serveur et choisissez où vont les messages : sur Zrzur, par e-mail ou à une adresse web à vous. Il y a des ensembles tout prêts, vous ne partez donc pas d'une page vide. Pour en savoir plus : [Alerts](/extensions/alerts)."
+   "Ouvrez Alerts sur un serveur et choisissez où vont les messages : sur Zrzur, par e-mail ou à une adresse web à vous. Il y a des ensembles tout prêts, vous ne partez donc pas d'une page vide. Pour en savoir plus : [Alerts](/extensions/alerts). S'ils partent par e-mail, la page Vérification de [Mail](/extensions/mail) vous dit si le panel peut en envoyer."
   ],
   [
    "h",

@@ -1,0 +1,39 @@
+{
+ "title": "Editar el comando de inicio en Pterodactyl: Startup",
+ "description": "Cambia el comando de inicio de un servidor en Pterodactyl v2 con bloques que se explican solos. Ves los errores antes, y un inicio de prueba fallido vuelve atrás.",
+ "line": "Cambia flags de Java y argumentos de inicio, con vuelta atrás",
+ "short": "El comando de inicio en bloques. Cada uno dice qué hace y qué tiene mal. Prueba un cambio y, si falla, lo que funcionaba vuelve por sí solo.",
+ "problem": [
+  "El comando de inicio es una sola línea larga. Pegas flags de un foro, el servidor no arranca y la consola dice poco. ¿Cuál de los veinte flags fue, y qué había antes?",
+  "Startup separa la línea en bloques y dice con palabras claras qué hace cada uno. Antes de arrancar muestra qué está mal, por ejemplo más memoria de la que tiene el servidor. Con un inicio de prueba, lo que funcionaba vuelve por sí solo si el servidor no arranca."
+ ],
+ "qa": [
+  [
+   "¿Puedo usar los flags de Aikar?",
+   "Sí. Están como plantilla, tal como los publica PaperMC, ajustados a la memoria y a la versión de Java del servidor. También hay una plantilla con ZGC, una para Velocity y una sencilla."
+  ],
+  [
+   "¿Qué juegos conoce?",
+   "Programas de Java, Node y Python, Rust, ARK, Valheim, juegos de Source, Terraria, Palworld y otros. Un comando con una forma que no conoce se muestra y se compara, pero no se separa."
+  ],
+  [
+   "¿Qué pasa si el servidor ya no arranca?",
+   "En un inicio de prueba, el comando anterior vuelve por sí solo, con el motivo sacado del registro, también si cerraste el navegador. Cada cambio está en una lista, con la vuelta atrás."
+  ],
+  [
+   "¿Pueden mis usuarios cambiar el comando?",
+   "Solo cuando lo abres, para todos los eggs o para uno. Tú dices qué bloques pueden cambiar, qué es fijo y qué no se permite nunca. Las comillas, los puntos y comas y otros signos que significan algo para un shell se rechazan."
+  ],
+  [
+   "¿Qué pasa con los comandos cuando lo quito?",
+   "Lo eliges antes: los servidores conservan sus comandos, o recuperan el del egg donde Startup lo había cambiado."
+  ]
+ ],
+ "limits": [
+  "Un programa puede leer todas las variables con las que arranca, también las secretas. Quien pueda ver sus archivos o su consola quizá las encuentre allí.",
+  "El juego cuenta como arrancado cuando lo dice el nodo. En algunos eggs eso ocurre en cuanto corre el programa.",
+  "Después de un inicio de prueba fallido, un servidor que antes corría arranca otra vez alrededor de un minuto más tarde. Si lo paraste mientras tanto, se queda apagado.",
+  "Lo que dice sobre los flags se probó con Java 11, 17, 21 y 25. Sobre otras versiones dice menos.",
+  "La línea «Bloxent by Zrzur» tiene que quedarse. Sin ella la extensión se para hasta que vuelva. El panel sigue funcionando."
+ ]
+}
