@@ -37,6 +37,9 @@ code{font:.92em/1.5 ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monos
 .front{border:2px solid var(--edge);border-radius:22px;overflow:hidden;box-shadow:0 10px 26px #0d0d1a73;background:var(--page);margin-inline-end:calc((min(1200px,100vw - 48px) - min(1440px,100vw - 48px))/2)}.front img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:0 0}[dir=rtl] .front img{object-position:100% 0}
 @media(min-width:901px){.withfront .hero{padding-bottom:0;margin-bottom:calc(var(--land)*-.62);min-height:calc(300px + 20vw)}.withfront{--land:clamp(190px,23vw,340px)}.withfront .land{position:relative;z-index:1}.withfront .hero{z-index:2}}
 
+/* The first page shows the panel itself, standing in the land */
+.whole{position:relative;z-index:2;margin-bottom:calc(var(--land)*-.6)}.whole .front{margin-inline:0}
+
 /* One family of boxes and lines */
 main>section,main>.wrap>section,.group{padding-block:clamp(30px,4vw,54px)}main section.group{padding-block:0 32px}.group>h2,.group>h3{margin-bottom:16px}#list>h2{margin-bottom:26px}
 .split{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:20px 56px;align-items:start}.split>div>h2+p{margin-top:12px;color:var(--soft)}

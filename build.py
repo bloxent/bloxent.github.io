@@ -273,8 +273,8 @@ def other_pages(l):
     newest = sorted(EXT.values(), key=lambda e: (e['date'], number(e['version'])), reverse=True)
     s = P['start']; listed, md = groups(l, 'h3')
     view = next((f for f in (['arabic.webp'] if l['id'] == 'ar' else []) + ['page.webp'] if 'roost' in EXT and f in EXT['roost']['art']), None)
-    roost = f'''<section class="wrap show"><div><h2>{s['roost_h']}</h2><p>{s['roost_p']}</p><p><a href="{link(l, 'extensions/roost')}">{s['roost_link']}</a></p></div><a class="shot" href="{link(l, 'extensions/roost')}">{picture('roost', view, u['shot_alt'].format(name='Roost'), '(max-width:900px) 100vw, 760px')}</a></section>\n''' if view else ''
-    top = f'<div class="wrap hero start"><h1>{s["h1"]}</h1><p>{fill(s["lead"])}</p>{command(l, CURL)}</div>'
+    roost = f'''<section class="wrap show"><div><h2>{s['roost_h']}</h2><p>{s['roost_p']}</p><p><a href="{link(l, 'extensions/roost')}">{s['roost_link']}</a></p></div><a class="shot" href="{link(l, 'extensions/roost')}">{picture('roost', 'worlds.webp' if 'worlds.webp' in EXT['roost']['art'] else view, u['shot_alt'].format(name='Roost'), '(max-width:900px) 100vw, 760px')}</a></section>\n''' if view else ''
+    top = f'<div class="wrap hero start"><h1>{s["h1"]}</h1><p>{fill(s["lead"])}</p>{command(l, CURL)}</div>' + (f'<div class="wrap whole"><div class="front">{picture("roost", view, u["shot_alt"].format(name="Byteprint"), "(max-width:900px) 100vw, 1200px", True)}</div></div>' if view else '')
     body = f'''<section class="wrap"><div class="over"><h2>{s['windows_h']}</h2><a href="{link(l, 'games')}">{s['windows_all']}</a></div>{windows(l, PLAN['windows'])}</section>
 <section class="wrap" id="list"><h2>{s['list_h']}</h2>{listed}</section>
 {roost}<section class="wrap split"><h2>{s['back_h']}</h2><div class="lead">{''.join(f'<p>{rich(p)}</p>' for p in s['back_p'])}</div></section>
