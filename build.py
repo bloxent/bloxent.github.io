@@ -136,7 +136,7 @@ def has(l, path):
     return not m or l is EN or os.path.exists(at('words', l['id'], m[1], m[2] + '.json'))
 def land(world): return f'<picture class="land"><source media="(max-width:700px)" srcset="{ROOT}w/{world}-narrow.svg"><img src="{ROOT}w/{world}-wide.svg" width="2200" height="400" alt=""></picture>'
 def command(l, line): return f'<div class="line" dir="ltr"><code>{esc(line).replace('/', '/<wbr>')}</code><button type="button" hidden data-done="{esc(UI[l["id"]]["copied"])}" lang="{l["tag"]}">{UI[l["id"]]["copy"]}</button></div>'
-CURL = safe.same_command(SET['install'], repo('byteprint', 'README.md'))  # written in settings.json, only compared with the README
+CURL = safe.same_command(SET['install'], repo('bloxent', 'README.md'))  # written in settings.json, only compared with the README
 def icon(id, size=44): return f'<img class="icon" src="{ROOT}i/{id}.svg" width="{size}" height="{size}" alt="" loading="lazy">'
 def row(l, id, text=None, tag='h3'): return f'<li>{icon(id)}<div><{tag}><a href="{link(l, "extensions/" + id)}">{esc(EXT[id]["name"])}</a></{tag}><p{"" if text or (words(l, "ext", id) or {}).get("short") else english(l)}>{rich(text or short(l, id))}</p></div></li>'
 def crumbs(l, *more):
@@ -152,7 +152,7 @@ def page(l, path, title, desc, world, top, body, text, data=(), image=None, tall
     u = UI[l['id']]; path = path.strip('/'); path = path + '/' if path else ''; mine = (l['dir'] + '/' if l['dir'] else '') + path; full = BASE + mine
     # A name that begins with a number is torn apart in a text from right to left ("Days to Die 7"): a mark before it keeps it whole
     if l['way'] == 'rtl': top, body = (re.sub(r'(?<![&;\d])(\d+ [A-Z][a-z]+ to )(?=[^<>]*<)', r'&lrm;\1', part) for part in (top, body))
-    others = [o for o in LANGS if has(o, path)]; sky = SKIES[world]; title = title if 'Byteprint' in title or len(title) > 48 else f'{title} | Byteprint'
+    others = [o for o in LANGS if has(o, path)]; sky = SKIES[world]; title = title if 'Bloxent' in title or len(title) > 48 else f'{title} | Bloxent'
     where = ''.join(f'<a href="{link(l, p)}"{" aria-current=page" if path.startswith(p) else ""}>{u[k]}</a>' for k, p in (('nav_extensions', 'extensions/'), ('nav_games', 'games/'), ('nav_guides', 'guides/'), ('nav_new', 'new/')))
     langs = ''.join(f'<li><a href="{ROOT}{o["dir"] + "/" if o["dir"] else ""}{path if index else ""}" lang="{o["tag"]}" hreflang="{o["tag"]}" dir="{o["way"]}"{" aria-current=true" if o is l else ""}>{o["name"]}</a></li>' for o in others)
     graph = json.dumps({'@context': 'https://schema.org', '@graph': [d for d in data if d]}, ensure_ascii=False).replace('<', '\\u003c') if any(data) else ''
@@ -164,7 +164,7 @@ def page(l, path, title, desc, world, top, body, text, data=(), image=None, tall
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 ''' + (f'<link rel="canonical" href="{full}">\n' + ''.join(f'<link rel="alternate" hreflang="{o["tag"]}" href="{BASE}{o["dir"] + "/" if o["dir"] else ""}{path}">\n' for o in others) + f'<link rel="alternate" hreflang="x-default" href="{BASE}{path}">\n<link rel="alternate" type="text/markdown" href="{full}index.md">\n' if index else '<meta name="robots" content="noindex">\n') + f'''<meta property="og:type" content="website">
-<meta property="og:site_name" content="Byteprint">
+<meta property="og:site_name" content="Bloxent">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{full}">
@@ -178,7 +178,7 @@ def page(l, path, title, desc, world, top, body, text, data=(), image=None, tall
 <body style="--sky:{sky['sky']};--edge:{sky['edge']}">
 <a class="skip" href="#content">{u['skip']}</a>
 <header class="sky{' tall' if tall else ''} {cls}">
-<div class="bar wrap"><a class="home" href="{link(l, '')}"><img src="{ROOT}i/mark.svg" width="30" height="30" alt="">Byteprint</a><nav class="menu" aria-label="{u['menu']}">{where}</nav><details class="langs"><summary><span class="sr">{u['language']}: </span>{l['name']}</summary><ul>{langs}</ul></details></div>
+<div class="bar wrap"><a class="home" href="{link(l, '')}"><img src="{ROOT}i/mark.svg" width="30" height="30" alt="">Bloxent</a><nav class="menu" aria-label="{u['menu']}">{where}</nav><details class="langs"><summary><span class="sr">{u['language']}: </span>{l['name']}</summary><ul>{langs}</ul></details></div>
 {top}
 {land(world)}
 </header>
@@ -224,12 +224,12 @@ def ext_page(l, id):
     if len(parts) > 5: parts[4:] = [f'<details class="more"><summary><span>{u["more_features"].format(n=len(parts) - 4)}</span></summary>{"".join(parts[4:])}</details>']
     trail, crumb = crumbs(l, (u['nav_extensions'], 'extensions'), (e['name'], 'extensions/' + id)); qa, faq = questions(l, w['qa']); front = 'arabic.webp' if l['id'] == 'ar' and 'arabic.webp' in e['art'] else 'page.webp' if 'page.webp' in e['art'] else (e['features'][0]['shots'][0][1] if e['features'] and e['features'][0]['shots'] else None)
     top = f'<div class="wrap hero with"><div>{trail}<h1>{esc(e["name"])} <span{en}>{rich(w["line"])}</span></h1></div>' + (f'<div class="front">{picture(id, front, u["shot_alt"].format(name=e["name"]), "(max-width:900px) 100vw, 760px", True)}</div>' if front else '') + '</div>'
-    games = [g for g, (_, ids) in PLAN['games'].items() if id in ids]; install = f'byp install {id}'
+    games = [g for g, (_, ids) in PLAN['games'].items() if id in ids]; install = f'blx install {id}'
     vers = [f'<h3>{u["version"].format(v=v)}</h3><ul lang="en" dir="ltr">' + ''.join(f'<li>{rich(n)}</li>' for n in ns) + '</ul>' for v, ns in e['notes'] if ns]
     vers = ''.join(vers[:1]) + (f'<details class="more"><summary><span>{u["earlier"]}</span></summary>{"".join(vers[1:])}</details>' if vers[1:] else '')
     note = u['part_note' if own else 'plain_note'] if l is not EN and (mixed or not own) else ''; said = w.get('told') or [(False, p) for p in w['problem']]  # sentences and points in the order they were written
     body = (f'<p class="wrap still">{note}</p>\n' if note else '') + f'''<section class="wrap split"><h2>{u['problem_h']}</h2><div{en}>{''.join('<ul class="plain">' + ''.join(f'<li>{rich(t)}</li>' for _, t in some) + '</ul>' if point else '<div class="lead">' + ''.join(f'<p>{rich(t)}</p>' for _, t in some) + '</div>' for point, some in groupby(said, lambda x: x[0]))}</div></section>
-<section class="wrap" id="install"><div class="box split"><div><h2>{u['install_h']}</h2><p>{rich(u['install_panel'])}</p><p><a href="{e['file'].removesuffix('.byp')}.pteroext">{u['install_file']}</a></p></div><div><h3>{u['install_line']}</h3><p>{rich(u['install_p'])}</p>{command(l, install)}<p>{rich(u['install_first'])}</p>{command(l, CURL)}<p>{u['needs'].format(panel=e['panel'])} <a href="{link(l, 'guides/install')}">{u['install_more']}</a></p></div></div></section>
+<section class="wrap" id="install"><div class="box split"><div><h2>{u['install_h']}</h2><p>{rich(u['install_panel'])}</p><p><a href="{e['file'].removesuffix('.blx')}.pteroext">{u['install_file']}</a></p></div><div><h3>{u['install_line']}</h3><p>{rich(u['install_p'])}</p>{command(l, install)}<p>{rich(u['install_first'])}</p>{command(l, CURL)}<p>{u['needs'].format(panel=e['panel'])} <a href="{link(l, 'guides/install')}">{u['install_more']}</a></p></div></div></section>
 ''' + (f'<section class="wrap" id="features"><h2>{u["features_h"]}</h2>{"".join(parts)}</section>\n' if parts else '') + limits(l, w['limits'], at=en) + qa.replace('<div class="qa">', f'<div class="qa"{en}>') + f'''
 <section class="wrap split" id="versions"><div><h2>{u['versions_h']}</h2><p>{u['newest'].format(v=e['version'], date=day(l, e['date']))} {u['changes_en']}</p><p><a href="{GITHUB}{id}/releases">{u['all_versions']}</a></p></div><div class="notes">{vers}</div></section>
 ''' + (f'<section class="wrap split"><h2>{u["games_h"]}</h2><ul class="tags">' + ''.join(f'<li><a href="{link(l, "games/" + g)}">{esc(PLAN["games"][g][0])}</a></li>' for g in games) + '</ul></section>' if games and len(games) else '') + f'''
@@ -239,7 +239,7 @@ def ext_page(l, id):
            'license': f'{GITHUB}{id}/blob/main/LICENSE', 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'EUR'}, 'author': {'@type': 'Organization', 'name': 'Zrzur', 'url': SET['zrzur']}}
     if (img := share('ext', id)): app['image'] = BASE + img
     say = plain if not own and not words(EN, 'ext', id) else str
-    text = f'# {e["name"]}: {say(w["line"])}\n\n' + (note + '\n\n' if note else '') + '\n\n'.join(md_list(say(t) for _, t in some) if point else '\n\n'.join(say(t) for _, t in some) for point, some in groupby(said, lambda x: x[0])) + f'\n\n## {u["install_h"]}\n\n{say(u["install_panel"])}\n\n{e["file"].removesuffix(".byp")}.pteroext\n\n{u["install_line"]}:\n\n    {install}\n\n{u["install_first"]}\n\n    {CURL}\n\n{u["needs"].format(panel=e["panel"])}\n\n## {u["features_h"]}\n\n' + '\n\n'.join(md) + f'\n\n## {u["limits_h"]}\n\n{md_list(map(say, w["limits"]))}\n{md_qa(l, w["qa"])}\n\n## {u["versions_h"]}\n\n{u["newest"].format(v=e["version"], date=day(l, e["date"]))}\n\n{GITHUB}{id}'
+    text = f'# {e["name"]}: {say(w["line"])}\n\n' + (note + '\n\n' if note else '') + '\n\n'.join(md_list(say(t) for _, t in some) if point else '\n\n'.join(say(t) for _, t in some) for point, some in groupby(said, lambda x: x[0])) + f'\n\n## {u["install_h"]}\n\n{say(u["install_panel"])}\n\n{e["file"].removesuffix(".blx")}.pteroext\n\n{u["install_line"]}:\n\n    {install}\n\n{u["install_first"]}\n\n    {CURL}\n\n{u["needs"].format(panel=e["panel"])}\n\n## {u["features_h"]}\n\n' + '\n\n'.join(md) + f'\n\n## {u["limits_h"]}\n\n{md_list(map(say, w["limits"]))}\n{md_qa(l, w["qa"])}\n\n## {u["versions_h"]}\n\n{u["newest"].format(v=e["version"], date=day(l, e["date"]))}\n\n{GITHUB}{id}'
     page(l, 'extensions/' + id, w['title'], w['description'], id if id in SKIES else 'extensions', top, body, text, (app, crumb, faq), img, cls='withfront')
 def clip(t, most): return t if len(t) <= most else t[:most].rsplit(' ', 1)[0].rstrip(' ,;:.') + '.'
 def big(id, s): w, h = Image.open(at('cache', id, 'art', s)).size; return min(w, 1600 if w > h else 1000)
@@ -251,7 +251,7 @@ def game_page(l, g):
     helps = ''
     for n, i in enumerate(ids):
         e = EXT[i]; front = 'arabic.webp' if l['id'] == 'ar' and 'arabic.webp' in e['art'] else 'page.webp'; shot, shown = PLAN['shots'].get(i, {}).get(g, [front, PLAN['shots'].get(i, {}).get('*', name)]); right = shown == name and shot in e['art']  # no picture is better than one of another game
-        helps += f'<article class="help{"" if right else " bare"}"><div>{icon(i, 52)}<h3><a href="{link(l, "extensions/" + i)}">{esc(e["name"])}</a></h3><p>{rich(w["helps"][i])}</p>{command(l, "byp install " + i)}</div>' + (f'<a class="shot crop" href="{link(l, "extensions/" + i)}">{picture(i, shot, u["shot_alt"].format(name=e["name"]), "(max-width:900px) 100vw, 640px")}</a>' if right else '') + '</article>'
+        helps += f'<article class="help{"" if right else " bare"}"><div>{icon(i, 52)}<h3><a href="{link(l, "extensions/" + i)}">{esc(e["name"])}</a></h3><p>{rich(w["helps"][i])}</p>{command(l, "blx install " + i)}</div>' + (f'<a class="shot crop" href="{link(l, "extensions/" + i)}">{picture(i, shot, u["shot_alt"].format(name=e["name"]), "(max-width:900px) 100vw, 640px")}</a>' if right else '') + '</article>'
     general = [i for i in PLAN['general'] if i in EXT and i not in ids]
     body = f'''<section class="wrap split"><h2>{u['problem_h']}</h2><div class="lead">{''.join(f'<p>{rich(p)}</p>' for p in w['problem'])}</div></section>
 <section class="wrap"><h2>{u['game_helps_h'].format(game=esc(name))}</h2>{helps}</section>
@@ -274,14 +274,16 @@ def other_pages(l):
     s = P['start']; listed, md = groups(l, 'h3')
     view = next((f for f in (['arabic.webp'] if l['id'] == 'ar' else []) + ['page.webp'] if 'roost' in EXT and f in EXT['roost']['art']), None)
     roost = f'''<section class="wrap show"><div><h2>{s['roost_h']}</h2><p>{s['roost_p']}</p><p><a href="{link(l, 'extensions/roost')}">{s['roost_link']}</a></p></div><a class="shot" href="{link(l, 'extensions/roost')}">{picture('roost', 'worlds.webp' if 'worlds.webp' in EXT['roost']['art'] else view, u['shot_alt'].format(name='Roost'), '(max-width:900px) 100vw, 760px')}</a></section>\n''' if view else ''
-    top = f'<div class="wrap hero start"><h1>{s["h1"]}</h1><p>{fill(s["lead"])}</p>{command(l, CURL)}</div>' + (f'<div class="wrap whole"><div class="front">{picture("roost", view, u["shot_alt"].format(name="Byteprint"), "(max-width:900px) 100vw, 1200px", True)}</div></div>' if view else '')
+    top = f'<div class="wrap hero start"><h1>{s["h1"]}</h1><p>{fill(s["lead"])}</p>{command(l, CURL)}</div>' + (f'<div class="wrap whole"><div class="front">{picture("roost", view, u["shot_alt"].format(name="Bloxent"), "(max-width:900px) 100vw, 1200px", True)}</div></div>' if view else '')
     body = f'''<section class="wrap"><div class="over"><h2>{s['windows_h']}</h2><a href="{link(l, 'games')}">{s['windows_all']}</a></div>{windows(l, PLAN['windows'])}</section>
 <section class="wrap" id="list"><h2>{s['list_h']}</h2>{listed}</section>
-{roost}<section class="wrap split"><h2>{s['back_h']}</h2><div class="lead">{''.join(f'<p>{rich(p)}</p>' for p in s['back_p'])}</div></section>
+{roost}<section class="wrap split" id="ways"><h2>{s['ways_h']}</h2><ul class="plain">{''.join(f'<li>{rich(x)}</li>' for x in s['ways'])}</ul></section>
+<section class="wrap split"><h2>{s['back_h']}</h2><div class="lead">{''.join(f'<p>{rich(p)}</p>' for p in s['back_p'])}</div></section>
+<section class="wrap split" id="name"><h2>{s['name_h']}</h2><div class="lead">{''.join(f'<p>{rich(p)}</p>' for p in s['name_p'])}</div></section>
 <section class="wrap split"><h2>{s['young_h']}</h2><ul class="plain">{''.join(f'<li>{rich(x)}</li>' for x in s['young'])}</ul></section>
 ''' + (f'<section class="wrap split"><h2>{s["guides_h"]}</h2>{guide_rows}</section>' if guides else '')
-    site = {'@type': 'WebSite', 'name': 'Byteprint', 'url': BASE + (l['dir'] + '/' if l['dir'] else ''), 'inLanguage': l['tag'], 'publisher': {'@type': 'Organization', 'name': 'Zrzur', 'url': SET['zrzur']}}
-    page(l, '', fill(s['title']), fill(s['description']), 'start', top, body, f'# {s["h1"]}\n\n{fill(s["lead"])}\n\n    {CURL}\n{md}\n## {s["young_h"]}\n\n{md_list(s["young"])}', (site,), share('page', 'start'))
+    site = {'@type': 'WebSite', 'name': 'Bloxent', 'url': BASE + (l['dir'] + '/' if l['dir'] else ''), 'inLanguage': l['tag'], 'publisher': {'@type': 'Organization', 'name': 'Zrzur', 'url': SET['zrzur']}}
+    page(l, '', fill(s['title']), fill(s['description']), 'start', top, body, f'# {s["h1"]}\n\n{fill(s["lead"])}\n\n    {CURL}\n{md}\n## {s["ways_h"]}\n\n{md_list(s["ways"])}\n\n## {s["name_h"]}\n\n{"\n\n".join(s["name_p"])}\n\n## {s["young_h"]}\n\n{md_list(s["young"])}', (site,), share('page', 'start'))
     def simple(k, body, text, more=()):
         p = P[k]; trail, crumb = crumbs(l, (p['h1'], k))
         page(l, k, fill(p['title']), fill(p['description']), k, f'<div class="wrap hero"><div>{trail}<h1>{p["h1"]} <span>{rich(fill(p["lead"]))}</span></h1></div></div>', body, f'# {p["h1"]}\n\n{fill(p["lead"])}\n{text}', (crumb, *more), share('page', k) or share('page', 'start'))
@@ -314,14 +316,20 @@ def files():
     write('robots.txt', f'User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n')
     write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + ''.join(f'<url><loc>{BASE}{p}</loc>' + (f'<lastmod>{EXT[m["path"].split("/")[1]]["date"]}</lastmod>' if m['path'].startswith('extensions/') and m['path'].count('/') == 2 else '') + ''.join(f'<xhtml:link rel="alternate" hreflang="{t}" href="{BASE}{o}"/>' for t, o in m['others']) + '</url>\n' for p, m in made.items()) + '</urlset>\n')
     line = lambda p, m: f'- [{m["title"]}]({BASE}{p}index.md): {m["desc"]}'; mine = {p: m for p, m in made.items() if m['lang'] == 'en'}; of = lambda a: '\n'.join(line(p, m) for p, m in mine.items() if p.startswith(a) and p != a)
-    write('llms.txt', f'''# Byteprint
+    write('llms.txt', f'''# Bloxent
 
-> {len(EXT)} free extensions and a theme for the game panel Pterodactyl v2, and the tool byp that installs, checks, updates and undoes them. Made by Zrzur, a volunteer project. Needs panel 2.0 or newer on Linux; it does not run on panel v1.
+> Extensions and a new look for Pterodactyl v2. Installed with one command, undone with another. A volunteer project by Zrzur.
+
+{len(EXT) - ('roost' in EXT)} extensions for the game panel, the theme Roost, and the tool blx that installs, checks, updates and undoes them. Needs panel 2.0 or newer on Linux; it does not run on panel v1.
 
 Every page exists as plain Markdown: put index.md behind its address. The same pages exist in {", ".join(l['name'] + (f' (/{l["dir"]}/)' if l['dir'] else '') for l in LANGS)}. Each page says what an extension cannot do and what was not tried.
 
-Install byp: `{CURL}`
-Install an extension: `byp install <name>`
+Install blx: `{CURL}`
+Install an extension: `blx install <name>`
+
+Or without blx: download the `.pteroext` file of the extension's newest release and choose it in the panel under Admin, Extensions, Install.
+
+The name: Bloxent is blox (blocks) and extent (how far something reaches). The panel is the base, every extension is one block on it.
 
 ## Extensions
 
@@ -346,7 +354,7 @@ Install an extension: `byp install <name>`
 def moved(new):
     """For a new home: every old address leads to the new one, for people and for search engines."""
     global OUT; new = new.rstrip('/') + '/'; re.fullmatch(r'https://[a-z0-9.-]+/([\w.-]+/)*', new) or safe.stop('the new address has to begin with https://'); paths = [re.sub(r'^' + re.escape(BASE), '', x) for x in re.findall(r'<loc>([^<]+)</loc>', read('out', 'sitemap.xml'))]; OUT = at('out-moved'); shutil.rmtree(OUT, ignore_errors=True)
-    say = lambda to: f'<!doctype html><html lang="en"><meta charset="utf-8"><title>Byteprint has moved</title><link rel="canonical" href="{to}"><meta http-equiv="refresh" content="0; url={to}"><p>This page has moved to <a href="{to}">{to}</a></p></html>\n'
+    say = lambda to: f'<!doctype html><html lang="en"><meta charset="utf-8"><title>Bloxent has moved</title><link rel="canonical" href="{to}"><meta http-equiv="refresh" content="0; url={to}"><p>This page has moved to <a href="{to}">{to}</a></p></html>\n'
     for p in paths: write(p + 'index.html', say(new + p))
     write('404.html', say(new)); write('.nojekyll', ''); write('robots.txt', 'User-agent: *\nAllow: /\n'); print(len(paths), 'old addresses lead to', new)
 def main():

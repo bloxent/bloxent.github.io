@@ -84,6 +84,22 @@
   "Add-ons of a Bedrock server": [
    "Add-ons eines Bedrock-Servers",
    "Schalte Pakete für eine Welt ein und aus und bring sie in die richtige Reihenfolge."
+  ],
+  "Several resource packs as one": [
+   "Mehrere Ressourcenpakete als eines",
+   "Sammle Pakete beim Umsehen und bring sie in eine Reihenfolge, und der Server gibt den Spielern ein einziges Paket. Das weiter oben gewinnt, Listen mit Wörtern und Klängen werden zusammengeführt."
+  ],
+  "Take it back by itself": [
+   "Von selbst zurück",
+   "Lass den Server mit dem Neuen starten. Kommt er nicht hoch, bringt Market zurück, was vorher da war, und zeigt, was die Konsole gesagt hat."
+  ],
+  "Several at once": [
+   "Mehrere auf einmal",
+   "Markiere installierte Plugins und schalte sie zusammen ab, installiere sie neu oder entferne sie."
+  ],
+  "A mod that needs other software": [
+   "Eine Mod, die andere Software braucht",
+   "Soll eine Fabric-Mod auf einen Server mit Paper, kann die Software im selben Schritt gewechselt werden."
   ]
  }
 }

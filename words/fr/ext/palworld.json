@@ -73,6 +73,10 @@
   "Restart with warnings": [
    "Redémarrer en prévenant",
    "Les joueurs lisent dans le jeu combien de minutes il reste. Personne n'attend quand personne ne joue."
+  ],
+  "See the last day on the first page": [
+   "Voir le dernier jour sur la première page",
+   "Avec notre extension Insights 1.1, la première page montre les joueurs, les images par seconde, la mémoire et le processeur sur 24 heures, sept et trente jours. Le jeu n'est pas interrogé une fois de plus pour cela : ce que la page apprend déjà est transmis. Sans Insights, les deux derniers jours des joueurs, des images et de la mémoire se trouvent sous « Événements et redémarrages »."
   ]
  }
 }

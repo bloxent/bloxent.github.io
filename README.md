@@ -1,6 +1,6 @@
-# The website of Byteprint
+# The website of Bloxent
 
-Pages that explain every extension of [Byteprint](https://github.com/byteprinthq) in seven languages, so that people find them: one page for each extension and each game, guides, and what is new.
+Pages that explain every extension of [Bloxent](https://github.com/bloxent) in seven languages, so that people find them: one page for each extension and each game, guides, and what is new.
 Made by [Zrzur](https://zrzur.com). Plain HTML and CSS, one small script for the Copy buttons, no counters, nothing from other servers.
 
 ## Build
@@ -9,7 +9,7 @@ Made by [Zrzur](https://zrzur.com). Plain HTML and CSS, one small script for the
     python fetch.py         gets the public list and every released extension from GitHub into cache/
     python build.py         writes the site into out/
     python check.py         links, titles, languages, headings, pictures, contrast, weight, and that nothing foreign stands on a page
-    python tools/check_lines.py   every command on the pages against the help of byp
+    python tools/check_lines.py   every command on the pages against the help of blx
     python tests/hostile.py       builds from repositories somebody tampered with; has to stop or come out harmless; ends with "81 tried, 0 wrong"
     python tests/new.py           new extensions without words, changed READMEs and words that wait for a release have to go through
 
@@ -21,7 +21,7 @@ by itself. Until its words are written, its page says in every language what its
 
 It is read as data somebody else could have changed (`safe.py`). Names, versions, addresses, pictures and icons have one allowed form, and anything else stops the build with a plain message.
 A new extension without words here is left out instead until it is right, so that it cannot hold the others up. The build names it.
-Free text is escaped. The command that installs byp stands in `settings.json` and is only compared with the README of byp. When the two differ, nothing is published until a person has looked.
+Free text is escaped. The command that installs blx stands in `settings.json` and is only compared with the README of blx. When the two differ, nothing is published until a person has looked.
 
 ## Where things are
 

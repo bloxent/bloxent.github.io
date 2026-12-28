@@ -65,6 +65,18 @@
   "A small box on the console page": [
    "Un recuadro pequeño en la página de la consola",
    "Las últimas 24 horas en una fila, donde miras primero. Se puede desactivar."
+  ],
+  "See the hours of the week": [
+   "Ver las horas de la semana",
+   "Cada casilla es una hora, con la media de las últimas cuatro semanas y en la zona horaria de quien mira. Con menos de 24 horas conocidas, la página lo dice en vez de adivinar."
+  ],
+  "See how smoothly Minecraft runs": [
+   "Ver si Minecraft va fluido",
+   "Paper, Purpur, NeoForge, Forge y el servidor original desde la 1.20.3 dicen cuántos ticks hacen en un segundo. Insights pregunta cada cinco minutos, solo en los servidores donde lo activas y solo si puedes usar la consola allí. Cada pregunta deja en ella de tres a doce líneas. A un servidor que no responde a ninguna pregunta se le deja en paz después de dos rondas."
+  ],
+  "On the first page of other extensions": [
+   "En la primera página de otras extensiones",
+   "El estado, la gente y las últimas 24 horas, allí donde ya llevas el juego. Las casillas eligen el gráfico, y siete o treinta días están a un clic."
   ]
  }
 }

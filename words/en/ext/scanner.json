@@ -25,7 +25,7 @@
   ],
   [
    "What do I need to run it?",
-   "Pterodactyl v2, byp and the extension Node with its program on each node. The queue worker and the scheduler (cron) of the panel have to run. If ClamAV is installed on a node, its finds are shown too."
+   "Pterodactyl v2, blx and the extension Node with its program on each node. The queue worker and the scheduler (cron) of the panel have to run. If ClamAV is installed on a node, its finds are shown too."
   ]
  ],
  "limits": [

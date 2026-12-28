@@ -9,7 +9,7 @@
  "qa": [
   [
    "What do I need to use it?",
-   "Pterodactyl v2, byp and the extension Node with its program on each node, set up for domains with Caddy. Ports 80 and 443 of the machine have to be free and reachable from the internet."
+   "Pterodactyl v2, blx and the extension Node with its program on each node, set up for domains with Caddy. Ports 80 and 443 of the machine have to be free and reachable from the internet."
   ],
   [
    "Which DNS record do I have to set?",

@@ -1,7 +1,7 @@
 {
  "title": "Nutzer erstellen eigene Server in Pterodactyl: Creator",
  "description": "Leute machen sich in Pterodactyl v2 eigene Server, mit so viel Arbeitsspeicher, Prozessor und Speicherplatz, wie du ihnen gibst. Auf Wunsch zählt nur, was läuft.",
- "line": "Kostenlose Server für deine Leute, mit festem Anteil",
+ "line": "Deine Leute machen ihre Server selbst, mit festem Anteil",
  "problem": [
   "Jemand will ein Spiel ausprobieren, also machst du ihm einen Server. Nächste Woche noch einen, mit anderen Größen. Die Hälfte steht still und belegt trotzdem den Arbeitsspeicher, und jeder Wunsch landet bei dir.",
   "Mit Creator machen sich die Leute ihre Server selbst, aus den Spielen, die du öffnest, und in dem Anteil, den du festlegst. Wenn du willst, zählt nur, was läuft: Wer 8 GB hat, darf fünf Server behalten und die laufen lassen, die hineinpassen. Beim Wählen sieht man, was übrig ist."

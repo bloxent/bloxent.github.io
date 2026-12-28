@@ -12,6 +12,8 @@
  ],
  "limits": ["Without the extension Versions it does not change the server software. When a modpack needs another one, it says so and what to do.", "SpigotMC names no checksums and only rough versions. Paid projects are only links.", "CurseForge was built from its documentation and tested with pretended answers, not with a real key.", "Settings that a plugin wrote itself stay as they are when you take a change back.", "Thunderstore packages that bring more than plugins have to be installed by hand."],
  "features": {
-  "Which mods are in a pack": ["Which mods are in a pack", "Choose the version of the pack and see which mods are in it before you install it."]
+  "Which mods are in a pack": ["Which mods are in a pack", "Choose the version of the pack and see which mods are in it before you install it."],
+  "Several at once": ["Several at once", "Mark installed plugins and switch them off, install them again or remove them together."],
+  "A mod that needs other software": ["A mod that needs other software", "When a Fabric mod is meant for a server that runs Paper, the software can change in the same step."]
  }
 }

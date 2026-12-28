@@ -4,7 +4,7 @@
  "line": "版本、插件、世界和玩家，一个 jar 都不用上传",
  "problem": [
   "在 Pterodactyl 上开一台 Minecraft 服务器很快，活都在后面：换 Paper 版本、某个插件和新版本不兼容、世界要回到昨天、`server.properties` 里有一行没人记得是干什么的。",
-  "这些扩展每个负责其中一件事。只装你需要的，或者用 `byp kit minecraft` 全部装上。"
+  "这些扩展每个负责其中一件事。只装你需要的，或者用 `blx kit minecraft` 全部装上。"
  ],
  "helps": {
   "versions": "Paper、Purpur、Folia、Vanilla、Fabric、Mohist、Velocity 和 Waterfall。新文件在服务器还运行时就会检查好，点一下就能退回之前的版本。",
@@ -18,7 +18,7 @@
  "qa": [
   ["怎么在 Pterodactyl 上更换 Minecraft 版本？", "安装 Versions，打开服务器上的页面，选择服务端和版本，看完摘要后确认。世界和插件会保留。只要有一步失败，就会自动全部恢复。"],
   ["怎么不上传文件就装插件？", "用 Market。它同时搜索 Modrinth、Hangar 和 SpigotMC，由节点来下载文件。更新和移除也在同一个页面。"],
-  ["能一次装好所有 Minecraft 扩展吗？", "能：`byp kit minecraft` 会一起安装 Versions、Market、Worlds、Players、Config 和 Server List。套装要么全部装好，要么一个都不装。"],
+  ["能一次装好所有 Minecraft 扩展吗？", "能：`blx kit minecraft` 会一起安装 Versions、Market、Worlds、Players、Config 和 Server List。套装要么全部装好，要么一个都不装。"],
   ["支持 Forge 和 NeoForge 吗？", "部分支持。Versions 会设好版本，再由 Egg 的安装脚本来完成，所以服务器需要带有那个安装程序的 Egg。"]
  ],
  "limits": [

@@ -4,7 +4,7 @@
  "line": "Versions, plugins, mondes et joueurs sans envoyer un seul jar",
  "problem": [
   "Un serveur Minecraft sur Pterodactyl est vite lancé. Le travail vient après : une autre version de Paper, un plugin qui ne va pas avec, un monde qui doit revenir à hier, une ligne dans `server.properties` dont personne ne se souvient.",
-  "Chacune de ces extensions prend en charge une de ces tâches. Installez seulement celles qu'il vous faut, ou toutes avec `byp kit minecraft`."
+  "Chacune de ces extensions prend en charge une de ces tâches. Installez seulement celles qu'il vous faut, ou toutes avec `blx kit minecraft`."
  ],
  "helps": {
   "versions": "Paper, Purpur, Folia, Vanilla, Fabric, Mohist, Velocity et Waterfall. Le nouveau fichier est vérifié pendant que le serveur tourne encore, et un clic revient à la version d'avant.",
@@ -26,7 +26,7 @@
   ],
   [
    "Puis-je installer toutes les extensions Minecraft d'un coup ?",
-   "Oui : `byp kit minecraft` installe ensemble Versions, Market, Worlds, Players, Config et Server List. Un kit s'installe en entier ou pas du tout."
+   "Oui : `blx kit minecraft` installe ensemble Versions, Market, Worlds, Players, Config et Server List. Un kit s'installe en entier ou pas du tout."
   ],
   [
    "Est-ce que ça marche avec Forge et NeoForge ?",

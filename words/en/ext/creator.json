@@ -1,7 +1,7 @@
 {
  "title": "Let users create their own servers in Pterodactyl: Creator",
  "description": "People make their own game servers in Pterodactyl v2 within the share of memory, processor and disk you give them. Only what runs counts, if you like.",
- "line": "Free servers for your people, within a share you set",
+ "line": "Your people make their own servers, within a share you set",
  "problem": [
   "Somebody wants to try a game, so you make a server for them. Next week another one, with other sizes. Half of them stand still and still hold the memory you gave them, and every wish lands on your desk.",
   "With Creator people make their servers themselves, from the games you open and within the share you set. If you like, only what runs counts: somebody with 8 GB may keep five servers and run those that fit. The page shows what is left while they choose."

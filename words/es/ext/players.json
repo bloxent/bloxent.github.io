@@ -101,6 +101,46 @@
   "Read the statistics": [
    "Lee las estadísticas",
    "Los primeros de cada lista, y todos con una búsqueda."
+  ],
+  "Choose a thing by its picture": [
+   "Elegir un objeto por su imagen",
+   "Da algo o ponlo en un hueco vacío: están todos los objetos de la versión del servidor, y los encuentras con cualquier parte del nombre. El ID de un mod se puede escribir como antes."
+  ],
+  "Move things": [
+   "Mover objetos",
+   "Arrastra un objeto con el ratón. En una pantalla táctil, púlsalo, elige «Mover» y pulsa el sitio nuevo."
+  ],
+  "Give an effect": [
+   "Dar un efecto",
+   "Elige el efecto, su fuerza y cuánto dura."
+  ],
+  "See and change advancements": [
+   "Ver y cambiar los avances",
+   "Todos los avances del juego, por grupos, con el día en que se lograron."
+  ],
+  "See the world around somebody": [
+   "Ver el mundo alrededor de alguien",
+   "Necesita la extensión Worlds, que lee y dibuja el mundo."
+  ],
+  "Turn the skin": [
+   "Girar la skin",
+   "De todos los que tienen una cuenta real. La skin de esta imagen es un dibujo nuestro."
+  ],
+  "Ban an address": [
+   "Banear una dirección",
+   "Las direcciones baneadas tienen su propia lista."
+  ],
+  "See who came how often": [
+   "Ver quién vino y cuántas veces",
+   "La gente con sus visitas, sus días y su tiempo en el servidor."
+  ],
+  "See who is on above the console": [
+   "Ver quién está conectado encima de la consola",
+   "El número de personas en el servidor aparece encima de su consola."
+  ],
+  "The game's pictures": [
+   "Las imágenes del juego",
+   "Son de Mojang, por eso ninguna está en esta extensión. El panel las toma del archivo del propio juego que Mojang ofrece, y solo para servidores que han aceptado el EULA de Mojang. Ocurre una vez por versión. Solo las recibe quien ha iniciado sesión y puede ver la página, y el dueño puede desactivarlas."
   ]
  }
 }

@@ -25,7 +25,7 @@
   ],
   [
    "¿Qué necesito para usarlo?",
-   "Pterodactyl v2, byp y la extensión Node con su programa en cada nodo. El proceso de colas (queue worker) y el programador de tareas (cron) del panel tienen que estar funcionando. Si ClamAV está instalado en un nodo, también se muestran sus hallazgos."
+   "Pterodactyl v2, blx y la extensión Node con su programa en cada nodo. El proceso de colas (queue worker) y el programador de tareas (cron) del panel tienen que estar funcionando. Si ClamAV está instalado en un nodo, también se muestran sus hallazgos."
   ]
  ],
  "limits": [

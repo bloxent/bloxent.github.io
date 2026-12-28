@@ -1,9 +1,9 @@
 {
  "start": {
-  "title": "Byteprint : extensions et thème pour Pterodactyl v2",
-  "description": "{others} extensions gratuites et un thème pour Pterodactyl v2 : plugins Minecraft, wipes Rust, sauvegardes, alertes, joueurs. Une ligne pour installer, une pour revenir.",
-  "h1": "Des extensions pour le panel de jeu Pterodactyl v2",
-  "lead": "{count} extensions qui vous déchargent du travail : plugins et mods, wipes, parties, joueurs, sauvegardes, alertes. Chacune s'installe en une ligne, et une ligne suffit pour revenir en arrière.",
+  "title": "Bloxent : extensions et nouvelle apparence pour Pterodactyl v2",
+  "description": "Des extensions et une nouvelle apparence pour Pterodactyl v2. Installées avec une commande, annulées avec une autre. Un projet bénévole de Zrzur.",
+  "h1": "Des extensions et une nouvelle apparence pour Pterodactyl v2",
+  "lead": "Installées avec une commande, annulées avec une autre. Un projet bénévole de Zrzur.",
   "windows_h": "Quel jeu hébergez-vous ?",
   "windows_all": "Tous les jeux",
   "list_h": "Que voulez-vous faire ?",
@@ -11,14 +11,16 @@
   "back_h": "Si quelque chose casse, tout revient en place",
   "back_p": [
    "Le panel sait installer une extension tout seul, mais il ne regarde pas le résultat. Une extension qui fait planter le panel est annoncée comme installée.",
-   "byp, lui, vérifie. Il enregistre un point de restauration, installe, puis contrôle que le panel répond encore. Sinon, tout redevient comme avant."
+   "blx, lui, vérifie. Il enregistre un point de restauration, installe, puis contrôle que le panel répond encore. Sinon, tout redevient comme avant."
   ],
   "roost_h": "Chaque serveur est un monde à part",
   "roost_p": "Roost est notre thème pour tout le panel. Il dessine un monde pour chaque jeu, les mêmes que sur ce site, et chaque couleur peut être changée.",
   "roost_link": "Voir Roost",
+  "ways_h": "Deux façons d'installer", "ways": ["**Dans le panel.** Chaque extension d'ici est une extension ordinaire du système d'extensions de Pterodactyl, un seul fichier `.pteroext`. Vous l'ajoutez sous Admin, Extensions, Install, sans aucun outil de notre part.", "**Avec blx ou la page Bloxent.** La même extension en une ligne ou en un clic, les mises à jour aussi. blx enregistre un point de restauration, contrôle que le panel répond encore et revient en arrière sinon. La page garde la version précédente, et une mise à jour qui ne démarre pas est annulée.", "Quatre d'entre elles demandent aussi notre extension Node : Backups, Server List, Scanner et Web Domains. blx apporte Node en même temps. Dans le panel, installez-la d'abord. Son programme se met sur la machine de vos serveurs de jeu avec une commande que Node vous montre.", "Elles utilisent les éléments et les couleurs du panel. Elles se ressemblent donc, et fonctionnent avec l'apparence d'origine, avec Roost et avec d'autres thèmes."],
+  "name_h": "Pourquoi ce nom, Bloxent", "name_p": ["Bloxent réunit deux mots anglais : blox, pour les blocs, et extent, l'étendue d'une chose. Votre panel est la base. Chaque extension est un bloc que vous posez dessus, et le panel va aussi loin que vous construisez.", "Le logo le montre : trois blocs sont en place, le quatrième arrive. Un bloc peut aussi repartir. `blx undo` retire le dernier, et le panel est de nouveau comme avant."],
   "young_h": "Bon à savoir avant de commencer",
   "young": [
-   "Le projet est jeune : la première version publique est sortie en décembre 2026. Essayez d'abord sur une copie de votre panel, ou faites-en une sauvegarde avec `byp backup`.",
+   "Le projet est jeune : la première version publique est sortie en décembre 2026. Essayez d'abord sur une copie de votre panel, ou faites-en une sauvegarde avec `blx backup`.",
    "Il faut le panel 2.0 ou plus récent sous Linux, directement sur la machine ou dans Docker.",
    "Chaque page de ce site dit ce qu'une extension ne sait pas faire et ce que nous n'avons pas testé."
   ],
@@ -28,7 +30,7 @@
  },
  "extensions": {
   "title": "Toutes les extensions pour Pterodactyl v2",
-  "description": "Les {count} extensions Byteprint pour Pterodactyl v2, classées selon vos besoins : gérer un jeu, trouver une erreur, protéger des fichiers, s'occuper des joueurs.",
+  "description": "Les {count} extensions Bloxent pour Pterodactyl v2, classées selon vos besoins : gérer un jeu, trouver une erreur, protéger des fichiers, s'occuper des joueurs.",
   "h1": "Toutes les extensions",
   "lead": "{count} extensions, classées selon ce que vous voulez faire. Un serveur n'affiche que ce qui convient à son jeu."
  },
@@ -45,9 +47,9 @@
   "lead": "Courts, et dans l'ordre où vous en avez besoin."
  },
  "new": {
-  "title": "Les nouveautés des extensions Byteprint",
-  "description": "La dernière version de chaque extension Byteprint pour Pterodactyl v2, avec ce qui a changé.",
+  "title": "Les nouveautés des extensions Bloxent",
+  "description": "La dernière version de chaque extension Bloxent pour Pterodactyl v2, avec ce qui a changé.",
   "h1": "Nouveautés",
-  "lead": "La dernière version de chaque extension et ce qui a changé. `byp update` les installe sur votre panel."
+  "lead": "La dernière version de chaque extension et ce qui a changé. `blx update` les installe sur votre panel."
  }
 }

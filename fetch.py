@@ -16,19 +16,19 @@ def get(repo):
 def main():
     os.makedirs(CACHE, exist_ok=True)
     data = urllib.request.urlopen(SET['list'], timeout=30).read(); listed = json.loads(data)
-    repos = [*safe.entries(listed, SET['org']), 'byteprint']; bad = missing = 0
+    repos = [*safe.entries(listed, SET['org']), 'bloxent']; bad = missing = 0
     open(os.path.join(CACHE, 'list.json'), 'wb').write(data)
     with ThreadPoolExecutor(6) as pool:
         for repo, code, why in pool.map(get, repos):
             if not code: continue
             # one the site has words for must be there; a new one gets a page from its entry on the list until its repository can be read
-            known = repo == 'byteprint' or os.path.exists(os.path.join(HERE, 'words', 'en', 'ext', repo + '.json')); bad += known; missing += 1; print('NOT FETCHED' if known else 'not fetched, new, does not stop the site:', repo, why)
+            known = repo == 'bloxent' or os.path.exists(os.path.join(HERE, 'words', 'en', 'ext', repo + '.json')); bad += known; missing += 1; print('NOT FETCHED' if known else 'not fetched, new, does not stop the site:', repo, why)
     spare = sys.argv[1] if len(sys.argv) > 1 else None
     for repo in repos:
         cover = os.path.join(CACHE, repo, 'art', 'cover.png')
         if os.path.exists(cover): continue
         own = spare and os.path.join(spare, repo, 'art', 'cover.png')
         if own and os.path.exists(own): shutil.copy(own, cover); print('title picture from the working copy:', repo)
-        elif repo != 'byteprint': print('no title picture:', repo)
+        elif repo != 'bloxent': print('no title picture:', repo)
     print(len(repos) - missing, 'of', len(repos), 'repositories'); return 1 if bad else 0
 if __name__ == '__main__': sys.exit(main())

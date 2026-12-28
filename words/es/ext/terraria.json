@@ -73,6 +73,10 @@
   "Events and planned restarts": [
    "Eventos y reinicios programados",
    "Hora, clima, ejércitos y limpieza con un clic, y un reinicio con avisos en el juego."
+  ],
+  "See who came when": [
+   "Ver quién vino y cuándo",
+   "Con nuestra extensión Insights 1.1, la primera página muestra jugadores, procesador, memoria y red en 24 horas, siete y treinta días. Terraria no dice a nadie de fuera cuántos juegan. Por eso el número se conoce cuando alguien mira la página y, si lo activas en «Eventos y reinicios», cada cinco minutos. Cada pregunta deja una o dos líneas en la consola, y una por cada jugador."
   ]
  }
 }

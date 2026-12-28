@@ -1,18 +1,20 @@
 {
  "start": {
-  "title": "Byteprint：Pterodactyl v2 翼龙面板扩展和主题",
-  "description": "Pterodactyl v2 的 {others} 个免费扩展和一套主题：Minecraft 插件、Rust 清档、备份、告警、玩家管理。一行命令安装，随时可以退回。",
-  "h1": "游戏面板 Pterodactyl v2 的扩展",
-  "lead": "{count} 个扩展帮你省事：插件和模组、清档、存档、玩家、备份、告警。每个都用一行命令安装，也用一行命令撤销。",
+  "title": "Bloxent：Pterodactyl v2 翼龙面板扩展和全新外观",
+  "description": "Pterodactyl v2 的扩展和全新外观。一条命令安装，另一条命令撤销。Zrzur 的志愿项目。",
+  "h1": "Pterodactyl v2 的扩展和全新外观",
+  "lead": "一条命令安装，另一条命令撤销。Zrzur 的志愿项目。",
   "windows_h": "你开的是哪个游戏？", "windows_all": "所有游戏",
   "list_h": "你想做什么？", "list_all": "在一个页面查看全部 {count} 个扩展",
-  "back_h": "出了问题，就退回去", "back_p": ["面板自己也能安装扩展，但不会检查结果。扩展把面板弄崩了，它照样显示已安装。", "byp 会检查。它先保存还原点，再安装，然后看面板还有没有响应。没有的话，一切都会恢复原样。"],
+  "back_h": "出了问题，就退回去", "back_p": ["面板自己也能安装扩展，但不会检查结果。扩展把面板弄崩了，它照样显示已安装。", "blx 会检查。它先保存还原点，再安装，然后看面板还有没有响应。没有的话，一切都会恢复原样。"],
   "roost_h": "每台服务器都是一个自己的世界", "roost_p": "Roost 是我们给整个面板做的主题。它为每个游戏画出一个世界，就是你在本站看到的那些，每种颜色都可以改。", "roost_link": "看看 Roost",
-  "young_h": "开始之前先了解", "young": ["这个项目还很新：第一个公开版本在 2026 年 12 月发布。请先在面板的副本上试，或者先用 `byp backup` 保存一份。", "需要 Linux 上的 2.0 或更新版本的面板，直接安装或用 Docker 都可以。", "这里的每个页面都会说明扩展做不到什么，以及我们没有试过什么。"],
+  "ways_h": "两种安装方式", "ways": ["**在面板里安装。** 这里的每个扩展都是 Pterodactyl 自带扩展系统的普通扩展，只有一个 `.pteroext` 文件。在 Admin、Extensions、Install 里就能装上，不需要我们的任何工具。", "**用 blx 或 Bloxent 页面安装。** 同一个扩展，一行命令或点一下就好，更新也一样。blx 会保存还原点，检查面板是否还有响应，没有就退回。页面会保留上一个版本，启动不了的更新会自动退回。", "有四个扩展还需要我们的扩展 Node：Backups、Server List、Scanner 和 Web Domains。blx 会一并装好 Node；在面板里安装时，请先装 Node。它的程序要装到运行游戏服务器的机器上，命令由 Node 显示给你。", "它们使用面板自己的部件和颜色，所以风格一致，配合面板原来的外观、Roost 和其他主题都能用。"],
+  "name_h": "为什么叫 Bloxent", "name_p": ["Bloxent 由两个英文词组成：blox 指积木块，extent 指一样东西能延伸多远。你的面板是底座，每个扩展是你放上去的一块积木，你搭到哪里，面板就延伸到哪里。", "标志画的就是这个意思：三块已经放好，第四块正要到位。积木也可以取下来。`blx undo` 会撤掉最后一块，面板又和之前一样。"],
+  "young_h": "开始之前先了解", "young": ["这个项目还很新：第一个公开版本在 2026 年 12 月发布。请先在面板的副本上试，或者先用 `blx backup` 保存一份。", "需要 Linux 上的 2.0 或更新版本的面板，直接安装或用 Docker 都可以。", "这里的每个页面都会说明扩展做不到什么，以及我们没有试过什么。"],
   "guides_h": "教程", "new_h": "最近更新", "new_all": "查看所有更新"
  },
- "extensions": { "title": "Pterodactyl v2 翼龙面板的全部扩展", "description": "Byteprint 为 Pterodactyl v2 做的全部 {count} 个扩展，按你想做的事分类：管理游戏、排查错误、保护文件、管理用户。", "h1": "全部扩展", "lead": "{count} 个扩展，按你想做的事分类。服务器上只会显示适合它那个游戏的扩展。" },
+ "extensions": { "title": "Pterodactyl v2 翼龙面板的全部扩展", "description": "Bloxent 为 Pterodactyl v2 做的全部 {count} 个扩展，按你想做的事分类：管理游戏、排查错误、保护文件、管理用户。", "h1": "全部扩展", "lead": "{count} 个扩展，按你想做的事分类。服务器上只会显示适合它那个游戏的扩展。" },
  "games": { "title": "Pterodactyl v2 游戏服务器：各游戏的工具", "description": "Pterodactyl v2 上哪个扩展适合哪个游戏：Minecraft、Rust、ARK、FiveM、Satisfactory、Palworld、Valheim 等。", "h1": "适合你游戏的工具", "lead": "每个页面都会说明哪些扩展对这个游戏的服务器有用，以及我们没有试过什么。" },
  "guides": { "title": "Pterodactyl v2 扩展教程", "description": "怎么在 Pterodactyl v2 上安装扩展、头十分钟做什么、怎么自己做扩展，以及怎么从 v1 面板搬过来。", "h1": "教程", "lead": "内容简短，按你需要的顺序排列。" },
- "new": { "title": "Byteprint 扩展最近更新", "description": "Pterodactyl v2 的每个 Byteprint 扩展的最新版本，以及改了什么。", "h1": "最近更新", "lead": "每个扩展的最新版本和改动。用 `byp update` 就能更新到你的面板。" }
+ "new": { "title": "Bloxent 扩展最近更新", "description": "Pterodactyl v2 的每个 Bloxent 扩展的最新版本，以及改了什么。", "h1": "最近更新", "lead": "每个扩展的最新版本和改动。用 `blx update` 就能更新到你的面板。" }
 }

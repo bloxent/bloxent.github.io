@@ -101,6 +101,46 @@
   "Read the statistics": [
    "Die Statistik lesen",
    "Die ersten jeder Liste, und alle mit einer Suche."
+  ],
+  "Choose a thing by its picture": [
+   "Einen Gegenstand am Bild auswählen",
+   "Gib etwas oder leg es auf einen leeren Platz: Alle Gegenstände der Serverversion stehen zur Wahl, gefunden über jeden Teil ihres Namens. Eine ID aus einer Mod lässt sich weiter eintippen."
+  ],
+  "Move things": [
+   "Gegenstände verschieben",
+   "Zieh einen Gegenstand mit der Maus. Auf einem Touchscreen drückst du ihn, wählst „Verschieben“ und drückst den neuen Platz."
+  ],
+  "Give an effect": [
+   "Einen Effekt geben",
+   "Wähle den Effekt, seine Stärke und wie lange er anhält."
+  ],
+  "See and change advancements": [
+   "Fortschritte sehen und ändern",
+   "Alle Fortschritte des Spiels nach Gruppen, mit dem Tag, an dem sie erreicht wurden."
+  ],
+  "See the world around somebody": [
+   "Die Welt um jemanden herum sehen",
+   "Braucht die Erweiterung Worlds, die die Welt liest und zeichnet."
+  ],
+  "Turn the skin": [
+   "Den Skin drehen",
+   "Bei allen mit einem echten Konto. Der Skin auf diesem Bild ist von uns gezeichnet."
+  ],
+  "Ban an address": [
+   "Eine Adresse bannen",
+   "Gebannte Adressen stehen in einer eigenen Liste."
+  ],
+  "See who came how often": [
+   "Sehen, wer wie oft da war",
+   "Die Leute mit ihren Besuchen, ihren Tagen und ihrer Zeit auf dem Server."
+  ],
+  "See who is on above the console": [
+   "Über der Konsole sehen, wer online ist",
+   "Die Zahl der Leute auf dem Server steht über seiner Konsole."
+  ],
+  "The game's pictures": [
+   "Die Bilder des Spiels",
+   "Sie gehören Mojang, darum steckt keines davon in dieser Erweiterung. Das Panel holt sie aus der Datei des Spiels, die Mojang bereitstellt, und nur für Server, die Mojangs EULA akzeptiert haben. Das passiert einmal für jede Version. Nur wer angemeldet ist und die Seite sehen darf, bekommt sie, und der Betreiber kann sie abschalten."
   ]
  }
 }

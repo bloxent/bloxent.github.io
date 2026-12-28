@@ -23,7 +23,7 @@ def entry(e, org):
     if not VERSION.fullmatch(e['version']): say('version')
     if not re.fullmatch(r'20\d\d-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])', e['date']): say('date')
     if not re.fullmatch(r'[\^~>=]{0,2}\d{1,3}(\.\d{1,3}){0,2}', e['panel']): say('panel')
-    if e['file'] != f"https://github.com/{org}/{id}/releases/download/v{e['version']}/{id}-{e['version']}.byp": say('file')
+    if e['file'] != f"https://github.com/{org}/{id}/releases/download/v{e['version']}/{id}-{e['version']}.blx": say('file')
     if text(e['description']) != e['description'] or not 1 <= len(e['description']) <= 300 or '\n' in e['description']: say('description')
     return out
 def entries(data, org):
@@ -40,9 +40,9 @@ def inside(folder, *parts):
     if os.path.lexists(p) and (os.path.islink(p) or os.path.commonpath([real, home]) != home): stop(f'{"/".join(parts)} in {os.path.basename(folder)} leads out of its folder')
     return p
 def same_command(own, readme):
-    """The command people paste as root is written in settings.json. The README of byp has to say the same, letter for letter."""
+    """The command people paste as root is written in settings.json. The README of blx has to say the same, letter for letter."""
     there = {l.strip(' `$\t') for l in readme.splitlines() if 'install.sh' in l and re.search(r'\b(curl|wget|sh|bash)\b', l)}
-    if there != {own}: stop(f'the install command in the README of byp is not the one in settings.json.\n  settings.json: {own}\n  README:        ' + ('\n                 '.join(map(shown, sorted(there))) or 'none') + '\nLook why. Change settings.json by hand only when the new command is right.')
+    if there != {own}: stop(f'the install command in the README of blx is not the one in settings.json.\n  settings.json: {own}\n  README:        ' + ('\n                 '.join(map(shown, sorted(there))) or 'none') + '\nLook why. Change settings.json by hand only when the new command is right.')
     return own
 OURS = ('github.com', 'zrzur.com')
 def address(url, org):
@@ -88,7 +88,7 @@ class Look(HTMLParser):
     def handle_data(s, d):
         if s.inside: s.data[-1] += d
     def handle_comment(s, d): s.found.append('a comment')
-ORG = 'byteprinthq'
+ORG = 'bloxent'
 def dangers(page, base):
     """Everything on a finished page that this site never writes: other tags, scripts, attributes, addresses."""
     import json

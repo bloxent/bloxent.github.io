@@ -25,7 +25,7 @@
   ],
   [
    "Was brauche ich dafür?",
-   "Pterodactyl v2, byp und die Erweiterung Node mit ihrem Programm auf jeder Node. Der Queue Worker und der Scheduler (Cron) des Panels müssen laufen. Ist auf einer Node ClamAV installiert, werden auch dessen Funde gezeigt."
+   "Pterodactyl v2, blx und die Erweiterung Node mit ihrem Programm auf jeder Node. Der Queue Worker und der Scheduler (Cron) des Panels müssen laufen. Ist auf einer Node ClamAV installiert, werden auch dessen Funde gezeigt."
   ]
  ],
  "limits": [

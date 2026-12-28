@@ -14,7 +14,7 @@
   ],
   [
    "line",
-   "byp backup /root"
+   "blx backup /root"
   ],
   [
    "p",
@@ -26,11 +26,11 @@
   ],
   [
    "line",
-   "byp kit starter"
+   "blx kit starter"
   ],
   [
    "p",
-   "Il apporte le thème Roost et ce dont chaque serveur a besoin : Files, Trash, Logs, Console Tools et Alerts. Pour les serveurs Minecraft, il y en a un deuxième, `byp kit minecraft`."
+   "Il apporte le thème Roost et ce dont chaque serveur a besoin : Files, Trash, Logs, Console Tools et Alerts. Pour les serveurs Minecraft, il y en a un deuxième, `blx kit minecraft`."
   ],
   [
    "h",
@@ -41,7 +41,7 @@
    [
     "Rechargez le panel. Si vous voyez encore l'ancienne apparence, cliquez sur « Stop preview » sous Admin, Themes.",
     "Ouvrez un serveur. Les nouvelles entrées sont dans son menu.",
-    "Ouvrez Admin, Byteprint. La page montre si tout fonctionne et ce qui a changé en dernier.",
+    "Ouvrez Admin, Bloxent. La page montre si tout fonctionne et ce qui a changé en dernier.",
     "Ouvrez Admin, Extensions. C'est là que se trouvent les réglages des extensions qui en ont."
    ]
   ],
@@ -71,15 +71,15 @@
   ],
   [
    "line",
-   "byp history"
+   "blx history"
   ],
   [
    "line",
-   "byp undo"
+   "blx undo"
   ],
   [
    "p",
-   "`byp undo` annule le dernier changement. Relancez `byp kit starter` et tout est de nouveau là."
+   "`blx undo` annule le dernier changement. Relancez `blx kit starter` et tout est de nouveau là."
   ],
   [
    "h",
@@ -87,7 +87,7 @@
   ],
   [
    "line",
-   "byp doctor"
+   "blx doctor"
   ],
   [
    "p",
@@ -97,7 +97,7 @@
  "qa": [
   [
    "Puis-je utiliser les extensions sans le thème Roost ?",
-   "Oui. Elles suivent l'apparence de votre panel. `byp theme classic` revient à l'apparence d'origine du panel."
+   "Oui. Elles suivent l'apparence de votre panel. `blx theme classic` revient à l'apparence d'origine du panel."
   ],
   [
    "Dois-je redémarrer mes serveurs de jeu ?",

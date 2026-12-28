@@ -35,5 +35,11 @@
   "On the plain server and tModLoader a ban always takes the address of the player too.",
   "Time, difficulty and what was beaten are as of the last save.",
   "Copies in `.terraria` count towards the disk space of the server, and there is no picture of the map."
- ]
+ ],
+ "features": {
+  "See who came when": [
+   "See who came when",
+   "With our extension Insights 1.1 the first page shows players, processor, memory and network over 24 hours, seven and thirty days. Terraria tells nobody outside how many play. So the number is known whenever somebody looks at the page and, if you switch it on under Events and restarts, every five minutes. Each question leaves one or two lines in the console, and one for each player."
+  ]
+ }
 }

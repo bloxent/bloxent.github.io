@@ -1,7 +1,7 @@
 {
  "name": "Venir du panel v1",
  "title": "Passer ses extensions de Pterodactyl v1 à v2",
- "description": "Les extensions de Pterodactyl v1 ne fonctionnent pas sur la v2. Comment convertir les vôtres avec byp convert, ce qu'il change pour vous et ce qui reste à faire à la main.",
+ "description": "Les extensions de Pterodactyl v1 ne fonctionnent pas sur la v2. Comment convertir les vôtres avec blx convert, ce qu'il change pour vous et ce qui reste à faire à la main.",
  "line": "Ce que deviennent vos extensions, et comment convertir les vôtres",
  "blocks": [
   [
@@ -21,7 +21,7 @@
    [
     "Notez quelles extensions vous utilisez sur la v1, et pour quoi faire.",
     "Cherchez chacune d'elles dans [toutes les extensions](/extensions), classées selon ce que vous voulez faire.",
-    "Installez un panel v2 à côté de l'ancien et faites vos essais là. `byp lab` lance un panel d'entraînement sur une machine avec Docker.",
+    "Installez un panel v2 à côté de l'ancien et faites vos essais là. `blx lab` lance un panel d'entraînement sur une machine avec Docker.",
     "Déplacez les serveurs quand vous êtes sûr de vous. L'extension [Importer](/extensions/importer) transfère un serveur depuis un autre panel, par SFTP, FTP, une archive ou git, avec un contrôle à la fin."
    ]
   ],
@@ -31,11 +31,11 @@
   ],
   [
    "p",
-   "`byp convert` prend un fichier `.blueprint` ou le dossier d'une extension, écrit un nouveau dossier et ne touche pas au vôtre."
+   "`blx convert` prend un fichier `.blueprint` ou le dossier d'une extension, écrit un nouveau dossier et ne touche pas au vôtre."
   ],
   [
    "code",
-   "byp convert my-extension.blueprint\ncd my-extension\nbyp dev"
+   "blx convert my-extension.blueprint\ncd my-extension\nblx dev"
   ],
   [
    "p",
@@ -48,7 +48,7 @@
   [
    "list",
    [
-    "Les scripts d'installation ne s'exécutent pas sur la v2. Les [recettes](https://github.com/byteprinthq/byteprint/blob/main/docs/recipes.md) montrent comment faire chacune de leurs tâches.",
+    "Les scripts d'installation ne s'exécutent pas sur la v2. Les [recettes](https://github.com/bloxent/bloxent/blob/main/docs/recipes.md) montrent comment faire chacune de leurs tâches.",
     "Les pages entières de l'administration v1 et le code jQuery sont à réécrire.",
     "Le CSS qui repeint tout le panel est refusé dans une extension. Sur la v2, c'est le rôle d'un thème.",
     "Il ne peut pas savoir si tout fait encore ce que vous vouliez. Parcourez les pages une fois.",
@@ -61,7 +61,7 @@
   ],
   [
    "p",
-   "Toutes les adresses, options et commandes qui ont changé sont dans [Venir de Blueprint](https://github.com/byteprinthq/byteprint/blob/main/docs/from-blueprint.md)."
+   "Toutes les adresses, options et commandes qui ont changé sont dans [Venir de Blueprint](https://github.com/bloxent/bloxent/blob/main/docs/from-blueprint.md)."
   ]
  ],
  "qa": [
@@ -70,7 +70,7 @@
    "Non. Il faut les convertir ou les remplacer."
   ],
   [
-   "Byteprint fait-il partie de Blueprint ?",
+   "Bloxent fait-il partie de Blueprint ?",
    "Non. C'est un projet séparé, avec son propre code, et il n'a rien à voir avec Blueprint ni avec Pterodactyl."
   ]
  ]

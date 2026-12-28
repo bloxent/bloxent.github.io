@@ -9,7 +9,7 @@
  "qa": [
   [
    "How do I change the colours of Pterodactyl?",
-   "Open Loupe from Admin, Byteprint. There are eight palettes, a mixer with three sliders and every single colour on its own. It tells you when text gets hard to read."
+   "Open Loupe from Admin, Bloxent. There are eight palettes, a mixer with three sliders and every single colour on its own. It tells you when text gets hard to read."
   ],
   [
    "Do I have to start from nothing?",
@@ -21,7 +21,7 @@
   ],
   [
    "Can I go back to an earlier design?",
-   "Yes. You can keep up to 30 designs under a name and go back to any of the last 15 saves. `byp undo roost` goes back to the look from before Roost."
+   "Yes. You can keep up to 30 designs under a name and go back to any of the last 15 saves. `blx undo roost` goes back to the look from before Roost."
   ],
   [
    "Is there a light look, and one for phones?",
@@ -35,5 +35,23 @@
   "Pictures, icons and fonts go to the panel as soon as you choose them. Everything else waits for Save.",
   "It does not show how many players are online, because Pterodactyl does not know it.",
   "The line of the last minutes starts when you open the page. The panel keeps no history of its own."
- ]
+ ],
+ "features": {
+  "Your own menu": [
+   "Your own menu",
+   "Put the pages of a server in your order, and those you rarely need into the group Other."
+  ],
+  "Pages as windows, a bar of servers": [
+   "Pages as windows, a bar of servers",
+   "Open pages in windows over the console, keep others in the dock, and switch servers in the bar above."
+  ],
+  "Ready for a stream": [
+   "Ready for a stream",
+   "The address of a server is blurred, in the numbers and in the console."
+  ],
+  "Places": [
+   "Places",
+   "Give the locations of your machines a flag and a name in Loupe."
+  ]
+ }
 }

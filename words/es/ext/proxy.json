@@ -9,7 +9,7 @@
  "qa": [
   [
    "¿Qué necesito para usarlo?",
-   "Pterodactyl v2, byp y la extensión Node con su programa en cada nodo, preparado para dominios con Caddy. Los puertos 80 y 443 de la máquina tienen que estar libres y ser accesibles desde internet."
+   "Pterodactyl v2, blx y la extensión Node con su programa en cada nodo, preparado para dominios con Caddy. Los puertos 80 y 443 de la máquina tienen que estar libres y ser accesibles desde internet."
   ],
   [
    "¿Qué registro DNS tengo que poner?",

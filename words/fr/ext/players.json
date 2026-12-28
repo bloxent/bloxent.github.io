@@ -101,6 +101,46 @@
   "Read the statistics": [
    "Lire les statistiques",
    "Les premiers de chaque liste, et tous avec une recherche."
+  ],
+  "Choose a thing by its picture": [
+   "Choisir un objet par son image",
+   "Donnez un objet ou mettez-le dans une place vide : tous les objets de la version du serveur sont proposés, et n'importe quelle partie du nom suffit pour les trouver. L'ID d'un mod peut toujours être saisi."
+  ],
+  "Move things": [
+   "Déplacer des objets",
+   "Faites glisser un objet avec la souris. Sur un écran tactile, touchez-le, choisissez « Déplacer » et touchez la nouvelle place."
+  ],
+  "Give an effect": [
+   "Donner un effet",
+   "Choisissez l'effet, sa force et sa durée."
+  ],
+  "See and change advancements": [
+   "Voir et modifier les progrès",
+   "Tous les progrès du jeu, par groupes, avec le jour où ils ont été obtenus."
+  ],
+  "See the world around somebody": [
+   "Voir le monde autour d'un joueur",
+   "Demande l'extension Worlds, qui lit et dessine le monde."
+  ],
+  "Turn the skin": [
+   "Tourner le skin",
+   "Pour tous ceux qui ont un vrai compte. Le skin de cette image est notre propre dessin."
+  ],
+  "Ban an address": [
+   "Bannir une adresse",
+   "Les adresses bannies ont leur propre liste."
+  ],
+  "See who came how often": [
+   "Voir qui est venu et combien de fois",
+   "Les joueurs avec leurs visites, leurs jours et leur temps sur le serveur."
+  ],
+  "See who is on above the console": [
+   "Voir qui est en ligne au-dessus de la console",
+   "Le nombre de joueurs sur le serveur s'affiche au-dessus de sa console."
+  ],
+  "The game's pictures": [
+   "Les images du jeu",
+   "Elles appartiennent à Mojang, aucune ne se trouve donc dans cette extension. Le panel les prend dans le fichier du jeu que Mojang met à disposition, et seulement pour les serveurs qui ont accepté l'EULA de Mojang. Cela se fait une fois par version. Seules les personnes connectées qui peuvent voir la page les reçoivent, et le propriétaire peut les désactiver."
   ]
  }
 }

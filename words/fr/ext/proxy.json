@@ -10,7 +10,7 @@
  "qa": [
   [
    "Que faut-il pour l'utiliser ?",
-   "Pterodactyl v2, byp et l'extension Node avec son programme sur chaque nœud, configuré pour les domaines avec Caddy. Les ports 80 et 443 de la machine doivent être libres et joignables depuis internet."
+   "Pterodactyl v2, blx et l'extension Node avec son programme sur chaque nœud, configuré pour les domaines avec Caddy. Les ports 80 et 443 de la machine doivent être libres et joignables depuis internet."
   ],
   [
    "Quel enregistrement DNS dois-je créer ?",

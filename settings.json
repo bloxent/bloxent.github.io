@@ -1,7 +1,7 @@
 {
- "base": "https://byteprinthq.github.io/",
- "org": "byteprinthq",
- "install": "curl -fsSL https://github.com/byteprinthq/byteprint/releases/latest/download/install.sh | sh",
- "list": "https://raw.githubusercontent.com/byteprinthq/list/main/list.json",
+ "base": "https://bloxent.github.io/",
+ "org": "bloxent",
+ "install": "curl -fsSL https://github.com/bloxent/bloxent/releases/latest/download/install.sh | sh",
+ "list": "https://raw.githubusercontent.com/bloxent/list/main/extensions.json",
  "zrzur": "https://zrzur.com/"
 }

@@ -9,7 +9,7 @@
  "qa": [
   [
    "Wie ändere ich die Farben von Pterodactyl?",
-   "Öffne Loupe unter Admin, Byteprint. Es gibt acht Paletten, einen Mischer mit drei Reglern und jede Farbe einzeln. Es sagt dir, wenn Text schwer lesbar wird."
+   "Öffne Loupe unter Admin, Bloxent. Es gibt acht Paletten, einen Mischer mit drei Reglern und jede Farbe einzeln. Es sagt dir, wenn Text schwer lesbar wird."
   ],
   [
    "Muss ich bei null anfangen?",
@@ -21,7 +21,7 @@
   ],
   [
    "Kann ich zu einem früheren Design zurück?",
-   "Ja. Du kannst bis zu 30 Designs unter einem Namen aufheben und zu jedem der letzten 15 gespeicherten Stände zurück. `byp undo roost` bringt den Look von vor Roost zurück."
+   "Ja. Du kannst bis zu 30 Designs unter einem Namen aufheben und zu jedem der letzten 15 gespeicherten Stände zurück. `blx undo roost` bringt den Look von vor Roost zurück."
   ],
   [
    "Gibt es einen hellen Look und einen fürs Handy?",
@@ -77,6 +77,26 @@
   "Signing in": [
    "Anmelden",
    ""
+  ],
+  "Your servers, your order": [
+   "Deine Server, deine Reihenfolge",
+   "Zieh einen Server, beweg ihn mit den Pfeiltasten oder setz ihn vor alle anderen. Es bleibt so auf jedem Gerät, nur für dich."
+  ],
+  "Your own menu": [
+   "Dein eigenes Menü",
+   "Bring die Seiten eines Servers in deine Reihenfolge, und was du selten brauchst, in die Gruppe „Weitere“."
+  ],
+  "Pages as windows, a bar of servers": [
+   "Seiten als Fenster, eine Leiste mit Servern",
+   "Öffne Seiten in Fenstern über der Konsole, leg andere ins Dock und wechsle den Server in der Leiste darüber."
+  ],
+  "Ready for a stream": [
+   "Bereit für einen Stream",
+   "Die Adresse eines Servers ist unscharf, bei den Zahlen und in der Konsole."
+  ],
+  "Places": [
+   "Orte",
+   "Gib den Standorten deiner Maschinen in Loupe eine Flagge und einen Namen."
   ]
  }
 }

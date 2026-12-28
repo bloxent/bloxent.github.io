@@ -24,6 +24,10 @@
   "A modpack for a server with other software": ["给服务端不同的服务器安装整合包", "在动手之前，摘要会说明要安装什么、什么会移到一旁，以及服务器需要什么。"],
   "Which mods are in a pack": ["整合包里有哪些模组", "先选整合包的版本，看看里面有哪些模组，再决定安装。"],
   "Let Bedrock players in": ["让基岩版玩家加入", "一次点击就能设置好 Geyser 和 Floodgate。页面会告诉你端口有没有响应，以及玩家该输入什么。端口可以用服务器已有的，也可以由面板分配新的。"],
-  "Add-ons of a Bedrock server": ["基岩版服务器的附加包", "按世界启用或停用附加包，并排好顺序。"]
+  "Add-ons of a Bedrock server": ["基岩版服务器的附加包", "按世界启用或停用附加包，并排好顺序。"],
+  "Several resource packs as one": ["把多个资源包合成一个", "浏览时把资源包收集起来，排好顺序，服务器就只发给玩家一个包。排在上面的优先，文字和声音的列表会合并。"],
+  "Take it back by itself": ["自动退回", "让服务器带着新内容启动。如果起不来，Market 会恢复原来的内容，并显示控制台说了什么。"],
+  "Several at once": ["一次处理多个", "勾选已安装的插件，一起停用、重新安装或移除。"],
+  "A mod that needs other software": ["需要换服务端的模组", "想在 Paper 服务器上装 Fabric 模组时，可以在同一步里更换服务端。"]
  }
 }

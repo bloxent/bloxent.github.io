@@ -9,7 +9,7 @@
  "qa": [
   [
    "¿Cómo cambio los colores de Pterodactyl?",
-   "Abre Loupe desde Admin, Byteprint. Hay ocho paletas, un mezclador con tres controles y cada color por separado. Te dice cuándo un texto se vuelve difícil de leer."
+   "Abre Loupe desde Admin, Bloxent. Hay ocho paletas, un mezclador con tres controles y cada color por separado. Te dice cuándo un texto se vuelve difícil de leer."
   ],
   [
    "¿Tengo que empezar de cero?",
@@ -21,7 +21,7 @@
   ],
   [
    "¿Puedo volver a un diseño anterior?",
-   "Sí. Puedes guardar hasta 30 diseños con un nombre y volver a cualquiera de los últimos 15 guardados. `byp undo roost` vuelve al aspecto de antes de Roost."
+   "Sí. Puedes guardar hasta 30 diseños con un nombre y volver a cualquiera de los últimos 15 guardados. `blx undo roost` vuelve al aspecto de antes de Roost."
   ],
   [
    "¿Hay un aspecto claro, y uno para móviles?",
@@ -77,6 +77,26 @@
   "Signing in": [
    "Inicio de sesión",
    ""
+  ],
+  "Your servers, your order": [
+   "Tus servidores, tu orden",
+   "Arrastra un servidor, muévelo con las flechas o ponlo delante de todos. Se queda así en todos tus dispositivos, solo para ti."
+  ],
+  "Your own menu": [
+   "Tu propio menú",
+   "Pon las páginas de un servidor en tu orden, y las que usas poco en el grupo «Otros»."
+  ],
+  "Pages as windows, a bar of servers": [
+   "Páginas en ventanas, una barra de servidores",
+   "Abre páginas en ventanas sobre la consola, deja otras en el dock y cambia de servidor en la barra de arriba."
+  ],
+  "Ready for a stream": [
+   "Listo para un directo",
+   "La dirección de un servidor sale borrosa, en los números y en la consola."
+  ],
+  "Places": [
+   "Lugares",
+   "Pon en Loupe una bandera y un nombre a las ubicaciones de tus máquinas."
   ]
  }
 }

@@ -73,6 +73,10 @@
   "Events and planned restarts": [
    "Événements et redémarrages prévus",
    "Heure, météo, armées et nettoyage en un clic, et un redémarrage avec des avertissements dans le jeu."
+  ],
+  "See who came when": [
+   "Voir qui est venu et quand",
+   "Avec notre extension Insights 1.1, la première page montre les joueurs, le processeur, la mémoire et le réseau sur 24 heures, sept et trente jours. Terraria ne dit à personne à l'extérieur combien de gens jouent. Le nombre est donc connu quand quelqu'un regarde la page et, si vous l'activez sous « Événements et redémarrages », toutes les cinq minutes. Chaque question laisse une ou deux lignes dans la console, et une par joueur."
   ]
  }
 }

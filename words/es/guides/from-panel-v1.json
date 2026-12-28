@@ -1,7 +1,7 @@
 {
  "name": "Venir del panel v1",
  "title": "Pasar extensiones de Pterodactyl v1 a v2",
- "description": "Las extensiones de Pterodactyl v1 no funcionan en v2. Cómo traer las tuyas con byp convert, qué cambia por ti y qué queda por hacer a mano.",
+ "description": "Las extensiones de Pterodactyl v1 no funcionan en v2. Cómo traer las tuyas con blx convert, qué cambia por ti y qué queda por hacer a mano.",
  "line": "Qué pasa con tus extensiones y cómo traer las tuyas",
  "blocks": [
   [
@@ -21,7 +21,7 @@
    [
     "Apunta qué extensiones usas en v1 y para qué.",
     "Busca cada una en [todas las extensiones](/extensions), ordenadas por lo que quieres hacer.",
-    "Monta un panel v2 junto al viejo y prueba allí. `byp lab` arranca un panel de prácticas en una máquina con Docker.",
+    "Monta un panel v2 junto al viejo y prueba allí. `blx lab` arranca un panel de prácticas en una máquina con Docker.",
     "Mueve los servidores cuando lo tengas claro. La extensión [Importer](/extensions/importer) trae un servidor desde otro panel, por SFTP, FTP, un archivo comprimido o git, con una comprobación al final."
    ]
   ],
@@ -31,11 +31,11 @@
   ],
   [
    "p",
-   "`byp convert` toma un archivo `.blueprint` o la carpeta de una extensión, escribe una carpeta nueva y no toca la tuya."
+   "`blx convert` toma un archivo `.blueprint` o la carpeta de una extensión, escribe una carpeta nueva y no toca la tuya."
   ],
   [
    "code",
-   "byp convert my-extension.blueprint\ncd my-extension\nbyp dev"
+   "blx convert my-extension.blueprint\ncd my-extension\nblx dev"
   ],
   [
    "p",
@@ -48,7 +48,7 @@
   [
    "list",
    [
-    "Los scripts de instalación no se ejecutan en v2. Las [recetas](https://github.com/byteprinthq/byteprint/blob/main/docs/recipes.md) muestran cómo hacer cada una de sus tareas.",
+    "Los scripts de instalación no se ejecutan en v2. Las [recetas](https://github.com/bloxent/bloxent/blob/main/docs/recipes.md) muestran cómo hacer cada una de sus tareas.",
     "Las páginas enteras de la administración de v1 y jQuery hay que escribirlas de nuevo.",
     "El CSS que repinta el panel entero se rechaza en una extensión. En v2 eso es un tema.",
     "No puede saber si todo sigue haciendo lo que querías. Recorre las páginas una vez.",
@@ -61,7 +61,7 @@
   ],
   [
    "p",
-   "Cada dirección, opción y comando que cambió está en [Venir de Blueprint](https://github.com/byteprinthq/byteprint/blob/main/docs/from-blueprint.md)."
+   "Cada dirección, opción y comando que cambió está en [Venir de Blueprint](https://github.com/bloxent/bloxent/blob/main/docs/from-blueprint.md)."
   ]
  ],
  "qa": [
@@ -70,7 +70,7 @@
    "No. Hay que convertirlas o reemplazarlas."
   ],
   [
-   "¿Byteprint es parte de Blueprint?",
+   "¿Bloxent es parte de Blueprint?",
    "No. Es un proyecto aparte con su propio código y no tiene nada que ver con Blueprint ni con Pterodactyl."
   ]
  ]

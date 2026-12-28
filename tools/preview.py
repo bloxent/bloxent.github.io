@@ -10,7 +10,7 @@ for d in ('art', 'words', 'tools', 'cache'): shutil.copytree(HERE / d, box / d, 
 listed = json.loads((box / 'cache/list.json').read_text(encoding='utf8')); have = {e['id']: e for e in listed['extensions']}
 for one in sys.argv[1:]:
     id, folder = one.split('=', 1); about = json.loads((Path(folder) / 'extension.json').read_text(encoding='utf8')); v = about['version']; to = box / 'cache' / id
-    new = {**have['market'], **have.get(id, {}), 'id': id, 'name': about['name'], 'version': v, 'date': max(e['date'] for e in have.values()), 'description': about['description'], 'file': f'https://github.com/byteprinthq/{id}/releases/download/v{v}/{id}-{v}.byp'}
+    new = {**have['market'], **have.get(id, {}), 'id': id, 'name': about['name'], 'version': v, 'date': max(e['date'] for e in have.values()), 'description': about['description'], 'file': f'https://github.com/bloxent/{id}/releases/download/v{v}/{id}-{v}.blx'}
     listed['extensions'] = [e for e in listed['extensions'] if e['id'] != id] + [new]; shutil.rmtree(to, ignore_errors=True); (to / 'art').mkdir(parents=True)
     for f in ('README.md', 'CHANGELOG.md'): shutil.copy(Path(folder) / f, to / f)
     for f in (Path(folder) / 'art').iterdir():

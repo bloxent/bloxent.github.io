@@ -1,7 +1,7 @@
 {
  "title": "Vos utilisateurs créent leurs serveurs Pterodactyl : Creator",
  "description": "Dans Pterodactyl v2, chacun crée ses serveurs de jeu dans la part de mémoire, processeur et disque que vous donnez. Si vous voulez, seul ce qui tourne compte.",
- "line": "Des serveurs gratuits pour vos membres, dans une part fixée",
+ "line": "Vos membres créent leurs serveurs, dans une part fixée",
  "problem": [
   "Quelqu'un veut essayer un jeu, alors vous lui créez un serveur. La semaine suivante un autre, avec d'autres tailles. La moitié est à l'arrêt et occupe quand même la mémoire donnée, et chaque demande arrive sur votre bureau.",
   "Avec Creator, chacun crée ses serveurs lui-même, parmi les jeux que vous ouvrez et dans la part que vous fixez. Si vous voulez, seul ce qui tourne compte : avec 8 Go, on peut garder cinq serveurs et faire tourner ceux qui tiennent. La page montre ce qui reste pendant le choix."

@@ -35,5 +35,23 @@
   "The last visits and the day view come from the logs. When the server deletes its logs, they are gone here too.",
   "When the server answers nothing to a command, the page can only say that it was sent.",
   "RCON, BattlEye, the list of FiveM and the REST of TShock are not encrypted. Keep the panel and the node on networks you trust."
- ]
+ ],
+ "features": {
+  "Ban an address": [
+   "Ban an address",
+   "Banned addresses stand in a list of their own."
+  ],
+  "See who came how often": [
+   "See who came how often",
+   "People with their visits, their days and their time on the server."
+  ],
+  "See who is on above the console": [
+   "See who is on above the console",
+   "The number of people on the server stands above its console."
+  ],
+  "The game's pictures": [
+   "The game's pictures",
+   "They belong to Mojang, so none of them is in this extension. The panel takes them from the game's own file, which Mojang hands out, and only for servers that have accepted Mojang's EULA. This happens once for each version. Only signed-in people who may see the page get them, and the owner can switch them off."
+  ]
+ }
 }

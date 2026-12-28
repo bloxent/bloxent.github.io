@@ -35,5 +35,11 @@
   "Tried with the real game 1.1.1 on Linux while nobody was playing. Players, kicking, warnings, mods and the watch on memory were only tried with a pretended game.",
   "Not tried: real people playing, the Windows program with mods, a world from another host or from a real game with friends, and memory that grows over weeks.",
   "This is not an official tool and has nothing to do with Pocketpair, the makers of the game."
- ]
+ ],
+ "features": {
+  "See the last day on the first page": [
+   "See the last day on the first page",
+   "With our extension Insights 1.1 the first page shows players, frames in a second, memory and processor over 24 hours, seven and thirty days. The game is not asked once more for it: what the page learns anyway is handed on. Without Insights the last two days of players, frames and memory stand under Events and restarts."
+  ]
+ }
 }

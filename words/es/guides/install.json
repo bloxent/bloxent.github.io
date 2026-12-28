@@ -1,7 +1,7 @@
 {
  "name": "Instalar extensiones en Pterodactyl v2",
  "title": "Cómo instalar extensiones en Pterodactyl v2 con una línea",
- "description": "Instala extensiones en Pterodactyl v2 paso a paso, con un punto de restauración antes y vuelta atrás: con byp en Linux o Docker, o a mano en la administración.",
+ "description": "Instala extensiones en Pterodactyl v2 paso a paso, con un punto de restauración antes y vuelta atrás: con blx en Linux o Docker, o a mano en la administración.",
  "line": "Una línea para la herramienta, una por extensión, una para volver",
  "blocks": [
   [
@@ -11,26 +11,26 @@
   [
    "list",
    [
-    "Un panel Pterodactyl 2.0 o posterior. En un panel v1 `byp` lo dice y no cambia nada.",
+    "Un panel Pterodactyl 2.0 o posterior. En un panel v1 `blx` lo dice y no cambia nada.",
     "La máquina Linux donde está el panel, instalado directamente o en Docker, y una forma de entrar como root. Es porque los archivos del panel son de otro usuario.",
     "El proceso de colas (queue worker) y el programador de tareas del panel tienen que estar funcionando. El propio panel también los necesita."
    ]
   ],
   [
    "h",
-   "Consigue byp"
+   "Consigue blx"
   ],
   [
    "p",
-   "`byp` es un pequeño programa que instala, comprueba, actualiza y deshace extensiones. Esta línea lo trae de las versiones publicadas en GitHub, comprueba la descarga, encuentra tu panel y abre un menú."
+   "`blx` es un pequeño programa que instala, comprueba, actualiza y deshace extensiones. Esta línea lo trae de las versiones publicadas en GitHub, comprueba la descarga y encuentra tu panel."
   ],
   [
    "line",
-   "curl -fsSL https://github.com/byteprinthq/byteprint/releases/latest/download/install.sh | sh"
+   "curl -fsSL https://github.com/bloxent/bloxent/releases/latest/download/install.sh | sh"
   ],
   [
    "p",
-   "El aspecto de tu panel no cambia. En la administración hay una sección nueva, Byteprint, que muestra qué está instalado y qué cambió."
+   "La primera vez trae también la página Bloxent en la administración, todas las extensiones de la lista y el tema Roost. `blx undo` lo deshace todo. Un panel que ya lleva otro tema lo conserva. Si solo quieres `blx` y su página, añade `-s -- --only-tool` al final de la línea."
   ],
   [
    "h",
@@ -42,15 +42,15 @@
   ],
   [
    "line",
-   "byp install market"
+   "blx install market"
   ],
   [
    "line",
-   "byp install https://github.com/byteprinthq/market"
+   "blx install https://github.com/bloxent/market"
   ],
   [
    "p",
-   "Ves lo que pasa: se comprueba el paquete, se guarda un punto de restauración, se instala la extensión, y `byp` mira si el panel sigue respondiendo. Si no, todo vuelve a como estaba antes."
+   "Ves lo que pasa: se comprueba el paquete, se guarda un punto de restauración, se instala la extensión, y `blx` mira si el panel sigue respondiendo. Si no, todo vuelve a como estaba antes."
   ],
   [
    "p",
@@ -62,15 +62,15 @@
   ],
   [
    "p",
-   "Un kit trae extensiones que van juntas. Se instala entero o no se instala, y un solo `byp undo` lo deshace todo."
+   "Un kit trae extensiones que van juntas. Se instala entero o no se instala, y un solo `blx undo` lo deshace todo."
   ],
   [
    "line",
-   "byp kit starter"
+   "blx kit starter"
   ],
   [
    "line",
-   "byp kit minecraft"
+   "blx kit minecraft"
   ],
   [
    "h",
@@ -85,37 +85,37 @@
     ],
     [
      "Las versiones más nuevas",
-     "`byp update`"
+     "`blx update`"
     ],
     [
      "Una extensión en pausa",
-     "`byp off market`"
+     "`blx off market`"
     ],
     [
      "Activarla otra vez",
-     "`byp on market`"
+     "`blx on market`"
     ],
     [
      "Deshacer el último cambio",
-     "`byp undo`"
+     "`blx undo`"
     ],
     [
      "Quitar una extensión",
-     "`byp remove market`"
+     "`blx remove market`"
     ],
     [
      "Saber qué está mal",
-     "`byp doctor`"
+     "`blx doctor`"
     ]
    ]
   ],
   [
    "h",
-   "Sin byp"
+   "Sin blx"
   ],
   [
    "p",
-   "El panel puede instalar una extensión por sí mismo. Toma el archivo `.byp` de la última versión en GitHub, cambia su extensión a `.pteroext` y súbelo en Admin, Extensiones. En ese caso el panel no comprueba si sigue funcionando después, y no hay punto de restauración."
+   "El panel puede instalar una extensión por sí mismo. Descarga el archivo `.pteroext` de la última versión en GitHub. En la administración abre Extensions, pulsa Install, elige el archivo y marca Enable after install. Backups, Server List, Scanner y Web Domains necesitan también la extensión Node, así que instálala primero. El panel no comprueba si sigue funcionando después, y no hay punto de restauración."
   ],
   [
    "h",
@@ -123,7 +123,7 @@
   ],
   [
    "p",
-   "`byp doctor --find` encuentra la extensión que lo causa y la desactiva. Cuando tiene que volver a funcionar ya mismo, `byp off --all` las desactiva todas, y `byp on --all` las vuelve a activar más tarde."
+   "`blx doctor --find` encuentra la extensión que lo causa y la desactiva. Cuando tiene que volver a funcionar ya mismo, `blx off --all` las desactiva todas, y `blx on --all` las vuelve a activar más tarde."
   ]
  ],
  "qa": [
@@ -136,12 +136,12 @@
    "Se probó en Debian, Ubuntu, AlmaLinux, Rocky Linux y Alpine, con el panel en la máquina, en Docker y en Podman. No se probó una máquina con SELinux activado."
   ],
   [
-   "¿Qué envía byp?",
+   "¿Qué envía blx?",
    "Nada sobre ti. Se conecta a la dirección desde la que instalas, a la lista de extensiones que elegiste, a GitHub para las extensiones de allí, y a npm cuando construyes una extensión con paquetes."
   ],
   [
    "¿Es seguro instalar cualquier extensión?",
-   "Las extensiones son programas y pueden leer todo lo que puede leer el panel. `byp` encuentra errores, no malas intenciones. Instala solo las de gente en la que confíes."
+   "Las extensiones son programas y pueden leer todo lo que puede leer el panel. `blx` encuentra errores, no malas intenciones. Instala solo las de gente en la que confíes."
   ]
  ]
 }

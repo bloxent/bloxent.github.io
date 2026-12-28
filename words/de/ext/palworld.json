@@ -73,6 +73,10 @@
   "Restart with warnings": [
    "Neu starten mit Warnung",
    "Die Spieler lesen im Spiel, wie viele Minuten bleiben. Niemand wartet, wenn niemand spielt."
+  ],
+  "See the last day on the first page": [
+   "Den letzten Tag auf der ersten Seite sehen",
+   "Mit unserer Erweiterung Insights 1.1 zeigt die erste Seite Spieler, Bilder pro Sekunde, Speicher und Prozessor über 24 Stunden, sieben und dreißig Tage. Das Spiel wird dafür nicht öfter gefragt: Was die Seite ohnehin erfährt, wird weitergegeben. Ohne Insights stehen die letzten zwei Tage von Spielern, Bildern und Speicher unter „Events und Neustarts“."
   ]
  }
 }

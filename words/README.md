@@ -22,7 +22,7 @@ The same keys and the same number of entries, and two more:
 - `features`: for every feature of the README: `"English heading": ["heading", "sentence"]`. The key is the English heading exactly as it stands there.
   `python tools/todo.py <language> <id>` prints everything that has to be translated.
 
-Between backticks stands code: never translated, never changed. Names stay: Byteprint, Roost, Zrzur, Pterodactyl, byp, the names of extensions (Market, Tools for Rust), of games and programs.
+Between backticks stands code: never translated, never changed. Names stay: Bloxent, Roost, Zrzur, Pterodactyl, blx, the names of extensions (Market, Tools for Rust), of games and programs.
 
 ## Words that wait for a release
 

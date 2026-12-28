@@ -73,6 +73,22 @@
   "Another version for a Bedrock server": [
    "Eine andere Version für einen Bedrock-Server",
    "Die neueste Version und die Vorschau stehen in der Liste. Für eine ältere gibst du ihre Nummer ein. Die Übersicht sagt, was bleibt und was mit der Welt passiert, und fragt nach der Lizenz."
+  ],
+  "Which plugins and mods fit": [
+   "Welche Plugins und Mods passen",
+   "Jedes mit Namen: Es passt, eine neuere Datei passt, es gibt noch keine, oder niemand weiß es. Ein Schalter bringt die passenden Versionen mit."
+  ],
+  "Start clean, or with another Java": [
+   "Sauber anfangen oder mit einem anderen Java",
+   "Unter „Weitere Möglichkeiten“ legst du zuerst Plugins, Einstellungen oder die Welt beiseite oder nimmst ein anderes Image des Eggs."
+  ],
+  "Take it back by itself": [
+   "Von selbst zurück",
+   "Startet der Server mit der neuen Version nicht, kommt die alte zurück, und die Seite zeigt, was die Konsole gesagt hat."
+  ],
+  "Your own server software": [
+   "Deine eigene Serversoftware",
+   "Administratoren tragen einen Namen, eine Adresse, die Prüfsumme und das nötige Java ein."
   ]
  }
 }

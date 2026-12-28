@@ -4,7 +4,7 @@ import json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); at = lambda *p: os.path.join(HERE, '..', *p); load = lambda *p: json.load(open(at(*p), encoding='utf8'))
 def main():
     skies, plan = load('art', 'worlds', 'skies.json'), load('structure.json'); p = load('words', 'en', 'pages.json'); os.makedirs(at('shots', 'share'), exist_ok=True); todo = []
-    todo += [('page-start', 'start', 'Byteprint', 'Extensions and a theme for Pterodactyl v2'), ('page-games', 'games', 'Tools for your game', 'Game servers on Pterodactyl v2'), ('page-extensions', 'extensions', 'All extensions', 'Sorted by what you want to do'), ('page-guides', 'guides', 'Guides', 'Install, set up, build your own'), ('page-new', 'new', 'What is new', 'The newest version of every extension')]
+    todo += [('page-start', 'start', 'Bloxent', 'Extensions and a theme for Pterodactyl v2'), ('page-games', 'games', 'Tools for your game', 'Game servers on Pterodactyl v2'), ('page-extensions', 'extensions', 'All extensions', 'Sorted by what you want to do'), ('page-guides', 'guides', 'Guides', 'Install, set up, build your own'), ('page-new', 'new', 'What is new', 'The newest version of every extension')]
     todo += [(f'game-{g}', f'game-{g}', v[0], load('words', 'en', 'games', g + '.json')['line']) for g, v in plan['games'].items() if os.path.exists(at('words', 'en', 'games', g + '.json'))]
     for name, world, head, line in todo:
         s = skies[world]

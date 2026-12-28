@@ -26,7 +26,7 @@
   ],
   [
    "Que faut-il pour l'utiliser ?",
-   "Pterodactyl v2, byp et l'extension Node avec son programme sur chaque nœud. Le queue worker et le planificateur (cron) du panel doivent tourner. Si ClamAV est installé sur un nœud, ses trouvailles sont affichées aussi."
+   "Pterodactyl v2, blx et l'extension Node avec son programme sur chaque nœud. Le queue worker et le planificateur (cron) du panel doivent tourner. Si ClamAV est installé sur un nœud, ses trouvailles sont affichées aussi."
   ]
  ],
  "limits": [

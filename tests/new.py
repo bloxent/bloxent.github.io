@@ -13,7 +13,7 @@ README = '''# Harbour
 
 Harbour keeps the boats of your server in order.
 
-Made by [Zrzur](https://zrzur.com), part of Byteprint.
+Made by [Zrzur](https://zrzur.com), part of Bloxent.
 
 ![A page](art/page.webp)
 
@@ -29,7 +29,7 @@ A page "Harbour" on every server:
 
 ### See the boats
 
-All boats → on one page. `byp harbour sail` is no command.
+All boats → on one page. `blx harbour sail` is no command.
 
 ![All boats](art/page.webp)
 
@@ -50,7 +50,7 @@ try:
     for d in ('art', 'words', 'tools'): shutil.copytree(HERE / d, box / d, ignore=shutil.ignore_patterns('__pycache__'))
     shutil.copytree(HERE / 'cache', box / 'cache', ignore=shutil.ignore_patterns('.git', 'dist', 'node_modules', 'tests', 'target', 'database', 'resources', '*.php'))
     listed = json.loads((box / 'cache/list.json').read_text(encoding='utf8')); like = next(e for e in listed['extensions'] if e['id'] == 'market')
-    def new(id, name, text, **more): listed['extensions'].append({**like, 'id': id, 'name': name, 'version': '1.0.0', 'date': '2026-12-25', 'description': text, 'file': f'https://github.com/byteprinthq/{id}/releases/download/v1.0.0/{id}-1.0.0.byp', **more})
+    def new(id, name, text, **more): listed['extensions'].append({**like, 'id': id, 'name': name, 'version': '1.0.0', 'date': '2026-12-25', 'description': text, 'file': f'https://github.com/bloxent/{id}/releases/download/v1.0.0/{id}-1.0.0.blx', **more})
     new('harbour', 'Harbour', 'Boats of your server in order.'); put('harbour/README.md', README); put('harbour/CHANGELOG.md', '# Changelog\n\n## 1.0.0\n\n- First version\n')
     for f in ('page.webp', 'arabic.webp', 'icon.svg'): (box / 'cache/harbour/art').mkdir(parents=True, exist_ok=True); shutil.copy(box / 'cache/market/art' / f, box / 'cache/harbour/art' / f)
     new('empty', 'Empty', 'Only an entry on the list.')                      # its repository cannot be read yet
@@ -69,7 +69,7 @@ try:
     langs = [''] + [l[1] for l in json.loads((box / 'structure.json').read_text(encoding='utf8'))['languages'] if l[1]]; ui = {l[1]: json.loads((box / 'words' / l[0] / 'ui.json').read_text(encoding='utf8')) for l in json.loads((box / 'structure.json').read_text(encoding='utf8'))['languages']}
     for d in langs:
         at = f'{d}/' if d else ''; h, e, n = (page(f'{at}extensions/{i}') for i in ('harbour', 'empty', 'logs')); en = 'lang="en" dir="ltr"'
-        say(f'{d or "en"}: the new one says what its README says', all(x in h for x in ('keeps the boats', 'sorted by name, over two lines', 'All boats &gt; on one page', 'Boats that sank', 'byp install ', 'First version')), h[:300])
+        say(f'{d or "en"}: the new one says what its README says', all(x in h for x in ('keeps the boats', 'sorted by name, over two lines', 'All boats &gt; on one page', 'Boats that sank', 'blx install ', 'First version')), h[:300])
         say(f'{d or "en"}: its points stand below their sentence', h.find('on every server:') < h.find('sorted by name') and 0 < h.find('on every server:'))
         say(f'{d or "en"}: one that is only on the list has a page', 'Only an entry on the list' in e)
         say(f'{d or "en"}: a new feature of a known one is shown', 'A heading nobody translated' in n)

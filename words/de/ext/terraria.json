@@ -73,6 +73,10 @@
   "Events and planned restarts": [
    "Events und geplante Neustarts",
    "Uhrzeit, Wetter, Armeen und Aufräumen per Klick und ein Neustart mit Warnungen im Spiel."
+  ],
+  "See who came when": [
+   "Sehen, wer wann da war",
+   "Mit unserer Erweiterung Insights 1.1 zeigt die erste Seite Spieler, Prozessor, Speicher und Netzwerk über 24 Stunden, sieben und dreißig Tage. Terraria sagt niemandem draußen, wie viele spielen. Die Zahl ist also bekannt, wenn jemand die Seite ansieht, und alle fünf Minuten, wenn du das unter „Ereignisse und Neustarts“ einschaltest. Jede Frage hinterlässt ein oder zwei Zeilen in der Konsole und eine für jeden Spieler."
   ]
  }
 }

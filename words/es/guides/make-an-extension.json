@@ -11,9 +11,9 @@
   [
    "list",
    [
-    "`byp`, como en la guía [Instalar extensiones](/guides/install).",
+    "`blx`, como en la guía [Instalar extensiones](/guides/install).",
     "Node 22.12 o posterior, o Docker.",
-    "Un panel para probar cosas. `byp lab` arranca un panel de prácticas en tu máquina y necesita Docker. No aprendas nunca en el panel que usan tus clientes."
+    "Un panel para probar cosas. `blx lab` arranca un panel de prácticas en tu máquina y necesita Docker. No aprendas nunca en el panel que usan tus clientes."
    ]
   ],
   [
@@ -22,11 +22,11 @@
   ],
   [
    "code",
-   "byp init server-notes --template barebones\ncd server-notes\nbyp dev --lab"
+   "blx init server-notes --template barebones\ncd server-notes\nblx dev --lab"
   ],
   [
    "p",
-   "`byp dev` lleva cada guardado al panel hasta que pulses Ctrl y C. Con `--lab` usa el panel de prácticas."
+   "`blx dev` lleva cada guardado al panel hasta que pulses Ctrl y C. Con `--lab` usa el panel de prácticas."
   ],
   [
    "h",
@@ -75,11 +75,11 @@
   ],
   [
    "code",
-   "byp validate\nbyp package"
+   "blx validate\nblx package"
   ],
   [
    "p",
-   "`byp validate` dice el archivo y la línea de un error. `byp package` crea un solo archivo `.byp`. Ponlo en una versión publicada en GitHub, y los demás lo instalan con la dirección de tu proyecto."
+   "`blx validate` dice el archivo y la línea de un error. `blx package` crea un solo archivo `.blx`. Ponlo en una versión publicada en GitHub, y los demás lo instalan con la dirección de tu proyecto."
   ],
   [
    "h",
@@ -88,11 +88,11 @@
   [
    "list",
    [
-    "[Tu primera extensión, paso a paso](https://github.com/byteprinthq/byteprint/blob/main/docs/first-extension.md) construye Server Notes hasta el final, con todo el código.",
-    "[Recetas](https://github.com/byteprinthq/byteprint/blob/main/docs/recipes.md) para tareas concretas.",
-    "[conf.yml](https://github.com/byteprinthq/byteprint/blob/main/docs/conf.md), con cada línea explicada.",
-    "[Temas](https://github.com/byteprinthq/byteprint/blob/main/docs/themes.md), para cambiar el aspecto o rehacer una parte del panel.",
-    "[Tu propia lista de extensiones](https://github.com/byteprinthq/byteprint/blob/main/docs/lists.md)."
+    "[Tu primera extensión, paso a paso](https://github.com/bloxent/bloxent/blob/main/docs/first-extension.md) construye Server Notes hasta el final, con todo el código.",
+    "[Recetas](https://github.com/bloxent/bloxent/blob/main/docs/recipes.md) para tareas concretas.",
+    "[conf.yml](https://github.com/bloxent/bloxent/blob/main/docs/conf.md), con cada línea explicada.",
+    "[Temas](https://github.com/bloxent/bloxent/blob/main/docs/themes.md), para cambiar el aspecto o rehacer una parte del panel.",
+    "[Tu propia lista de extensiones](https://github.com/bloxent/bloxent/blob/main/docs/lists.md)."
    ]
   ]
  ],
@@ -103,7 +103,7 @@
   ],
   [
    "¿Puedo cambiar partes del propio panel?",
-   "Sus archivos no. Un tema puede reemplazar partes como el menú, la consola o el inicio de sesión, y `byp take` te da el código de una parte para empezar."
+   "Sus archivos no. Un tema puede reemplazar partes como el menú, la consola o el inicio de sesión, y `blx take` te da el código de una parte para empezar."
   ]
  ]
 }
