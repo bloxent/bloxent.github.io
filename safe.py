@@ -23,7 +23,7 @@ def entry(e, org):
     if not VERSION.fullmatch(e['version']): say('version')
     if not re.fullmatch(r'20\d\d-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])', e['date']): say('date')
     if not re.fullmatch(r'[\^~>=]{0,2}\d{1,3}(\.\d{1,3}){0,2}', e['panel']): say('panel')
-    if e['file'] != f"https://github.com/{org}/{id}/releases/download/v{e['version']}/{id}-{e['version']}.blx": say('file')
+    if e['file'] not in [f"https://github.com/{org}/{id}/releases/download/v{e['version']}/{id}-{e['version']}.{end}" for end in ('blx', 'byp')]: say('file')  # .byp: packages from before the new name
     if text(e['description']) != e['description'] or not 1 <= len(e['description']) <= 300 or '\n' in e['description']: say('description')
     return out
 def entries(data, org):
