@@ -1,0 +1,78 @@
+{
+ "title": "Tus usuarios crean sus servidores en Pterodactyl: Creator",
+ "description": "En Pterodactyl v2 cada persona crea sus servidores de juego dentro de la parte de memoria, procesador y disco que le das. Si quieres, solo cuenta lo que corre.",
+ "line": "Servidores gratis para tu gente, dentro de una parte fija",
+ "problem": [
+  "Alguien quiere probar un juego, así que le haces un servidor. La semana que viene otro, con otros tamaños. La mitad están parados y siguen ocupando la memoria que les diste, y cada petición acaba en tu mesa.",
+  "Con Creator la gente crea sus servidores, con los juegos que tú abres y dentro de la parte que tú pones. Si quieres, solo cuenta lo que corre: con 8 GB se pueden tener cinco servidores y encender los que quepan. Mientras eligen, la página muestra lo que queda."
+ ],
+ "qa": [
+  [
+   "¿Puedo dar cantidades distintas a distintas personas?",
+   "Sí. Una parte puede ser para todos, para cuentas nuevas, para un rol o para una persona. Cuenta la más específica, y puede tener final."
+  ],
+  [
+   "¿Qué pasa si alguien enciende un servidor de más?",
+   "La página lo dice y pregunta cuál de los que corren puede apagarse. Lo detiene de forma normal y luego enciende el otro."
+  ],
+  [
+   "¿Se puede saltar el límite por la consola o con una clave API?",
+   "No. El nodo pregunta al panel antes de cada arranque, venga de donde venga. Un contenedor que alguien inicia a mano en la máquina se nota en menos de un minuto y se detiene."
+  ],
+  [
+   "¿Puedo ver antes cada petición?",
+   "Sí. Actívalo, y cada servidor nuevo espera a que digas que sí. Mientras tanto su parte queda reservada."
+  ],
+  [
+   "¿Se borran servidores cuando termina una parte?",
+   "Solo si lo activaste, solo lo que ya no cabe, y solo tras un aviso al menos tres días antes."
+  ]
+ ],
+ "limits": [
+  "No se probó con cientos de personas a la vez. Se probaron hasta siete pedidos de una persona y tres arranques en el mismo momento.",
+  "Se probó con un solo nodo real, no con varias máquinas, y con un pequeño servidor de juego simulado en lugar de juegos reales.",
+  "Los textos de los correos y de los mensajes en Zrzur se revisaron, pero no se envió ninguno.",
+  "Puedes prometer más memoria de la que tiene un nodo. Cuando está lleno, el último arranque se rechaza, y la vista general te dice antes hasta dónde has llegado.",
+  "Un disco nunca se hace más pequeño que los archivos que contiene.",
+  "Los archivos que se copian con un servidor se copian tal cual, también con contraseñas dentro."
+ ],
+ "short": "Cada persona crea sus propios servidores dentro de la parte que le das. Solo cuenta lo que corre, si quieres: se pueden tener cinco servidores y encender los que quepan.",
+ "features": {
+  "Choose a game": [
+   "Elige un juego",
+   "En los grupos y el orden que has puesto. Lo que no cabe en la parte dice qué falta."
+  ],
+  "Watch it grow": [
+   "Mira cómo crece",
+   "Tres controles, y el paisaje los sigue. Las barras muestran lo que queda con este servidor."
+  ],
+  "Make room for another one": [
+   "Haz sitio para otro",
+   "¿No queda sitio? Elige qué servidor en marcha puede apagarse. Se detiene de forma normal, nunca a la fuerza."
+  ],
+  "Decide who gets how much": [
+   "Decide quién recibe cuánto",
+   "Todos, cuentas nuevas, un rol o una persona, cada uno con final si quieres."
+  ],
+  "Open your games": [
+   "Abre tus juegos",
+   "Arrástralos a grupos. Cada uno tiene sus tamaños, valores, puertos, nodos y tareas programadas."
+  ],
+  "Say how much, and with which start values": [
+   "Di cuánto, y con qué valores iniciales",
+   "Cada juego tiene un tamaño mínimo, uno inicial y uno máximo. Tú decides qué valores son fijos y cuáles rellena la gente."
+  ],
+  "See what you have promised": [
+   "Mira lo que has prometido",
+   "Para cada nodo: lo prometido, lo que corre ahora y lo que hay de verdad. Debajo, lo que merece una mirada."
+  ],
+  "See who has what": [
+   "Mira quién tiene qué",
+   "Cada persona con sus servidores, memoria y disco."
+  ],
+  "Say yes or no": [
+   "Di sí o no",
+   "Solo si quieres que te pregunten. Mientras tanto la parte queda reservada."
+  ]
+ }
+}

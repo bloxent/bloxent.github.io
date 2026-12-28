@@ -1,12 +1,13 @@
 {
- "title": "Servidor de Valheim en Pterodactyl v2: mods, mundos y listas",
- "description": "Herramientas para un servidor de Valheim en Pterodactyl v2: mods de Thunderstore, cambia y copia mundos, opciones de inicio como formulario y listas de bans y admins.",
- "line": "Mods de Thunderstore y mundos con vuelta atrás",
+ "title": "Servidor de Valheim en Pterodactyl v2: mods, mundos y código",
+ "description": "Herramientas para un servidor de Valheim en Pterodactyl v2: código para unirse, modificadores y opciones como formulario, mundos, mods de Thunderstore y bans.",
+ "line": "Código para unirse, mundos, mods y modificadores",
  "problem": [
-  "Un servidor de Valheim no tiene archivo de ajustes ni lista de quién está. Lo que se puede manejar son las opciones de inicio, los archivos del mundo, los mods y tres listas de nombres.",
-  "Nuestras extensiones ponen justo eso en páginas, y dicen claramente lo que el juego no ofrece."
+  "Un servidor de Valheim no tiene archivo de ajustes y no responde preguntas. Se pueden manejar las opciones de inicio, los archivos del mundo, los mods y tres listas de nombres. Quién está solo aparece en el registro.",
+  "Valheim pone todo eso en una página y dice claramente lo que el juego no ofrece. Market, Saves, Config y Players hacen una parte, del mismo modo para muchos juegos."
  ],
  "helps": {
+  "valheim": "Todo el servidor en una página: código para unirse, nombre, contraseña y modificadores del mundo como formulario, jugadores leídos del registro, mundos, mods y reinicios programados.",
   "market": "Busca en Thunderstore e instala mods, con un plan antes de que se escriba nada.",
   "saves": "Cada mundo con tamaño y fecha. Cambia, copia, descarga, sube y haz wipe, con vuelta atrás.",
   "config": "Las opciones de inicio como formulario, porque Valheim no tiene archivo de ajustes.",
@@ -15,7 +16,7 @@
  "qa": [
   [
    "¿Puedo ver quién está en línea en un servidor de Valheim?",
-   "No. El juego no lo dice de una forma que el panel pueda leer. La página lo dice."
+   "Sí, con Valheim. Lee los nombres en el registro del juego. Si el juego escribe su registro en un archivo en vez de en la consola, la página no los ve y lo dice."
   ],
   [
    "¿Forman parte los personajes del guardado del mundo?",
@@ -23,7 +24,8 @@
   ]
  ],
  "limits": [
-  "Los paquetes de Thunderstore que traen algo más que plugins hay que instalarlos a mano.",
+  "Valheim se probó en un panel y un nodo reales con un juego simulado, no junto al programa real del servidor.",
+  "Con Market, los paquetes de Thunderstore que traen algo más que plugins hay que instalarlos a mano.",
   "Saves se probó en un panel y un nodo reales con archivos inventados en los sitios documentados, no con un servidor real de este juego. Mira tu lista de partidas antes del primer wipe.",
   "Players se hizo a partir de documentos y se probó contra servidores simulados de este juego, no contra uno real. Cuando una respuesta no es como está documentada, la página muestra las líneas tal como llegaron."
  ]

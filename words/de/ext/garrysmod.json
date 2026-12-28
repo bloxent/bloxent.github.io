@@ -1,0 +1,74 @@
+{
+ "title": "Garry's-Mod-Server in Pterodactyl: Addons, Lua-Fehler, ULX",
+ "description": "Garry's-Mod-Server in Pterodactyl v2: Lua-Fehler nach Addon, Workshop-Inhalte für Spieler, server.cfg als Formular, ULX-Admins, Bans und geplante Neustarts.",
+ "line": "Addons, Lua-Fehler, Bans und Einstellungen auf einer Seite",
+ "problem": [
+  "Spieler sehen lila Quadrate und ERROR-Modelle, und niemand weiß, welches Addon schuld ist. Die Konsole ist voller Lua-Fehler. Um den Grund zu finden, gehst du durch Ordner, eine Sammlung im Workshop und eine Liste, die jemand von Hand geschrieben hat.",
+  "Garry's Mod fasst Lua-Fehler nach dem Addon zusammen, aus dem sie kommen, und vermutet, was sie bedeuten. Es findet Addons mit Modellen, Bildern oder Tönen, die Spieler nicht bekommen, und schreibt die Download-Liste mit einem Klick. Einstellungen, Karten, Bans und ULX sind auch da."
+ ],
+ "qa": [
+  [
+   "Wie werde ich lila Quadrate und ERROR-Modelle los?",
+   "Die Seite schaut in deine Addons und sagt, welche Inhalte haben, die Spieler nicht bekommen. Ein Klick setzt sie auf die Liste dessen, was Spieler herunterladen."
+  ],
+  [
+   "Kann ich DarkRP und ULX installieren?",
+   "Ja. DarkRP kommt mit einem Klick, zusammen mit dem Addon, in das seine Einstellungen gehören. ULib und ULX kommen aus den Projekten ihrer Macher."
+  ],
+  [
+   "Gehen Bans ohne ULX?",
+   "Ja, aber das Spiel selbst merkt sich weder Namen noch Gründe, und Bans mit Ende sind nach einem Neustart weg. Mit ULX haben sie Namen und Grund."
+  ],
+  [
+   "Kann ich Geld und Ränge meiner Spieler kopieren?",
+   "Ja. Kopien enthalten `garrysmod/data` und `sv.db`, wo Geld, Ränge und Bans liegen, und lassen sich zurückspielen."
+  ],
+  [
+   "Welche Addons kann ich hinzufügen?",
+   "Einzelne Addons und eine Sammlung aus dem Workshop, Projekte von GitHub und ein eigenes Archiv. Die in Ordnern kannst du ausschalten, aktualisieren und löschen."
+  ]
+ ],
+ "limits": [
+  "Benutzt wurde nur ein nachgestelltes Spiel, nie das echte. Echte Spieler, ein echter Download aus dem Workshop und laufendes ULX und DarkRP wurden nicht ausprobiert.",
+  "Der Wortlaut mancher Antworten des Spiels stammt aus dem, was allgemein beschrieben wird. Eine Antwort, die die Seite nicht versteht, zeigt sie so, wie sie kam.",
+  "Liegen die Workshop-Dateien des Servers an einem anderen Ort als üblich, kann die Seite nicht sagen, welche Addons Inhalte haben. Die Liste lässt sich trotzdem von Hand füllen.",
+  "Spielmodi aus dem Workshop stehen nicht in der Liste der Spielmodi.",
+  "Was ULX tut, zum Beispiel eine Gruppe löschen, lässt sich hier nicht zurücknehmen.",
+  "Das ist kein offizielles Werkzeug und hat nichts mit Facepunch oder Valve zu tun."
+ ],
+ "short": "Alles, was ein Garry's-Mod-Server braucht, an einem Ort: Lua-Fehler nach Addon, Einstellungen als Formular, Addons aus dem Workshop und aus Ordnern, was Spieler herunterladen, Spielmodi, Karten, Spieler und Bans, ULX-Admins, Kopien der Daten und geplante Neustarts.",
+ "features": {
+  "See how the server is doing": [
+   "Sehen, wie es dem Server geht",
+   "Oben stehen Karte, Spieler und Arbeitsspeicher. Lua-Fehler sind nach dem Addon zusammengefasst, aus dem sie kommen, jeweils mit einer Vermutung, was sie bedeuten."
+  ],
+  "Look after the players": [
+   "Sich um die Spieler kümmern",
+   "Wer online ist, wie lange schon und mit welchem Ping. Schick allen eine Nachricht, kicke jemanden oder hebe einen Ban auf."
+  ],
+  "Ban for a time or for ever": [
+   "Auf Zeit oder für immer bannen",
+   "Ein Ban hat eine Dauer und einen Grund. Mit ULX kommt er in die Bans von ULX."
+  ],
+  "Change the map": [
+   "Karte wechseln",
+   "Jede Karte auf dem Server steht in der Liste, auch die in Addons. Wechsle sofort oder lass den Server damit beginnen."
+  ],
+  "Change the settings": [
+   "Einstellungen ändern",
+   "Oben steht, womit der Server startet, darunter alles aus `server.cfg`. Suche nach dem Namen oder nach dem Wort in der Datei."
+  ],
+  "Give players what they need": [
+   "Spielern geben, was sie brauchen",
+   "Addons aus dem Workshop mit Namen und Größe. Die Seite sagt, welche davon Modelle haben, die Spieler nicht bekommen, und setzt sie mit einem Klick auf die Liste."
+  ],
+  "Say who may do what in the game": [
+   "Festlegen, wer im Spiel was darf",
+   "Personen und Gruppen von ULX mit ihren Rechten."
+  ],
+  "Copy the data and plan restarts": [
+   "Daten kopieren und Neustarts planen",
+   "Geld, Ränge und Bans lassen sich kopieren und zurückspielen. Neustarts kommen zu festen Zeiten, mit einer Warnung im Spiel."
+  ]
+ }
+}

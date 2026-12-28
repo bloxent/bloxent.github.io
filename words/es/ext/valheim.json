@@ -1,0 +1,74 @@
+{
+ "title": "Servidor de Valheim en Pterodactyl: mundos, mods y código",
+ "description": "Lleva un servidor de Valheim en Pterodactyl v2: código para unirse, contraseña y modificadores como formulario, mundos con vuelta atrás, mods de Thunderstore.",
+ "line": "Mundos, mods, modificadores y jugadores en una página",
+ "problem": [
+  "Valheim no tiene archivo de ajustes y no responde preguntas. Todo está en un largo comando de inicio, el código para unirse pasa volando por el registro, y para nombrar a un administrador tienes que buscar un número.",
+  "Valheim lee por ti el comando y el registro. Nombre, contraseña y modificadores del mundo son un formulario, el código está listo para copiar, y un clic convierte a alguien en administrador. Mundos, mods de Thunderstore y reinicios programados están en la misma página."
+ ],
+ "qa": [
+  [
+   "¿Dónde encuentro el código para unirse?",
+   "En la vista general, listo para copiar. Solo lo tiene un servidor con juego cruzado, y la página lo lee del registro."
+  ],
+  [
+   "¿Puedo expulsar a un jugador desde el panel?",
+   "No. El servidor normal de Valheim no acepta comandos. Puedes banear con la lista del juego. Dentro del juego, un administrador puede expulsar con F5 y `kick Name`."
+  ],
+  [
+   "¿Puedo traer mi propio mundo?",
+   "Sí, subiéndolo. Sirven los mundos de antes de la 1.0 y los de después, y puedes duplicarlos, renombrarlos, descargarlos y recuperarlos."
+  ],
+  [
+   "¿Puedo elegir la semilla de un mundo nuevo?",
+   "Sí. La página escribe el pequeño archivo del que el juego la lee. El mundo de ahora se queda y se puede volver a elegir."
+  ],
+  [
+   "¿Qué necesitan los mods de BepInEx?",
+   "Un egg cuyo comando de inicio cargue BepInEx; el habitual se llama «Valheim BepInEx». La página instala los mods con todo lo que necesitan y enumera lo que también tienen que instalar los jugadores."
+  ]
+ ],
+ "limits": [
+  "Esta versión se probó en un panel y un nodo reales, pero con un juego simulado, nunca junto al programa real del servidor. La primera vez, mira dos veces.",
+  "No se probó que un servidor de hoy empiece un mundo a partir del archivo con la semilla, ni que los mods funcionen en el juego. Tampoco jugadores reales ni juego cruzado.",
+  "El juego no puede avisar a nadie antes de un reinicio. A cambio, el reinicio puede esperar a que no quede nadie.",
+  "Quién está, la versión y el día salen solo del registro. Si el juego lo escribe en un archivo con `-logfile`, la página no los ve.",
+  "Si el comando de inicio solo llama a un script propio, las opciones de inicio quedan cerradas.",
+  "No es una herramienta oficial y no tiene nada que ver con Iron Gate, Coffee Stain ni Thunderstore."
+ ],
+ "short": "Todo lo que necesita un servidor de Valheim en un solo lugar: ajustes y modificadores del mundo como formulario, el código para unirse, jugadores y las listas del juego, mundos con vuelta atrás, mods de Thunderstore con todo lo que necesitan y reinicios programados.",
+ "features": {
+  "See how the server is doing": [
+   "Mira cómo está el servidor",
+   "Quién está, el código para unirse con juego cruzado, el mundo y su día. Debajo, en frases, lo que estorba, con un botón que lleva allí."
+  ],
+  "Change the settings": [
+   "Cambia los ajustes",
+   "Nombre, contraseña, mundo, guardado y copias de seguridad, con límites y explicaciones sencillas. La contraseña queda tapada hasta que pidas una nueva."
+  ],
+  "Make the world easier or harder": [
+   "Haz el mundo más fácil o más difícil",
+   "Un ajuste predefinido y modificadores sueltos por encima. Ves lo que era y lo que será antes de que se escriba nada, y luego eliges: reiniciar ahora, o que cuente desde el próximo arranque."
+  ],
+  "Look after the players": [
+   "Cuida de los jugadores",
+   "Quién está y quién estuvo antes. Un clic convierte a alguien en administrador, lo banea o lo pone en la lista de permitidos."
+  ],
+  "Keep worlds safe": [
+   "Guarda bien los mundos",
+   "Cada mundo con su tamaño, su último guardado y las copias que hizo el juego, y debajo las copias hechas aquí. Lo que reemplazas o borras también queda como copia."
+  ],
+  "Begin a new world": [
+   "Empieza un mundo nuevo",
+   "Con tu propia semilla o con la que elija el juego. El mundo de ahora se queda y se puede volver a elegir."
+  ],
+  "Find and switch mods": [
+   "Encuentra y activa mods",
+   "De Thunderstore, con todo lo que necesitan y revisados antes de descomprimirlos. Debajo, lo que también tienen que instalar los jugadores."
+  ],
+  "Restart when nobody is on": [
+   "Reinicia cuando no haya nadie",
+   "Horas fijas con una copia del mundo. El juego no puede avisar a nadie, así que el reinicio puede esperar a que se vaya el último."
+  ]
+ }
+}

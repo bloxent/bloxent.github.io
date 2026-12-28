@@ -1,0 +1,74 @@
+{
+ "title": "Herramientas de Don't Starve Together para Pterodactyl",
+ "description": "Lleva un servidor de Don't Starve Together en Pterodactyl v2: superficie y cuevas, cluster.ini como formulario, token de Klei, mods del Workshop, bans y copias.",
+ "line": "Superficie, cuevas, ajustes, mods y jugadores en una página",
+ "problem": [
+  "Un servidor de Don't Starve Together son dos mundos con una carpeta de archivos cada uno. Falta el token, un puerto está ocupado o las cuevas no se conectaron, y tus amigos no encuentran el servidor. El motivo está en algún sitio de la consola.",
+  "Don't Starve Together dice en frases qué va mal y te lleva allí. Los ajustes y las opciones de los dos mundos son formularios, los mods se añaden por igual a todos los mundos, y puedes copiar los mundos, volver unos guardados atrás o empezar de nuevo."
+ ],
+ "qa": [
+  [
+   "¿Por qué nadie encuentra mi servidor en la lista?",
+   "La vista general dice lo que ve: falta el token de servidor de Klei, un puerto ocupado, cuevas sin conectar. Ahí puedes poner el token. No se vuelve a mostrar nunca."
+  ],
+  [
+   "¿Puedo cambiar las estaciones y los monstruos?",
+   "Sí, por separado para la superficie y las cuevas. Lo que solo cuenta en un mapa nuevo lo indica."
+  ],
+  [
+   "¿Cómo añado mods del Workshop?",
+   "Por número o dirección, también colecciones enteras. La página dice cuáles necesitan también los jugadores y rechaza los que no hacen nada en un servidor."
+  ],
+  [
+   "¿Puedo deshacer lo que pasó en el mundo?",
+   "Sí. Vuelve unos guardados atrás o recupera una copia. Lo que desaparece queda antes como copia."
+  ],
+  [
+   "¿Necesitan las cuevas un servidor propio?",
+   "No. Los dos pueden correr en un servidor, como hace el egg habitual, y la página vale para ambos juntos. Con un mundo en cada servidor, abre la página en cada uno."
+  ]
+ ],
+ "limits": [
+  "Esta versión no se probó con el juego real. Se probó en un panel y un nodo reales con un juego simulado que escribe lo que escriben los scripts del juego.",
+  "No se probaron jugadores reales, un servidor inscrito en la lista del juego, mundos muy grandes ni mods del Workshop real en un servidor real.",
+  "Los ajustes, las opciones del mundo y los mods cuentan desde el próximo arranque. Para levantar un ban, el servidor tiene que estar apagado.",
+  "Un archivo con algo más que valores sencillos se muestra y se deja como está. Las opciones que un mod calcula en marcha no se pueden ofrecer.",
+  "Una copia lleva los mundos, no los ajustes ni el token.",
+  "No es una herramienta oficial y no tiene nada que ver con Klei Entertainment, los creadores del juego."
+ ],
+ "short": "Todo lo que necesita un servidor de Don't Starve Together en un solo lugar: la superficie y las cuevas, cada ajuste como formulario, el token de Klei, cómo es el mundo, jugadores y bans, mods del Workshop, copias del mundo, volver atrás en el tiempo y reinicios programados.",
+ "features": {
+  "See how the server is doing": [
+   "Mira cómo está el servidor",
+   "Quién está, el día y la estación, y los dos mundos con su conexión. Debajo, en frases, lo que merece una mirada, con un botón que lleva allí."
+  ],
+  "Change the settings": [
+   "Cambia los ajustes",
+   "Cada línea de `cluster.ini` y del `server.ini` de cada mundo, en grupos y con búsqueda. Ves los límites, el valor habitual y una explicación donde el nombre no lo dice todo."
+  ],
+  "See every change before it is written": [
+   "Mira cada cambio antes de que se escriba",
+   "Lo que era y lo que será, lado a lado. Luego elige: reiniciar ahora con un aviso, o que cuente desde el próximo arranque."
+  ],
+  "Say how the world is": [
+   "Di cómo es el mundo",
+   "Para la superficie y para las cuevas: cuánto duran las estaciones, cada cuánto vienen los sabuesos, con qué rapidez vuelve a crecer todo. Lo que solo cuenta en un mapa nuevo lo indica."
+  ],
+  "Copy the world, go back, begin a new one": [
+   "Copia el mundo, vuelve atrás, empieza otro",
+   "Los mundos guardados con su tamaño, copias que puedes recuperar o llevarte, y la vuelta atrás de unos guardados."
+  ],
+  "Look after the players": [
+   "Cuida de los jugadores",
+   "Quién está y con qué personaje. Manda un mensaje, expulsa o banea. Debajo están los administradores, las plazas reservadas y los bans."
+  ],
+  "Add and switch mods": [
+   "Añade y activa mods",
+   "Por número o dirección del Steam Workshop, también colecciones enteras. La página muestra el nombre antes de añadir nada, y las opciones de un mod si las da en valores sencillos."
+  ],
+  "Restart at fixed times": [
+   "Reinicia a horas fijas",
+   "Con un aviso en el juego y una copia del mundo antes."
+  ]
+ }
+}

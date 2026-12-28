@@ -1,0 +1,49 @@
+{
+ "title": "Why is my Minecraft server lagging? Answers in Pterodactyl",
+ "description": "Find out why a Minecraft server lags in Pterodactyl v2: what fills each tick, causes with evidence, speed settings as a form, measured before and after.",
+ "line": "Why your Minecraft server is slow, and what to do about it",
+ "problem": [
+  "The server stutters, and everybody has another idea: too many creatures, a plugin, the memory. You change ten settings from a list somewhere and do not know whether one of them helped.",
+  "Lag shows one tick as a bar of 50 milliseconds and what fills it: creatures, chunks, each plugin or mod by its name. The causes stand below with what was seen on your server. You change settings with a way back and measure before and after."
+ ],
+ "qa": [
+  [
+   "How do I find the plugin that makes my server slow?",
+   "On Paper and Purpur, and wherever spark is installed, a closer look shows each plugin or mod with its share of the tick."
+  ],
+  [
+   "Which settings does it change?",
+   "30 settings from `server.properties`, `bukkit.yml`, `spigot.yml`, Paper and Purpur. Each says what it costs the players. You see the list before anything is written, and one press brings the old values back."
+  ],
+  [
+   "How much faster will my server be?",
+   "Nobody can promise that. Measure for some minutes, change something and measure again. The page says when the difference is no more than chance."
+  ],
+  [
+   "What if the server is fine and players still lag?",
+   "Then it says so. The trouble lies in the connection or in the computer of the player."
+  ],
+  [
+   "Is a spark report uploaded?",
+   "No. The result stays as a file on your server, is read and then deleted. The page asks no service outside."
+  ]
+ ],
+ "limits": [
+  "Tried with real servers: Paper 26.4.1 and 1.21.11 and the plain server 26.4.1. The creatures and the load were made by commands, there were no real players.",
+  "Folia, Purpur, Spigot, Forge, NeoForge, Fabric and Quilt were not tried for real. If their answers look different, the page says that it got no numbers.",
+  "What fills a tick is only shown where spark says it. Without it you see the ticks and their length.",
+  "Nothing is changed by itself. The ready sets and the line between fine and slow are our own choice.",
+  "It cannot give a server more memory or processor. It says when a limit is reached.",
+  "This is not an official tool and has nothing to do with Mojang, Microsoft, PaperMC, Purpur or the makers of spark."
+ ],
+ "features": {
+  "Compare before and after": [
+   "Compare before and after",
+   "Two measurements side by side, with what was changed between them. In the picture the ticks became shorter, but the minutes differed among themselves as much, so the page does not call it a gain."
+  ],
+  "Keep an eye on all servers": [
+   "Keep an eye on all servers",
+   "Administrators see which servers are slow right now, and whether the machine itself is full."
+  ]
+ }
+}

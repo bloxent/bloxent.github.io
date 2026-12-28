@@ -1,12 +1,13 @@
 {
- "title": "Serveur Valheim sur Pterodactyl v2 : mods, mondes, listes d'admins",
- "description": "Outils pour un serveur Valheim sur Pterodactyl v2 : mods de Thunderstore, mondes à activer et à copier, options de démarrage en formulaire, listes de bannis et d'admins.",
- "line": "Mods de Thunderstore, mondes avec retour en arrière",
+ "title": "Serveur Valheim sur Pterodactyl v2 : mods, mondes, code",
+ "description": "Outils pour un serveur Valheim sur Pterodactyl v2 : code pour rejoindre, modificateurs et options en formulaire, mondes, mods Thunderstore, bannis, admins.",
+ "line": "Code pour rejoindre, mondes, mods et modificateurs",
  "problem": [
-  "Un serveur Valheim n'a ni fichier de réglages ni liste des joueurs en ligne. Ce qu'on peut régler, ce sont les options de démarrage, les fichiers des mondes, les mods et trois listes de noms.",
-  "Nos extensions mettent exactement cela sur des pages, et disent clairement ce que le jeu ne permet pas."
+  "Un serveur Valheim n'a pas de fichier de réglages et ne répond à aucune question. On peut agir sur les options de démarrage, les fichiers des mondes, les mods et trois listes de noms. Qui est en ligne ne se lit que dans le journal.",
+  "Valheim met tout cela sur une page et dit clairement ce que le jeu n'offre pas. Market, Saves, Config et Players en font une partie, de la même façon pour beaucoup de jeux."
  ],
  "helps": {
+  "valheim": "Tout le serveur sur une page : code pour rejoindre, nom, mot de passe et modificateurs du monde en formulaire, joueurs lus dans le journal, mondes, mods et redémarrages prévus.",
   "market": "Cherchez sur Thunderstore et installez des mods, avec un plan affiché avant toute écriture.",
   "saves": "Chaque monde avec sa taille et sa date. Activer, copier, télécharger, envoyer et wiper, avec retour en arrière.",
   "config": "Les options de démarrage en formulaire, puisque Valheim n'a pas de fichier de réglages.",
@@ -14,8 +15,8 @@
  },
  "qa": [
   [
-   "Puis-je voir qui est en ligne sur un serveur Valheim ?",
-   "Non. Le jeu ne le dit pas d'une façon que le panel puisse lire. La page l'indique."
+   "Puis-je voir qui est en ligne sur un serveur Valheim ?",
+   "Oui, avec Valheim. L'extension lit les noms dans le journal du jeu. Si le jeu écrit son journal dans un fichier au lieu de la console, la page ne les voit pas et le dit."
   ],
   [
    "Les personnages font-ils partie de la sauvegarde du monde ?",
@@ -23,7 +24,8 @@
   ]
  ],
  "limits": [
-  "Les paquets Thunderstore qui apportent plus que des plugins doivent être installés à la main.",
+  "Valheim a été testé sur un vrai panel et un vrai nœud avec un jeu simulé, pas à côté du vrai programme serveur.",
+  "Avec Market, les paquets Thunderstore qui contiennent plus que des plugins sont à installer à la main.",
   "Saves a été testé sur un vrai panel et un vrai nœud, avec des fichiers inventés aux emplacements documentés, pas avec un vrai serveur de ce jeu. Vérifiez votre liste de sauvegardes avant le premier wipe.",
   "Players a été construit d'après des documentations et testé avec des serveurs simulés de ce jeu, pas avec un vrai. Quand une réponse ne ressemble pas à ce qui est documenté, la page affiche les lignes telles qu'elles sont arrivées."
  ]

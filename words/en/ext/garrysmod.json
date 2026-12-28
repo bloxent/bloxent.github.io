@@ -1,0 +1,39 @@
+{
+ "title": "Garry's Mod server on Pterodactyl: addons, Lua errors, ULX",
+ "description": "Run a Garry's Mod server in Pterodactyl v2: Lua errors by addon, Workshop content for players, server.cfg as a form, ULX admins, bans, planned restarts.",
+ "line": "Garry's Mod addons, Lua errors, bans and settings on one page",
+ "problem": [
+  "Players see purple squares and ERROR models, and nobody knows which addon is to blame. The console is full of Lua errors. To find the cause you go through folders, a Workshop collection and a list somebody wrote by hand.",
+  "Garry's Mod puts Lua errors together by the addon that throws them, with a guess at what each means. It finds addons with models, pictures or sounds that players do not get and writes the download list with one press. Settings, maps, bans and ULX are there too."
+ ],
+ "qa": [
+  [
+   "How do I get rid of purple squares and ERROR models?",
+   "The page looks into your addons and says which hold content that players do not get. One press puts them on the list of what players download."
+  ],
+  [
+   "Can I install DarkRP and ULX?",
+   "Yes. DarkRP comes with one press, together with the addon its settings belong into. ULib and ULX come from the projects of their makers."
+  ],
+  [
+   "Do bans work without ULX?",
+   "Yes, but the game itself keeps no names and no reasons, and bans with an end are gone after a restart. With ULX they have a name and a reason."
+  ],
+  [
+   "Can I copy the money and ranks of my players?",
+   "Yes. Copies hold `garrysmod/data` and `sv.db`, where money, ranks and bans live, and can be brought back."
+  ],
+  [
+   "Which addons can I add?",
+   "Single addons and a collection from the Workshop, projects on GitHub, and an archive of your own. You can switch off, update and delete those in folders."
+  ]
+ ],
+ "limits": [
+  "Only a pretended game was used, never the real one. Real players, a real Workshop download, and ULX and DarkRP running for real were not tried.",
+  "The words of some answers of the game are taken from what is commonly described. An answer the page does not understand is shown as it came.",
+  "If the server keeps its Workshop files in another place than usual, the page cannot say which addons hold content. The list can still be filled by hand.",
+  "Game modes from the Workshop are not in the list of game modes.",
+  "What ULX does, deleting a group for example, cannot be taken back here.",
+  "This is not an official tool and has nothing to do with Facepunch or Valve."
+ ]
+}

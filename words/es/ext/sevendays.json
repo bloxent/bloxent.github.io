@@ -1,0 +1,74 @@
+{
+ "title": "7 Days to Die en Pterodactyl: ajustes, mundos y mods",
+ "description": "Lleva un servidor de 7 Days to Die en Pterodactyl v2: serverconfig.xml como formulario, jugadores y bans, partidas, mundos aleatorios, mods y luna de sangre.",
+ "line": "Ajustes, jugadores, mundos y mods en una página",
+ "problem": [
+  "Un servidor de 7 Days to Die se configura en un largo archivo XML, y algunas de sus líneas empiezan otra partida cuando las cambias. Y a un reinicio programado le da igual que la horda esté en la puerta.",
+  "7 Days to Die convierte ese archivo en un formulario y marca los ajustes que empiezan otra partida. Ves cada cambio antes de que se escriba. Jugadores, partidas, mundos aleatorios y mods están en la misma página, y los reinicios programados nunca caen en la noche de la luna de sangre."
+ ],
+ "qa": [
+  [
+   "¿Puede reiniciarse solo el servidor sin estropear la luna de sangre?",
+   "Sí. Los reinicios llegan a horas fijas, con aviso y una copia del mundo. El que caería en la noche de la horda espera hasta la mañana."
+  ],
+  [
+   "¿Tengo que editar `serverconfig.xml` yo mismo?",
+   "No. Cada línea de tu archivo está en el formulario, con búsqueda, límites y explicaciones. El archivo anterior a un cambio puede volver."
+  ],
+  [
+   "¿Puedo empezar un mundo aleatorio nuevo y conservar el viejo?",
+   "Sí. Elige una semilla y un tamaño. La partida de ahora se queda y se puede volver a elegir."
+  ],
+  [
+   "¿Cómo instalo mods?",
+   "Desde un zip o desde una dirección. La página dice cuándo un mod se hizo para otra versión y cuándo lleva un programa que suele necesitar EasyAntiCheat apagado."
+  ],
+  [
+   "¿Puedo banear a alguien por unos días?",
+   "Sí, un ban puede tener final. También puedes expulsar, poner en la lista blanca, nombrar administradores, teletransportar y dar objetos."
+  ]
+ ],
+ "limits": [
+  "Esta versión no se probó con el juego real. Se probó en un panel y un nodo reales con un juego simulado que responde como muestran guías y registros de otros.",
+  "Lo que necesita el juego en marcha pasa por la consola del panel. Si Telnet está apagado, solo siguen funcionando ajustes, mundos, mods y las listas con el servidor apagado.",
+  "Cuando `BloodMoonRange` no es 0, solo el juego sabe la noche exacta. Los reinicios programados evitan entonces todas las noches.",
+  "No se pueden reiniciar zonas sueltas del mapa, y un mundo de otro sitio hay que subirlo con el gestor de archivos.",
+  "Un servidor que no se detiene en diez minutos nunca se mata. La página lo deja y lo dice.",
+  "No es una herramienta oficial y no tiene nada que ver con The Fun Pimps, los creadores del juego."
+ ],
+ "short": "Todo lo que necesita un servidor de 7 Days to Die en un solo lugar: cada ajuste como formulario, jugadores, bans y administradores, partidas con vuelta atrás, mundos aleatorios nuevos, mods y reinicios que esquivan la luna de sangre.",
+ "features": {
+  "See how the server is doing": [
+   "Mira cómo está el servidor",
+   "Quién está, día y hora en el juego y cuánto falta para la próxima luna de sangre. Debajo, en frases, lo que merece una mirada, con un botón que lleva allí."
+  ],
+  "Change the settings": [
+   "Cambia los ajustes",
+   "Cada línea de tu `serverconfig.xml`, en grupos y con búsqueda. Ves los límites, el valor habitual y una explicación donde el nombre no lo dice todo."
+  ],
+  "See every change before it is written": [
+   "Mira cada cambio antes de que se escriba",
+   "Lo que era y lo que será, lado a lado. Luego elige: reiniciar ahora con un aviso, o que cuente desde el próximo arranque."
+  ],
+  "Look after the players": [
+   "Cuida de los jugadores",
+   "Quién está, con nivel, salud y ping. Manda un mensaje, expulsa, banea con final, teletransporta o da un objeto. Debajo están los administradores, la lista blanca y los bans."
+  ],
+  "Keep saved games apart": [
+   "Mantén separadas las partidas",
+   "Cada partida con su mundo y tamaño, los mundos aleatorios y copias que puedes recuperar o llevarte. Lo que borras también queda como copia."
+  ],
+  "Begin a new game": [
+   "Empieza una partida nueva",
+   "En un mundo aleatorio nuevo, con semilla y tamaño, o en un mundo que ya está. La partida de ahora se queda y se puede volver a elegir."
+  ],
+  "Add and switch mods": [
+   "Añade y activa mods",
+   "El nombre, la versión y el autor vienen del propio mod. La página dice cuándo un mod se hizo para otra versión del juego."
+  ],
+  "Restart, but never during a blood moon": [
+   "Reinicia, pero nunca con luna de sangre",
+   "Horas fijas con aviso y una copia del mundo. Un reinicio que caería en la noche de la horda espera hasta la mañana."
+  ]
+ }
+}

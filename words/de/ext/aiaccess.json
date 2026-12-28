@@ -1,0 +1,62 @@
+{
+ "title": "Claude Code für deine Pterodactyl-Server über MCP",
+ "description": "Lass Claude Code oder ein anderes KI-Programm über MCP an deinen Servern in Pterodactyl v2 arbeiten: mit deinen Rechten, einer Stufe und einer Liste aller Schritte.",
+ "line": "Dein eigenes KI-Programm arbeitet an deinen Servern",
+ "problem": [
+  "Ein KI-Programm kann ein Protokoll lesen und dir sagen, warum ein Server nicht startet. Damit es helfen kann, kopierst du Zeilen hin und her, oder du gibst ihm einen Schlüssel, der alles öffnet, und hoffst das Beste.",
+  "AI access verbindet das Programm, das du schon benutzt, mit deinem Panel. Es hat nie mehr Rechte als du, arbeitet nur an den Servern, die du wählst, und jeder Schritt steht in einer Liste. Was nicht als harmlos bekannt ist, wartet auf deinen Klick im Panel."
+ ],
+ "qa": [
+  [
+   "Brauche ich ein Konto oder einen Schlüssel bei euch?",
+   "Nein. In der Erweiterung steckt keine KI und kein Schlüssel von uns. Du verbindest das KI-Programm, das du schon benutzt."
+  ],
+  [
+   "Kann die KI meinen Server löschen?",
+   "Nicht von selbst. Das Löschen eines Servers wartet immer auf deinen Klick, und diese Stufe können überhaupt nur Administratoren öffnen. Auch das Löschen von Dateien und Backups wartet, außer du schaltest das für eine Verbindung ab."
+  ],
+  [
+   "Sieht sie meine Passwörter?",
+   "Passwörter, Token, Schlüssel, IP- und E-Mail-Adressen werden verdeckt, bevor etwas an das Programm geht. Erkannt werden die üblichen Formen, nicht jedes Geheimnis. Sperre darum Dateien mit Geheimnissen."
+  ],
+  [
+   "Welche Programme gehen damit?",
+   "Claude Code, mit einer Zeile zum Kopieren, und andere, die MCP sprechen. Programme ohne Browser bekommen einen Schlüssel, der von selbst abläuft."
+  ],
+  [
+   "Was wird gebraucht?",
+   "Pterodactyl v2 mit PHP 8.4 und eine Adresse des Panels, die mit `https` beginnt. Nach der Installation ist es aus, bis der Besitzer es einschaltet."
+  ]
+ ],
+ "limits": [
+  "Noch hat keine KI damit gearbeitet. Claude Code meldet sich an, verbindet sich und findet die Werkzeuge, aber die drei echten Aufgaben hat ein Testprogramm mit denselben Werkzeugen erledigt.",
+  "Was du das Programm sehen lässt, geht an seinen Hersteller oder an sein Modell.",
+  "Es schützt dich nicht vor einem Klick, den du nicht gelesen hast, vor einem Plugin, das selbst schlecht ist, oder vor schlechtem Rat. Lass das Programm zuerst ein Backup machen.",
+  "Schaltest du für eine Verbindung „Mich vorher nicht fragen“ ein, sieht niemand mehr auf jeden Schritt.",
+  "Programme, die an einer Adresse eigener Art zurückgerufen werden wollen, etwa `cursor://`, werden abgelehnt. Nimm dort einen Schlüssel.",
+  "Manche Webserver verbergen die Stelle, an der Programme nach der Anmeldung suchen. Die Seite des Besitzers zeigt die Zeilen, die bei nginx fehlen."
+ ],
+ "short": "Claude Code oder ein anderes KI-Programm arbeitet an deinen Servern, mit deinen Rechten, einer Stufe, die du wählst, und einer Liste jedes Schritts.",
+ "features": {
+  "Connect Claude Code with one line": [
+   "Claude Code mit einer Zeile verbinden",
+   "Öffne **AI access** in deinem Konto, kopiere die Zeile, führe sie in einem Terminal aus und tippe in Claude Code `/mcp`. Dein Browser geht auf. Für andere Programme gibt es eine Adresse zum Eintragen und für Programme ohne Browser einen Schlüssel. Du siehst ihn einmal; er läuft von selbst ab und lässt sich an IP-Adressen binden."
+  ],
+  "Decide what it may do": [
+   "Entscheiden, was es darf",
+   "Das Panel zeigt, wer fragt und woher das Programm kommt. Du wählst die Server, die Stufe, die Zeit und die Arten von Schritten."
+  ],
+  "Press, or say no": [
+   "Klicken oder Nein sagen",
+   "Ein Klick gilt einmal, für genau diesen Schritt, zehn Minuten lang. Hat sich die Datei inzwischen geändert, gilt er nicht."
+  ],
+  "See every step on a server, and take it back": [
+   "Jeden Schritt auf einem Server sehen und zurücknehmen",
+   "Die Liste füllt sich, während das Programm arbeitet. Die meisten Schritte lassen sich zurücknehmen."
+  ],
+  "Decide for the whole panel, as its owner": [
+   "Als Besitzer für das ganze Panel entscheiden",
+   "Wer es benutzen darf, die höchste Stufe, Schlüssel, Grenzen, Dateien, die zu bleiben, und ein Knopf, der jede Verbindung beendet."
+  ]
+ }
+}

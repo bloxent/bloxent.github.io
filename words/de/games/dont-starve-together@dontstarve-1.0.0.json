@@ -1,0 +1,29 @@
+{
+ "title": "Don't Starve Together Server mit Pterodactyl v2: Höhlen, Mods",
+ "description": "Werkzeuge für einen Don't-Starve-Together-Server auf Pterodactyl v2: Oberfläche und Höhlen, Einstellungen als Formular, Klei-Token, Workshop-Mods, Wipes, Bans.",
+ "line": "Oberfläche und Höhlen, Einstellungen, Mods und Spieler",
+ "problem": [
+  "Eine Welt in Don't Starve Together hat zwei Hälften, die Oberfläche und die Höhlen, jede mit eigenen Dateien. Manchmal soll nur eine davon neu beginnen.",
+  "Don't Starve Together bringt beide Welten, ihre Einstellungen, Mods, Spieler und Kopien auf eine Seite. Saves wipt nur die Oberfläche oder nur die Höhlen, von Hand oder nach Plan, und legt die alten Dateien zur Seite, statt sie zu löschen."
+ ],
+ "helps": {
+  "dontstarve": "Der ganze Server auf einer Seite: Einstellungen und Weltoptionen als Formulare, der Klei-Token, Workshop-Mods, Spieler, Kopien, zurück in der Zeit und geplante Neustarts.",
+  "saves": "Den Spielstand ansehen und kopieren und alles wipen, nur die Oberfläche oder nur die Höhlen, von Hand oder nach Plan.",
+  "players": "Wer online ist, mit Name und ID. Nachricht senden, kicken, auf Zeit bannen, dazu die Listen der Admins, der Whitelist und der Bans."
+ },
+ "qa": [
+  [
+   "Kann ich nur die Höhlen zurücksetzen?",
+   "Ja. Du wählst zwischen allem, der Oberfläche und den Höhlen und siehst vor dem Klick, welche Dateien bewegt werden."
+  ],
+  [
+   "Kann ich einen Ban aufheben, während der Server läuft?",
+   "Nein. Bei diesem Spiel werden das Entbannen und die Listen geändert, während der Server aus ist."
+  ]
+ ],
+ "limits": [
+  "Don't Starve Together lief auf einem echten Panel und einer echten Node mit einem nachgestellten Spiel, nicht mit dem echten.",
+  "Saves wurde auf einem echten Panel und einer echten Node mit erfundenen Dateien an den dokumentierten Stellen ausprobiert, nicht mit einem echten Server dieses Spiels. Sieh dir vor dem ersten Wipe die Liste deiner Spielstände an.",
+  "Players ist nach Dokumenten gebaut und mit nachgestellten Servern dieses Spiels ausprobiert, nicht mit einem echten. Sieht eine Antwort anders aus als dokumentiert, zeigt die Seite die Zeilen so, wie sie kamen."
+ ]
+}

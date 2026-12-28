@@ -1,12 +1,13 @@
 {
- "title": "Valheim server on Pterodactyl v2: mods, worlds, admin lists",
- "description": "Tools for a Valheim server on Pterodactyl v2: mods from Thunderstore, switch and back up worlds, startup options as a form, ban, allow and admin lists.",
- "line": "Mods from Thunderstore, worlds with a way back",
+ "title": "Valheim server on Pterodactyl v2: mods, worlds, join code",
+ "description": "Tools for a Valheim server on Pterodactyl v2: join code, world modifiers and start options as a form, worlds with a way back, Thunderstore mods, bans, admins.",
+ "line": "Join code, worlds, mods and modifiers in the panel",
  "problem": [
-  "A Valheim server has no settings file and no list of who is on. What can be steered are the start options, the world files, the mods and three lists of names.",
-  "Our extensions put exactly these on pages, and say plainly what the game does not offer."
+  "A Valheim server has no settings file and answers no questions. What can be steered are the start options, the world files, the mods and three lists of names. Who is on stands only in the log.",
+  "Valheim puts all of this on one page and says plainly what the game does not offer. Market, Saves, Config and Players do part of it, the same way for many games."
  ],
  "helps": {
+  "valheim": "The whole server on one page: join code, name, password and world modifiers as a form, players from the log, worlds, mods and planned restarts.",
   "market": "Search Thunderstore and install mods, with a plan before anything is written.",
   "saves": "Every world with size and date. Switch, copy, download, upload and wipe, with a way back.",
   "config": "The start options as a form, since Valheim has no settings file.",
@@ -15,7 +16,7 @@
  "qa": [
   [
    "Can I see who is online on a Valheim server?",
-   "No. The game does not tell it in a way the panel can read. The page says so."
+   "Yes, with Valheim. It reads the names from the log of the game. If the game writes its log into a file instead of the console, the page cannot see them and says so."
   ],
   [
    "Are characters part of the world save?",
@@ -23,7 +24,8 @@
   ]
  ],
  "limits": [
-  "Thunderstore packages that bring more than plugins have to be installed by hand.",
+  "Valheim was tried on a real panel and node with a pretended game, not beside the real server program.",
+  "With Market, Thunderstore packages that bring more than plugins have to be installed by hand.",
   "Saves was tried on a real panel and node with made-up files in the documented places, not with a real server of this game. Look at your list of saves before the first wipe.",
   "Players was built from documents and tried against pretended servers of this game, not against a real one. When an answer looks different from what is documented, the page shows the lines as they came."
  ]

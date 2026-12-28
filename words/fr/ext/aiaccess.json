@@ -1,0 +1,62 @@
+{
+ "title": "Claude Code pour vos serveurs Pterodactyl, par MCP",
+ "description": "Laissez Claude Code ou un autre programme d'IA travailler sur vos serveurs dans Pterodactyl v2 par MCP, avec vos droits, un niveau choisi et la liste des étapes.",
+ "line": "Votre programme d'IA travaille sur vos serveurs, pas à pas",
+ "problem": [
+  "Un programme d'IA sait lire un journal et vous dire pourquoi un serveur ne démarre pas. Pour qu'il vous aide, vous copiez des lignes dans un sens et dans l'autre, ou vous lui donnez une clé qui ouvre tout en espérant que ça se passe bien.",
+  "AI access relie à votre panel le programme que vous utilisez déjà. Il n'a jamais plus de droits que vous, ne travaille que sur les serveurs choisis, et chaque étape est dans une liste. Ce qui n'est pas connu comme inoffensif attend votre clic dans le panel."
+ ],
+ "qa": [
+  [
+   "Me faut-il un compte ou une clé chez vous ?",
+   "Non. Il n'y a pas d'IA dans l'extension, ni de clé à nous. Vous reliez le programme d'IA que vous utilisez déjà."
+  ],
+  [
+   "L'IA peut-elle supprimer mon serveur ?",
+   "Pas toute seule. La suppression d'un serveur attend toujours votre clic, et seuls les administrateurs peuvent ouvrir ce niveau. Supprimer des fichiers et des sauvegardes attend aussi, sauf si vous levez cela pour une connexion."
+  ],
+  [
+   "Voit-elle mes mots de passe ?",
+   "Les mots de passe, jetons, clés, adresses IP et adresses e-mail sont masqués avant que quoi que ce soit parte vers le programme. Les formes habituelles sont reconnues, pas tous les secrets : fermez donc les fichiers qui en contiennent."
+  ],
+  [
+   "Avec quels programmes cela marche-t-il ?",
+   "Claude Code, avec une ligne à copier, et d'autres qui parlent MCP. Les programmes sans navigateur reçoivent une clé qui expire toute seule."
+  ],
+  [
+   "Que faut-il ?",
+   "Pterodactyl v2 avec PHP 8.4 et une adresse de panel qui commence par `https`. Après l'installation, tout est coupé jusqu'à ce que le propriétaire l'active."
+  ]
+ ],
+ "limits": [
+  "Aucune IA n'a encore travaillé avec. Claude Code s'identifie, se connecte et trouve les outils, mais les trois vraies tâches ont été faites par un programme de test avec les mêmes outils.",
+  "Ce que vous laissez voir au programme part chez son éditeur ou vers son modèle.",
+  "Elle ne vous protège pas d'un clic donné sans lire, d'un plugin mauvais en lui-même, ni d'un mauvais conseil. Faites d'abord faire une sauvegarde au programme.",
+  "Si vous activez « Ne pas me demander avant » pour une connexion, plus personne ne regarde chaque étape.",
+  "Les programmes qui veulent être rappelés à une adresse d'un genre à eux, comme `cursor://`, sont refusés. Utilisez une clé dans ce cas.",
+  "Certains serveurs web cachent l'endroit où les programmes cherchent la connexion. La page du propriétaire montre les lignes à ajouter pour nginx."
+ ],
+ "short": "Claude Code ou un autre programme d'IA travaille sur vos serveurs, avec vos droits, un niveau que vous choisissez et une liste de chaque étape.",
+ "features": {
+  "Connect Claude Code with one line": [
+   "Relier Claude Code avec une ligne",
+   "Ouvrez **AI access** dans votre compte, copiez la ligne, lancez-la dans un terminal et tapez `/mcp` dans Claude Code. Votre navigateur s'ouvre. Pour les autres programmes, il y a une adresse à saisir, et pour ceux sans navigateur une clé. Vous la voyez une fois ; elle expire toute seule et peut être liée à des adresses IP."
+  ],
+  "Decide what it may do": [
+   "Décider de ce qu'il peut faire",
+   "Le panel montre qui demande et d'où vient le programme. Vous choisissez les serveurs, le niveau, la durée et les sortes d'étapes."
+  ],
+  "Press, or say no": [
+   "Cliquer, ou dire non",
+   "Un clic compte une fois, pour cette étape précise, pendant dix minutes. Si le fichier a changé entre-temps, il ne compte pas."
+  ],
+  "See every step on a server, and take it back": [
+   "Voir chaque étape sur un serveur, et l'annuler",
+   "La liste se remplit pendant que le programme travaille. La plupart des étapes peuvent être annulées."
+  ],
+  "Decide for the whole panel, as its owner": [
+   "Décider pour tout le panel, en tant que propriétaire",
+   "Qui peut l'utiliser, le niveau le plus haut, les clés, les limites, les fichiers qui restent fermés, et un bouton qui coupe toutes les connexions."
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "title": "7 Days to Die in Pterodactyl: Einstellungen, Mods, Welten",
+ "description": "7-Days-to-Die-Server in Pterodactyl v2: serverconfig.xml als Formular, Spieler und Bans, Spielstände, neue Zufallswelten, Mods, Neustarts um den Blutmond herum.",
+ "line": "Einstellungen, Spieler, Welten und Mods auf einer Seite",
+ "problem": [
+  "Ein 7-Days-to-Die-Server wird in einer langen XML-Datei eingerichtet, und manche Zeilen beginnen ein anderes Spiel, wenn du sie änderst. Einem geplanten Neustart ist es außerdem egal, ob gerade die Horde vor der Tür steht.",
+  "7 Days to Die macht aus der Datei ein Formular und kennzeichnet Einstellungen, die ein anderes Spiel beginnen. Du siehst jede Änderung, bevor sie geschrieben wird. Spieler, Spielstände, Zufallswelten und Mods sind auf derselben Seite, und geplante Neustarts fallen nie in die Nacht des Blutmonds."
+ ],
+ "qa": [
+  [
+   "Kann der Server von selbst neu starten, ohne den Blutmond zu verderben?",
+   "Ja. Neustarts kommen zu festen Zeiten, mit Warnung und einer Kopie der Welt. Einer, der in die Nacht der Horde fiele, wartet bis zum Morgen."
+  ],
+  [
+   "Muss ich `serverconfig.xml` selbst bearbeiten?",
+   "Nein. Jede Zeile deiner Datei steht im Formular, mit Suche, Grenzen und Erklärungen. Die Datei vor einer Änderung kann zurückkommen."
+  ],
+  [
+   "Kann ich eine neue Zufallswelt beginnen und die alte behalten?",
+   "Ja. Wähle Seed und Größe. Das jetzige Spiel bleibt und lässt sich wieder auswählen."
+  ],
+  [
+   "Wie installiere ich Mods?",
+   "Aus einer Zip-Datei oder von einer Adresse. Die Seite sagt, wenn ein Mod für eine andere Version gemacht wurde und wenn er ein Programm enthält, für das EasyAntiCheat meist aus sein muss."
+  ],
+  [
+   "Kann ich jemanden für ein paar Tage bannen?",
+   "Ja, ein Ban kann ein Ende haben. Du kannst auch kicken, auf die Whitelist setzen, Administratoren ernennen, teleportieren und Gegenstände geben."
+  ]
+ ],
+ "limits": [
+  "Diese Version wurde nicht mit dem echten Spiel ausprobiert. Sie lief auf einem echten Panel und einer echten Node mit einem nachgestellten Spiel, das so antwortet, wie Anleitungen und Protokolle anderer es zeigen.",
+  "Was das laufende Spiel braucht, geht über die Konsole des Panels. Ist Telnet ausgeschaltet, funktionieren nur noch Einstellungen, Welten, Mods und die Listen bei ausgeschaltetem Server.",
+  "Ist `BloodMoonRange` nicht 0, kennt nur das Spiel die genaue Nacht. Geplante Neustarts meiden dann jede Nacht.",
+  "Einzelne Bereiche der Karte lassen sich nicht zurücksetzen, und eine Welt von anderswo musst du mit dem Dateimanager hochladen.",
+  "Ein Server, der nach zehn Minuten nicht gestoppt hat, wird nie abgeschossen. Die Seite gibt auf und sagt es.",
+  "Das ist kein offizielles Werkzeug und hat nichts mit The Fun Pimps zu tun, den Machern des Spiels."
+ ],
+ "short": "Alles, was ein 7-Days-to-Die-Server braucht, an einem Ort: jede Einstellung als Formular, Spieler, Bans und Admins, Spielstände mit einem Weg zurück, neue Zufallswelten, Mods und Neustarts, die dem Blutmond aus dem Weg gehen.",
+ "features": {
+  "See how the server is doing": [
+   "Sehen, wie es dem Server geht",
+   "Wer online ist, Tag und Uhrzeit im Spiel und wie lange es bis zum nächsten Blutmond dauert. Darunter steht in Sätzen, was einen Blick verdient, mit einem Knopf, der hinführt."
+  ],
+  "Change the settings": [
+   "Einstellungen ändern",
+   "Jede Zeile deiner `serverconfig.xml`, in Gruppen und mit Suche. Du siehst die Grenzen, den üblichen Wert und eine Erklärung, wo der Name nicht alles sagt."
+  ],
+  "See every change before it is written": [
+   "Jede Änderung sehen, bevor sie geschrieben wird",
+   "Was war und was sein wird, nebeneinander. Dann wählst du: sofort neu starten, mit Warnung, oder ab dem nächsten Start gelten lassen."
+  ],
+  "Look after the players": [
+   "Sich um die Spieler kümmern",
+   "Wer online ist, mit Level, Gesundheit und Ping. Nachricht senden, kicken, mit Ende bannen, teleportieren oder einen Gegenstand geben. Darunter stehen Administratoren, Whitelist und Bans."
+  ],
+  "Keep saved games apart": [
+   "Spielstände auseinanderhalten",
+   "Jeder Spielstand mit Welt und Größe, die Zufallswelten und Kopien, die du zurückspielen oder mitnehmen kannst. Was du löschst, wird auch eine Kopie."
+  ],
+  "Begin a new game": [
+   "Ein neues Spiel beginnen",
+   "Auf einer neuen Zufallswelt aus Seed und Größe oder auf einer vorhandenen Welt. Das jetzige Spiel bleibt und lässt sich wieder auswählen."
+  ],
+  "Add and switch mods": [
+   "Mods hinzufügen und schalten",
+   "Name, Version und Autor kommen aus dem Mod selbst. Die Seite sagt, wenn ein Mod für eine andere Version des Spiels gemacht wurde."
+  ],
+  "Restart, but never during a blood moon": [
+   "Neu starten, aber nie bei Blutmond",
+   "Feste Zeiten mit Warnung und einer Kopie der Welt. Ein Neustart, der in die Nacht der Horde fiele, wartet bis zum Morgen."
+  ]
+ }
+}

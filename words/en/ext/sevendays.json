@@ -1,0 +1,39 @@
+{
+ "title": "7 Days to Die server tools for Pterodactyl: settings, mods",
+ "description": "Run a 7 Days to Die server in Pterodactyl v2: serverconfig.xml as a form, players and bans, saves, new random worlds, mods, restarts around the blood moon.",
+ "line": "7 Days to Die settings, players, worlds and mods on one page",
+ "problem": [
+  "A 7 Days to Die server is set up in one long XML file, and some of its lines begin another game when you change them. A planned restart does not care either whether the horde is at the door.",
+  "7 Days to Die makes a form of that file and marks the settings that begin another game. You see every change before it is written. Players, saved games, random worlds and mods are on the same page, and planned restarts never fall into the night of the blood moon."
+ ],
+ "qa": [
+  [
+   "Can the server restart by itself without spoiling the blood moon?",
+   "Yes. Restarts come at fixed times with a warning and a copy of the world. One that would fall into the night of the horde waits until morning."
+  ],
+  [
+   "Do I have to edit `serverconfig.xml` myself?",
+   "No. Every line of your file is in the form, with a search, limits and explanations. The file before a change can come back."
+  ],
+  [
+   "Can I start a new random world and keep the old one?",
+   "Yes. Choose a seed and a size. The game of now stays and can be chosen again."
+  ],
+  [
+   "How do I install mods?",
+   "From a zip or from an address. The page says when a mod was made for another version, and when it holds a program that usually needs EasyAntiCheat off."
+  ],
+  [
+   "Can I ban somebody for a few days?",
+   "Yes, a ban can have an end. You can also kick, whitelist, name administrators, teleport and give items."
+  ]
+ ],
+ "limits": [
+  "This version was not tried with the real game. It was tried on a real panel and a real node with a pretended game that answers as guides and logs of others show it.",
+  "What needs the running game goes through the console of the panel. If Telnet is switched off, only settings, worlds, mods and the lists while the server is off still work.",
+  "When `BloodMoonRange` is not 0, only the game knows the exact night. Planned restarts then avoid every night.",
+  "Single areas of the map cannot be reset, and a world from elsewhere has to be uploaded with the file manager.",
+  "A server that does not stop within ten minutes is never killed. The page gives up and says so.",
+  "This is not an official tool and has nothing to do with The Fun Pimps, the makers of the game."
+ ]
+}

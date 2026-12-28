@@ -1,0 +1,74 @@
+{
+ "title": "Outils Don't Starve Together pour serveurs Pterodactyl",
+ "description": "Gérez un serveur Don't Starve Together dans Pterodactyl v2 : surface et grottes, cluster.ini en formulaire, jeton Klei, mods du Workshop, bannis, copies.",
+ "line": "Surface, grottes, réglages, mods et joueurs sur une page",
+ "problem": [
+  "Un serveur Don't Starve Together, ce sont deux mondes avec chacun son dossier de fichiers. Un jeton qui manque, un port déjà pris ou des grottes qui ne se sont pas connectées, et vos amis ne trouvent pas le serveur. La raison est quelque part dans la console.",
+  "Don't Starve Together dit en phrases ce qui ne va pas et vous y mène. Les réglages et les options des deux mondes sont des formulaires, les mods s'ajoutent à tous les mondes de la même façon, et vous pouvez copier les mondes, revenir de quelques sauvegardes ou recommencer."
+ ],
+ "qa": [
+  [
+   "Pourquoi personne ne trouve mon serveur dans la liste ?",
+   "La vue d'ensemble dit ce qu'elle voit : pas de jeton de serveur Klei, un port déjà pris, des grottes non connectées. Vous pouvez y enregistrer le jeton. Il n'est plus jamais affiché."
+  ],
+  [
+   "Puis-je changer les saisons et les monstres ?",
+   "Oui, séparément pour la surface et les grottes. Ce qui ne compte que pour une nouvelle carte est signalé."
+  ],
+  [
+   "Comment ajouter des mods du Workshop ?",
+   "Par numéro ou par adresse, même des collections entières. La page dit lesquels sont aussi nécessaires aux joueurs et refuse ceux qui ne font rien sur un serveur."
+  ],
+  [
+   "Puis-je annuler ce qui s'est passé dans le monde ?",
+   "Oui. Revenez de quelques sauvegardes, ou remettez une copie. Ce qui disparaît devient d'abord une copie."
+  ],
+  [
+   "Les grottes ont-elles besoin de leur propre serveur ?",
+   "Non. Les deux peuvent tourner dans un seul serveur, comme le fait l'egg d'usage, et la page vaut pour les deux ensemble. Avec un monde par serveur, ouvrez la page sur chacun."
+  ]
+ ],
+ "limits": [
+  "Cette version n'a pas été testée avec le vrai jeu. Elle l'a été sur un vrai panel et un vrai nœud, avec un jeu simulé qui écrit ce qu'écrivent les scripts du jeu.",
+  "De vrais joueurs, un serveur inscrit dans la liste du jeu, de très grands mondes et de vrais mods du Workshop sur un vrai serveur n'ont pas été testés.",
+  "Les réglages, les options du monde et les mods comptent à partir du prochain démarrage. Pour lever un bannissement, le serveur doit être éteint.",
+  "Un fichier qui contient plus que des valeurs simples est affiché et laissé tel quel. Les options qu'un mod calcule en marche ne peuvent pas être proposées.",
+  "Une copie contient les mondes, pas les réglages ni le jeton.",
+  "Ce n'est pas un outil officiel et il n'a aucun lien avec Klei Entertainment, les créateurs du jeu."
+ ],
+ "short": "Tout ce qu'il faut à un serveur Don't Starve Together, au même endroit : la surface et les grottes, chaque réglage en formulaire, le jeton Klei, le caractère du monde, joueurs et bannissements, mods du Workshop, copies du monde, retour en arrière et redémarrages prévus.",
+ "features": {
+  "See how the server is doing": [
+   "Voir comment va le serveur",
+   "Qui est en ligne, le jour et la saison, et les deux mondes avec leur connexion. En dessous, en phrases, ce qui mérite un coup d'œil, avec un bouton qui y mène."
+  ],
+  "Change the settings": [
+   "Changer les réglages",
+   "Chaque ligne de `cluster.ini` et du `server.ini` de chaque monde, en groupes et avec une recherche. Vous voyez les limites, la valeur habituelle et une explication quand le nom ne dit pas tout."
+  ],
+  "See every change before it is written": [
+   "Voir chaque changement avant qu'il soit écrit",
+   "Ce qui était et ce qui sera, côte à côte. Puis choisissez : redémarrer maintenant avec un avertissement, ou attendre le prochain démarrage."
+  ],
+  "Say how the world is": [
+   "Dire comment est le monde",
+   "Pour la surface et pour les grottes : la longueur des saisons, la fréquence des chiens, la vitesse à laquelle tout repousse. Ce qui ne compte que pour une nouvelle carte est signalé."
+  ],
+  "Copy the world, go back, begin a new one": [
+   "Copier le monde, revenir, recommencer",
+   "Les mondes enregistrés avec leur taille, des copies à remettre ou à emporter, et le retour de quelques sauvegardes."
+  ],
+  "Look after the players": [
+   "S'occuper des joueurs",
+   "Qui est en ligne et avec quel personnage. Envoyez un message, excluez ou bannissez. En dessous : administrateurs, places réservées et bannissements."
+  ],
+  "Add and switch mods": [
+   "Ajouter et activer des mods",
+   "Par numéro ou adresse du Steam Workshop, même des collections entières. La page montre le nom avant tout ajout, et les options d'un mod dans la mesure où il les donne en valeurs simples."
+  ],
+  "Restart at fixed times": [
+   "Redémarrer à heures fixes",
+   "Avec un avertissement dans le jeu et une copie du monde juste avant."
+  ]
+ }
+}

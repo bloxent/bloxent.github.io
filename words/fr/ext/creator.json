@@ -1,0 +1,78 @@
+{
+ "title": "Vos utilisateurs créent leurs serveurs Pterodactyl : Creator",
+ "description": "Dans Pterodactyl v2, chacun crée ses serveurs de jeu dans la part de mémoire, processeur et disque que vous donnez. Si vous voulez, seul ce qui tourne compte.",
+ "line": "Des serveurs gratuits pour vos membres, dans une part fixée",
+ "problem": [
+  "Quelqu'un veut essayer un jeu, alors vous lui créez un serveur. La semaine suivante un autre, avec d'autres tailles. La moitié est à l'arrêt et occupe quand même la mémoire donnée, et chaque demande arrive sur votre bureau.",
+  "Avec Creator, chacun crée ses serveurs lui-même, parmi les jeux que vous ouvrez et dans la part que vous fixez. Si vous voulez, seul ce qui tourne compte : avec 8 Go, on peut garder cinq serveurs et faire tourner ceux qui tiennent. La page montre ce qui reste pendant le choix."
+ ],
+ "qa": [
+  [
+   "Puis-je donner plus aux uns et moins aux autres ?",
+   "Oui. Une part peut valoir pour tous, pour les nouveaux comptes, pour un rôle ou pour une personne. La plus précise compte, et elle peut avoir une fin."
+  ],
+  [
+   "Que se passe-t-il si quelqu'un démarre un serveur de trop ?",
+   "La page le dit et demande lequel des serveurs en marche peut s'arrêter. Elle l'arrête normalement, puis démarre l'autre."
+  ],
+  [
+   "Peut-on contourner la limite par la console ou une clé API ?",
+   "Non. Le nœud interroge le panel avant chaque démarrage, d'où qu'il vienne. Un conteneur lancé à la main sur la machine est remarqué en moins d'une minute et arrêté."
+  ],
+  [
+   "Puis-je regarder chaque demande d'abord ?",
+   "Oui. Activez-le, et chaque nouveau serveur attend votre accord. Sa part est réservée pendant ce temps."
+  ],
+  [
+   "Les serveurs sont-ils supprimés quand une part se termine ?",
+   "Seulement si vous l'avez activé, seulement ce qui ne tient plus, et seulement après un avertissement au moins trois jours avant."
+  ]
+ ],
+ "limits": [
+  "Des centaines de personnes en même temps n'ont pas été testées. L'ont été jusqu'à sept demandes d'une personne et trois démarrages au même instant.",
+  "Les essais ont eu lieu avec un seul vrai nœud, pas avec plusieurs machines, et avec un petit serveur de jeu simulé à la place de vrais jeux.",
+  "Les textes des e-mails et des messages Zrzur ont été vérifiés, mais aucun n'a été envoyé.",
+  "Vous pouvez promettre plus de mémoire qu'un nœud n'en a. Quand il est plein, le dernier démarrage est refusé, et la vue d'ensemble vous dit avant jusqu'où vous êtes allé.",
+  "Un disque ne devient jamais plus petit que les fichiers qu'il contient.",
+  "Les fichiers copiés avec un serveur sont copiés tels quels, même avec des mots de passe dedans."
+ ],
+ "short": "Chacun crée ses propres serveurs dans la part que vous lui donnez. Seul ce qui tourne compte, si vous voulez : on peut garder cinq serveurs et faire tourner ceux qui tiennent.",
+ "features": {
+  "Choose a game": [
+   "Choisir un jeu",
+   "Dans les groupes et l'ordre que vous avez fixés. Ce qui ne tient pas dans la part dit ce qui manque."
+  ],
+  "Watch it grow": [
+   "Le regarder grandir",
+   "Trois curseurs, et le paysage suit. Les barres montrent ce qui reste avec ce serveur."
+  ],
+  "Make room for another one": [
+   "Faire de la place pour un autre",
+   "Plus de place ? Choisissez quel serveur en marche peut s'arrêter. Il est arrêté normalement, jamais de force."
+  ],
+  "Decide who gets how much": [
+   "Décider qui reçoit combien",
+   "Tout le monde, les nouveaux comptes, un rôle ou une personne, chacun avec une fin si vous voulez."
+  ],
+  "Open your games": [
+   "Ouvrir vos jeux",
+   "Glissez-les dans des groupes. Chacun a ses tailles, valeurs, ports, nœuds et tâches planifiées."
+  ],
+  "Say how much, and with which start values": [
+   "Dire combien, et avec quelles valeurs de départ",
+   "Chaque jeu a une taille minimale, une taille de départ et une taille maximale. Vous décidez quelles valeurs sont fixes et lesquelles on remplit soi-même."
+  ],
+  "See what you have promised": [
+   "Voir ce que vous avez promis",
+   "Pour chaque nœud : ce qui est promis, ce qui tourne et ce qui est vraiment là. En dessous, ce qui mérite un coup d'œil."
+  ],
+  "See who has what": [
+   "Voir qui a quoi",
+   "Chaque personne avec ses serveurs, sa mémoire et son disque."
+  ],
+  "Say yes or no": [
+   "Dire oui ou non",
+   "Seulement si vous voulez qu'on vous demande. La part reste réservée pendant ce temps."
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "title": "Don't Starve Together: Server-Werkzeuge für Pterodactyl",
+ "description": "Don't-Starve-Together-Server in Pterodactyl v2: Oberfläche und Höhlen, cluster.ini als Formular, Klei-Token, Workshop-Mods, Bans, Kopien und Neustarts.",
+ "line": "Oberfläche, Höhlen, Einstellungen, Mods und Spieler",
+ "problem": [
+  "Ein Don't-Starve-Together-Server besteht aus zwei Welten mit je einem Ordner voller Dateien. Fehlt der Token, ist ein Port belegt oder haben sich die Höhlen nicht verbunden, finden deine Freunde den Server nicht. Der Grund steht irgendwo in der Konsole.",
+  "Don't Starve Together sagt in Sätzen, was nicht stimmt, und führt dich hin. Einstellungen und Optionen beider Welten sind Formulare, Mods kommen in alle Welten gleich, und du kannst die Welten kopieren, um einige Speicherungen zurückgehen oder neu beginnen."
+ ],
+ "qa": [
+  [
+   "Warum findet niemand meinen Server in der Liste?",
+   "Die Übersicht sagt, was sie sieht: kein Server-Token von Klei, ein belegter Port, Höhlen ohne Verbindung. Den Token kannst du dort setzen. Er wird nie wieder gezeigt."
+  ],
+  [
+   "Kann ich Jahreszeiten und Monster ändern?",
+   "Ja, für Oberfläche und Höhlen getrennt. Was nur für eine neue Karte zählt, ist so gekennzeichnet."
+  ],
+  [
+   "Wie füge ich Mods aus dem Workshop hinzu?",
+   "Mit Nummer oder Adresse, auch ganze Sammlungen. Die Seite sagt, welche die Spieler ebenfalls brauchen, und lehnt solche ab, die auf einem Server nichts tun."
+  ],
+  [
+   "Kann ich rückgängig machen, was in der Welt passiert ist?",
+   "Ja. Geh um einige Speicherungen zurück oder spiele eine Kopie ein. Was verschwindet, wird vorher eine Kopie."
+  ],
+  [
+   "Brauchen die Höhlen einen eigenen Server?",
+   "Nein. Beide können in einem Server laufen, so macht es das übliche Egg, und die Seite gilt für beide zusammen. Liegt jede Welt in einem eigenen Server, öffnest du die Seite auf jedem."
+  ]
+ ],
+ "limits": [
+  "Diese Version wurde nicht mit dem echten Spiel ausprobiert. Sie lief auf einem echten Panel und einer echten Node mit einem nachgestellten Spiel, das ausgibt, was die Skripte des Spiels ausgeben.",
+  "Echte Spieler, ein Server in der Liste des Spiels, sehr große Welten und Mods aus dem echten Workshop auf einem echten Server wurden nicht ausprobiert.",
+  "Einstellungen, Weltoptionen und Mods zählen ab dem nächsten Start. Um einen Ban aufzuheben, muss der Server aus sein.",
+  "Eine Datei, in der mehr als einfache Werte stehen, wird gezeigt und in Ruhe gelassen. Optionen, die ein Mod erst im Lauf berechnet, kann die Seite nicht anbieten.",
+  "Eine Kopie enthält die Welten, nicht die Einstellungen und nicht den Token.",
+  "Das ist kein offizielles Werkzeug und hat nichts mit Klei Entertainment zu tun, den Machern des Spiels."
+ ],
+ "short": "Alles, was ein Don't-Starve-Together-Server braucht, an einem Ort: Oberfläche und Höhlen, jede Einstellung als Formular, der Klei-Token, wie die Welt ist, Spieler und Bans, Workshop-Mods, Kopien der Welt, zurück in der Zeit und geplante Neustarts.",
+ "features": {
+  "See how the server is doing": [
+   "Sehen, wie es dem Server geht",
+   "Wer online ist, Tag und Jahreszeit und beide Welten mit ihrer Verbindung. Darunter steht in Sätzen, was einen Blick verdient, mit einem Knopf, der hinführt."
+  ],
+  "Change the settings": [
+   "Einstellungen ändern",
+   "Jede Zeile aus `cluster.ini` und der `server.ini` jeder Welt, in Gruppen und mit Suche. Du siehst die Grenzen, den üblichen Wert und eine Erklärung, wo der Name nicht alles sagt."
+  ],
+  "See every change before it is written": [
+   "Jede Änderung sehen, bevor sie geschrieben wird",
+   "Was war und was sein wird, nebeneinander. Dann wählst du: sofort neu starten, mit Warnung, oder ab dem nächsten Start gelten lassen."
+  ],
+  "Say how the world is": [
+   "Sagen, wie die Welt ist",
+   "Für Oberfläche und Höhlen: wie lang die Jahreszeiten sind, wie oft die Hunde kommen, wie schnell alles nachwächst. Was nur für eine neue Karte zählt, ist gekennzeichnet."
+  ],
+  "Copy the world, go back, begin a new one": [
+   "Welt kopieren, zurückgehen, neu beginnen",
+   "Die gespeicherten Welten mit ihrer Größe, Kopien, die du zurückspielen oder mitnehmen kannst, und der Weg zurück um einige Speicherungen."
+  ],
+  "Look after the players": [
+   "Sich um die Spieler kümmern",
+   "Wer online ist und als welche Figur. Nachricht senden, kicken oder bannen. Darunter stehen Administratoren, reservierte Plätze und Bans."
+  ],
+  "Add and switch mods": [
+   "Mods hinzufügen und schalten",
+   "Mit Nummer oder Adresse aus dem Steam Workshop, auch ganze Sammlungen. Die Seite zeigt den Namen, bevor etwas hinzukommt, und die Optionen eines Mods, soweit er sie in einfachen Werten nennt."
+  ],
+  "Restart at fixed times": [
+   "Zu festen Zeiten neu starten",
+   "Mit einer Warnung im Spiel und vorher einer Kopie der Welt."
+  ]
+ }
+}

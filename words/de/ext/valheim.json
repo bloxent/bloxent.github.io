@@ -1,0 +1,74 @@
+{
+ "title": "Valheim-Server in Pterodactyl: Welten, Mods, Beitrittscode",
+ "description": "Valheim-Server in Pterodactyl v2: Beitrittscode, Passwort und Weltmodifikatoren als Formular, Welten mit einem Weg zurück, Thunderstore-Mods, Admins und Bans.",
+ "line": "Welten, Mods, Modifikatoren und Spieler auf einer Seite",
+ "problem": [
+  "Valheim hat keine Einstellungsdatei und beantwortet keine Fragen. Alles steht in einem langen Startbefehl, der Beitrittscode rauscht im Protokoll vorbei, und für einen Administrator musst du erst eine Nummer heraussuchen.",
+  "Valheim liest den Befehl und das Protokoll für dich. Name, Passwort und Weltmodifikatoren sind ein Formular, der Beitrittscode steht zum Kopieren da, und ein Klick macht jemanden zum Administrator. Welten, Mods von Thunderstore und geplante Neustarts sind auf derselben Seite."
+ ],
+ "qa": [
+  [
+   "Wo finde ich den Beitrittscode?",
+   "In der Übersicht, fertig zum Kopieren. Nur ein Server mit Crossplay hat einen, und die Seite liest ihn aus dem Protokoll."
+  ],
+  [
+   "Kann ich einen Spieler vom Panel aus kicken?",
+   "Nein. Der einfache Valheim-Server nimmt keine Befehle an. Bannen geht über die Liste des Spiels. Im Spiel kann ein Administrator mit F5 und `kick Name` kicken."
+  ],
+  [
+   "Kann ich meine eigene Welt mitbringen?",
+   "Ja, durch Hochladen. Welten von vor 1.0 und von danach gehen beide, und du kannst sie duplizieren, umbenennen, herunterladen und zurückspielen."
+  ],
+  [
+   "Kann ich den Seed einer neuen Welt wählen?",
+   "Ja. Die Seite schreibt die kleine Datei, aus der das Spiel ihn liest. Die jetzige Welt bleibt und lässt sich wieder auswählen."
+  ],
+  [
+   "Was brauchen Mods für BepInEx?",
+   "Ein Egg, dessen Startbefehl BepInEx lädt, das übliche heißt „Valheim BepInEx“. Die Seite installiert Mods mit allem, was sie brauchen, und zählt auf, was die Spieler auch installieren müssen."
+  ]
+ ],
+ "limits": [
+  "Diese Version lief auf einem echten Panel und einer echten Node, aber mit einem nachgestellten Spiel, nie neben dem echten Serverprogramm. Sieh beim ersten Mal zweimal hin.",
+  "Dass ein heutiger Server aus der Datei mit dem Seed eine Welt beginnt und dass die Mods im Spiel laufen, wurde nicht ausprobiert. Echte Spieler und Crossplay auch nicht.",
+  "Das Spiel kann vor einem Neustart niemanden warnen. Dafür kann der Neustart warten, bis niemand mehr online ist.",
+  "Wer online ist, die Version und der Tag kommen nur aus dem Protokoll. Schreibt das Spiel es mit `-logfile` in eine Datei, sieht die Seite davon nichts.",
+  "Ruft der Startbefehl nur ein eigenes Skript auf, bleiben die Startoptionen gesperrt.",
+  "Das ist kein offizielles Werkzeug und hat nichts mit Iron Gate, Coffee Stain oder Thunderstore zu tun."
+ ],
+ "short": "Alles, was ein Valheim-Server braucht, an einem Ort: Einstellungen und Weltmodifikatoren als Formular, der Beitrittscode, Spieler und die Listen des Spiels, Welten mit einem Weg zurück, Mods von Thunderstore mit allem, was sie brauchen, und geplante Neustarts.",
+ "features": {
+  "See how the server is doing": [
+   "Sehen, wie es dem Server geht",
+   "Wer online ist, der Beitrittscode für Crossplay, die Welt und ihr Tag. Darunter steht in Sätzen, was im Weg ist, mit einem Knopf, der hinführt."
+  ],
+  "Change the settings": [
+   "Einstellungen ändern",
+   "Name, Passwort, Welt, Speichern und Backups, mit Grenzen und klaren Erklärungen. Das Passwort bleibt verdeckt, bis du ein neues setzen willst."
+  ],
+  "Make the world easier or harder": [
+   "Die Welt leichter oder schwerer machen",
+   "Eine Vorlage und einzelne Modifikatoren darüber. Du siehst, was war und was sein wird, bevor etwas geschrieben wird. Dann wählst du: sofort neu starten oder ab dem nächsten Start gelten lassen."
+  ],
+  "Look after the players": [
+   "Sich um die Spieler kümmern",
+   "Wer online ist und wer früher da war. Ein Klick macht jemanden zum Administrator, bannt ihn oder setzt ihn auf die Liste der Zugelassenen."
+  ],
+  "Keep worlds safe": [
+   "Welten sicher aufbewahren",
+   "Jede Welt mit Größe, letzter Speicherung und den Backups, die das Spiel gemacht hat, darunter die hier gemachten Kopien. Was du ersetzt oder löschst, wird auch eine Kopie."
+  ],
+  "Begin a new world": [
+   "Eine neue Welt beginnen",
+   "Mit deinem eigenen Seed oder mit einem, den das Spiel wählt. Die jetzige Welt bleibt und lässt sich wieder auswählen."
+  ],
+  "Find and switch mods": [
+   "Mods finden und schalten",
+   "Von Thunderstore, mit allem, was sie brauchen, und vor dem Entpacken geprüft. Darunter steht, was die Spieler auch installieren müssen."
+  ],
+  "Restart when nobody is on": [
+   "Neu starten, wenn niemand online ist",
+   "Feste Zeiten mit einer Kopie der Welt. Das Spiel kann niemanden warnen, darum kann der Neustart warten, bis der Letzte gegangen ist."
+  ]
+ }
+}

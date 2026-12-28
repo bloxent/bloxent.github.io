@@ -1,0 +1,39 @@
+{
+ "title": "Don't Starve Together server tools for Pterodactyl",
+ "description": "Run a Don't Starve Together server in Pterodactyl v2: surface and caves, cluster.ini as a form, Klei token, Workshop mods, bans, copies and restarts.",
+ "line": "Surface, caves, settings, mods and players on one page",
+ "problem": [
+  "A Don't Starve Together server is two worlds with a folder of files each. A missing token, a port that is taken or caves that did not connect, and your friends do not find the server. The reason stands somewhere in the console.",
+  "Don't Starve Together says in sentences what is wrong and leads you there. The settings and the options of both worlds are forms, mods are added for all worlds alike, and you can copy the worlds, go back by some saves or begin anew."
+ ],
+ "qa": [
+  [
+   "Why does nobody find my server in the list?",
+   "The overview says what it sees: no server token from Klei, a port that is taken, caves that did not connect. You can set the token there. It is never shown again."
+  ],
+  [
+   "Can I change seasons and monsters?",
+   "Yes, for the surface and the caves apart. What counts only for a new map says so."
+  ],
+  [
+   "How do I add Workshop mods?",
+   "By number or address, whole collections too. The page says which ones the players need as well, and refuses those that do nothing on a server."
+  ],
+  [
+   "Can I undo what happened in the world?",
+   "Yes. Go back by some saves, or put back a copy. What goes away becomes a copy first."
+  ],
+  [
+   "Do the caves need a server of their own?",
+   "No. Both can run in one server, as the usual egg does it, and the page works for both together. With one world in each server you open the page on each."
+  ]
+ ],
+ "limits": [
+  "This version was not tried with the real game. It was tried on a real panel and a real node with a pretended game that prints what the game's own scripts print.",
+  "Real players, a server entered in the list of the game, very large worlds and mods from the real Workshop on a real server were not tried.",
+  "Settings, world options and mods count from the next start. Lifting a ban needs the server to be off.",
+  "A file with more than plain values in it is shown and left alone. Options a mod works out while it runs cannot be offered.",
+  "A copy holds the worlds, not the settings and not the token.",
+  "This is not an official tool and has nothing to do with Klei Entertainment, the makers of the game."
+ ]
+}

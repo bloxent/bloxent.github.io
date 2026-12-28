@@ -1,0 +1,39 @@
+{
+ "title": "Valheim server tools for Pterodactyl: worlds, mods, bans",
+ "description": "Run a Valheim server in Pterodactyl v2: join code, password and world modifiers as a form, worlds with a way back, Thunderstore mods, admins and bans.",
+ "line": "Valheim worlds, mods, modifiers and players on one page",
+ "problem": [
+  "Valheim has no settings file and answers no questions. Everything stands in one long start command, the join code flies past in the log, and for an administrator you have to look up a number.",
+  "Valheim reads the command and the log for you. Name, password and world modifiers are a form, the join code is there to copy, and one click makes somebody an administrator. Worlds, mods from Thunderstore and planned restarts are on the same page."
+ ],
+ "qa": [
+  [
+   "Where do I find the join code?",
+   "On the overview, ready to copy. Only a server with crossplay has one, and the page reads it from the log."
+  ],
+  [
+   "Can I kick a player from the panel?",
+   "No. The plain Valheim server takes no commands. You can ban somebody through the list of the game. An administrator can kick in the game with F5 and `kick Name`."
+  ],
+  [
+   "Can I bring my own world?",
+   "Yes, by upload. Worlds from before 1.0 and since then both work, and you can duplicate, rename, download and put back."
+  ],
+  [
+   "Can I choose the seed of a new world?",
+   "Yes. The page writes the small file the game reads it from. The world of now stays and can be chosen again."
+  ],
+  [
+   "What do BepInEx mods need?",
+   "An egg whose start command loads BepInEx, the usual one is called \"Valheim BepInEx\". The page installs mods with everything they need and lists what the players have to install too."
+  ]
+ ],
+ "limits": [
+  "This version was tried on a real panel and a real node, but with a pretended game, never beside the real server program. Look twice the first time.",
+  "That a server of today begins a world from the seed file, and that the mods run in the game, was not tried. Neither were real players and crossplay.",
+  "The game cannot warn anybody before a restart. A restart can wait until nobody is on instead.",
+  "Who is on, the version and the day come only from the log. If the game writes it into a file with `-logfile`, the page cannot see them.",
+  "If the start command only calls a script of its own, the start options stay closed.",
+  "This is not an official tool and has nothing to do with Iron Gate, Coffee Stain or Thunderstore."
+ ]
+}

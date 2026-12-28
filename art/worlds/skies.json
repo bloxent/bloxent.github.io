@@ -254,6 +254,46 @@
   "edge": "#464666",
   "near": "#363758"
  },
+ "valheim": {
+  "sky": "#3a4263",
+  "edge": "#585d7f",
+  "near": "#181e36"
+ },
+ "sevendays": {
+  "sky": "#5f4b4d",
+  "edge": "#706371",
+  "near": "#2d1e2d"
+ },
+ "dontstarve": {
+  "sky": "#323352",
+  "edge": "#535374",
+  "near": "#151426"
+ },
+ "cs2": {
+  "sky": "#5e565a",
+  "edge": "#6f6a7a",
+  "near": "#242532"
+ },
+ "garrysmod": {
+  "sky": "#4e5a73",
+  "edge": "#656c8a",
+  "near": "#292d4c"
+ },
+ "lag": {
+  "sky": "#40516d",
+  "edge": "#5d6686",
+  "near": "#1e2c38"
+ },
+ "aiaccess": {
+  "sky": "#222a44",
+  "edge": "#484d6b",
+  "near": "#161c30"
+ },
+ "creator": {
+  "sky": "#4e5a73",
+  "edge": "#656c8a",
+  "near": "#292d4c"
+ },
  "backups-plus": {
   "sky": "#4d566c",
   "edge": "#656a85",

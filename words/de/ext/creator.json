@@ -1,0 +1,78 @@
+{
+ "title": "Nutzer erstellen eigene Server in Pterodactyl: Creator",
+ "description": "Leute machen sich in Pterodactyl v2 eigene Server, mit so viel Arbeitsspeicher, Prozessor und Speicherplatz, wie du ihnen gibst. Auf Wunsch zählt nur, was läuft.",
+ "line": "Kostenlose Server für deine Leute, mit festem Anteil",
+ "problem": [
+  "Jemand will ein Spiel ausprobieren, also machst du ihm einen Server. Nächste Woche noch einen, mit anderen Größen. Die Hälfte steht still und belegt trotzdem den Arbeitsspeicher, und jeder Wunsch landet bei dir.",
+  "Mit Creator machen sich die Leute ihre Server selbst, aus den Spielen, die du öffnest, und in dem Anteil, den du festlegst. Wenn du willst, zählt nur, was läuft: Wer 8 GB hat, darf fünf Server behalten und die laufen lassen, die hineinpassen. Beim Wählen sieht man, was übrig ist."
+ ],
+ "qa": [
+  [
+   "Kann ich verschiedenen Leuten verschieden viel geben?",
+   "Ja. Ein Anteil gilt für alle, für neue Konten, für eine Rolle oder für eine Person. Der genaueste zählt, und er kann ein Ende haben."
+  ],
+  [
+   "Was passiert, wenn jemand einen Server zu viel startet?",
+   "Die Seite sagt es und fragt, welcher laufende dafür ausgehen darf. Sie stoppt ihn auf normalem Weg und startet dann den anderen."
+  ],
+  [
+   "Lässt sich die Grenze über die Konsole oder einen API-Schlüssel umgehen?",
+   "Nein. Die Node fragt vor jedem Start das Panel, egal woher er kommt. Einen Container, den jemand auf der Maschine von Hand startet, bemerkt es innerhalb einer Minute und stoppt ihn."
+  ],
+  [
+   "Kann ich mir jeden Wunsch erst ansehen?",
+   "Ja. Schalte es ein, und jeder neue Server wartet auf dein Ja. Sein Anteil bleibt so lange reserviert."
+  ],
+  [
+   "Werden Server gelöscht, wenn ein Anteil endet?",
+   "Nur wenn du das eingeschaltet hast, nur was nicht mehr hineinpasst, und nur nach einer Warnung mindestens drei Tage vorher."
+  ]
+ ],
+ "limits": [
+  "Hunderte Leute zur gleichen Zeit wurden nicht ausprobiert. Ausprobiert wurden bis zu sieben Aufträge einer Person und drei Starts im selben Moment.",
+  "Es lief mit einer echten Node, nicht mit mehreren Maschinen, und mit einem kleinen nachgestellten Spielserver anstelle echter Spiele.",
+  "E-Mails und Nachrichten in Zrzur wurden als Texte geprüft, verschickt wurde keine.",
+  "Du kannst mehr Arbeitsspeicher versprechen, als eine Node hat. Ist sie voll, wird der letzte Start abgelehnt, und die Übersicht sagt dir vorher, wie weit du gegangen bist.",
+  "Der Speicherplatz wird nie kleiner als die Dateien, die darauf liegen.",
+  "Dateien, die mit einem Server kopiert werden, werden kopiert, wie sie sind, auch mit Passwörtern darin."
+ ],
+ "short": "Leute machen sich ihre Server selbst, im Rahmen des Anteils, den du ihnen gibst. Nur was läuft, zählt, wenn du willst: Fünf Server darf man behalten, und laufen dürfen die, die hineinpassen.",
+ "features": {
+  "Choose a game": [
+   "Ein Spiel wählen",
+   "In den Gruppen und der Reihenfolge, die du festgelegt hast. Was nicht in den Anteil passt, sagt, was fehlt."
+  ],
+  "Watch it grow": [
+   "Zusehen, wie es wächst",
+   "Drei Regler, und die Landschaft folgt. Die Balken zeigen, was mit diesem Server noch übrig ist."
+  ],
+  "Make room for another one": [
+   "Platz für einen weiteren machen",
+   "Kein Platz mehr? Dann wähle, welcher laufende Server ausgehen darf. Er wird auf normalem Weg gestoppt und nie gezwungen."
+  ],
+  "Decide who gets how much": [
+   "Festlegen, wer wie viel bekommt",
+   "Alle, neue Konten, eine Rolle oder eine Person, auf Wunsch jeweils mit einem Ende."
+  ],
+  "Open your games": [
+   "Deine Spiele öffnen",
+   "Zieh sie in Gruppen. Jedes hat eigene Größen, Werte, Ports, Nodes und Zeitpläne."
+  ],
+  "Say how much, and with which start values": [
+   "Sagen, wie viel und mit welchen Startwerten",
+   "Jedes Spiel hat eine kleinste, eine anfängliche und eine größte Größe. Du legst fest, welche Werte feststehen und welche die Leute ausfüllen."
+  ],
+  "See what you have promised": [
+   "Sehen, was du versprochen hast",
+   "Für jede Node: versprochen, gerade in Betrieb und was wirklich da ist. Darunter steht, was einen Blick verdient."
+  ],
+  "See who has what": [
+   "Sehen, wer was hat",
+   "Jede Person mit ihren Servern, Arbeitsspeicher und Speicherplatz."
+  ],
+  "Say yes or no": [
+   "Ja oder Nein sagen",
+   "Nur wenn du gefragt werden willst. Der Anteil bleibt für den Wunsch so lange reserviert."
+  ]
+ }
+}

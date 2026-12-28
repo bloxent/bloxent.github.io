@@ -1,0 +1,74 @@
+{
+ "title": "Warum laggt mein Minecraft-Server? Antworten in Pterodactyl",
+ "description": "Finde in Pterodactyl v2 heraus, warum dein Minecraft-Server laggt: was jeden Tick füllt, Ursachen mit Belegen, Einstellungen als Formular, vorher und nachher.",
+ "line": "Warum dein Minecraft-Server langsam ist und was hilft",
+ "problem": [
+  "Der Server ruckelt, und jeder hat eine andere Idee: zu viele Tiere und Monster, ein Plugin, der Arbeitsspeicher. Du änderst zehn Einstellungen aus irgendeiner Liste und weißt nicht, ob eine davon geholfen hat.",
+  "Lag zeigt einen Tick als Balken von 50 Millisekunden und was ihn füllt: Kreaturen, Chunks, jedes Plugin und jeder Mod mit Namen. Darunter stehen die Ursachen mit dem, was auf deinem Server zu sehen war. Du änderst Einstellungen mit einem Weg zurück und misst vorher und nachher."
+ ],
+ "qa": [
+  [
+   "Wie finde ich das Plugin, das meinen Server langsam macht?",
+   "Bei Paper und Purpur, und überall, wo spark installiert ist, zeigt ein genauerer Blick jedes Plugin und jeden Mod mit seinem Anteil am Tick."
+  ],
+  [
+   "Welche Einstellungen ändert es?",
+   "30 Einstellungen aus `server.properties`, `bukkit.yml`, `spigot.yml`, Paper und Purpur. Bei jeder steht, was sie die Spieler kostet. Du siehst die Liste, bevor etwas geschrieben wird, und ein Klick holt die alten Werte zurück."
+  ],
+  [
+   "Wie viel schneller wird mein Server?",
+   "Das kann niemand versprechen. Miss ein paar Minuten, ändere etwas und miss noch einmal. Die Seite sagt, wenn der Unterschied nicht mehr als Zufall ist."
+  ],
+  [
+   "Und wenn der Server in Ordnung ist und Spieler trotzdem laggen?",
+   "Dann sagt sie das. Es liegt dann an der Verbindung oder am Computer des Spielers."
+  ],
+  [
+   "Wird ein Bericht von spark hochgeladen?",
+   "Nein. Das Ergebnis bleibt als Datei auf deinem Server, wird gelesen und dann gelöscht. Die Seite fragt keinen Dienst außerhalb."
+  ]
+ ],
+ "limits": [
+  "Ausprobiert mit echten Servern: Paper 26.4.1 und 1.21.11 und der einfache Server 26.4.1. Die Kreaturen und die Last kamen aus Befehlen, echte Spieler gab es nicht.",
+  "Folia, Purpur, Spigot, Forge, NeoForge, Fabric und Quilt wurden nicht wirklich ausprobiert. Sehen ihre Antworten anders aus, sagt die Seite, dass sie keine Zahlen bekommen hat.",
+  "Was einen Tick füllt, steht nur da, wo spark es sagt. Ohne spark siehst du die Ticks und ihre Länge.",
+  "Von selbst wird nichts geändert. Die fertigen Sätze und die Grenze zwischen gut und langsam haben wir selbst gewählt.",
+  "Mehr Arbeitsspeicher oder Prozessor kann es einem Server nicht geben. Es sagt, wenn eine Grenze erreicht ist.",
+  "Das ist kein offizielles Werkzeug und hat nichts mit Mojang, Microsoft, PaperMC, Purpur oder den Machern von spark zu tun."
+ ],
+ "short": "Warum ist mein Minecraft-Server langsam, und was tue ich? Eine klare Antwort, ein Bild davon, was jeden Tick füllt, die Ursachen mit ihren Belegen, Einstellungen für mehr Tempo als Formular mit einem Weg zurück, Messungen vorher und nachher und die langsamen Momente der letzten Tage.",
+ "features": {
+  "See what fills a tick": [
+   "Sehen, was einen Tick füllt",
+   "Der Kasten sind die 50 Millisekunden. Alles nach seinem Ende ist Zeit, die der Server nicht hat. Mit der Tastatur gehst du von Teil zu Teil."
+  ],
+  "Know why": [
+   "Wissen, warum",
+   "Bei jeder Ursache steht, woran sie zu sehen war. Hier steht nichts, was dieser Server nicht gezeigt hat."
+  ],
+  "Change the settings that matter": [
+   "Die Einstellungen ändern, auf die es ankommt",
+   "Bei jeder Einstellung steht, was sie die Spieler kostet. So entscheidest du, was es wert ist."
+  ],
+  "See every change before it is written": [
+   "Jede Änderung sehen, bevor sie geschrieben wird",
+   "Ein fertiger Satz macht immer nur etwas leichter, als es jetzt ist. Kommentare und Zeilen, die wir nicht kennen, bleiben, wie sie sind."
+  ],
+  "Bring it back": [
+   "Zurückholen",
+   "Ein Klick holt die alten Werte zurück. Was jemand seitdem wieder geändert hat, bleibt."
+  ],
+  "Compare before and after": [
+   "Vorher und nachher vergleichen",
+   "Zwei Messungen nebeneinander und was dazwischen geändert wurde. Auf dem Bild wurden die Ticks kürzer, aber die Minuten schwankten unter sich genauso stark. Darum nennt die Seite es keinen Gewinn."
+  ],
+  "See a slow moment again": [
+   "Einen langsamen Moment noch einmal sehen",
+   "Die Linie der letzten Tage und einer ihrer Momente mit allem, was gerade los war. Die Tage und das Protokoll auf diesem Bild sind erfunden, der Balken kommt von einem echten Server."
+  ],
+  "Keep an eye on all servers": [
+   "Alle Server im Blick behalten",
+   "Administratoren sehen, welche Server gerade langsam sind und ob die Maschine selbst voll ist."
+  ]
+ }
+}

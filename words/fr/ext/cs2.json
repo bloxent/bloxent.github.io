@@ -1,0 +1,70 @@
+{
+ "title": "Serveur Counter-Strike 2 sur Pterodactyl : cartes et plugins",
+ "description": "Gérez un serveur CS2 dans Pterodactyl v2 : cartes et modes, server.cfg en formulaire, plugins Metamod et CounterStrikeSharp, admins, exclusion avec motif.",
+ "line": "Cartes, réglages, plugins et admins de CS2 sur une page",
+ "problem": [
+  "Chaque mise à jour de Counter-Strike 2 réécrit `gameinfo.gi` et retire la ligne qui charge Metamod. Les plugins ont disparu, et vous le remarquez quand les joueurs demandent. Les modes, les admins et l'ordre des cartes sont chacun dans un fichier à part.",
+  "Counter-Strike 2 remet cette ligne en un clic, ou tout seul après chaque mise à jour. Cartes, joueurs, réglages du serveur et de chaque mode, plugins et admins sont sur la même page, et une modification de fichier peut être annulée."
+ ],
+ "qa": [
+  [
+   "Pourquoi mes plugins CS2 ne marchent-ils plus après une mise à jour ?",
+   "La mise à jour réécrit `game/csgo/gameinfo.gi` sans la ligne qui charge Metamod. La page le voit et remet la ligne. Un interrupteur le fait tout seul après chaque mise à jour."
+  ],
+  [
+   "Puis-je installer Metamod et CounterStrikeSharp depuis le panel ?",
+   "Oui, et aussi les mettre à jour ou les retirer. Ils viennent de leurs versions publiées sur GitHub. Les plugins viennent d'une version publiée sur GitHub ou de votre propre zip."
+  ],
+  [
+   "Puis-je jouer sur des cartes du Workshop ?",
+   "Oui. Donnez le numéro ou l'adresse d'une carte ou d'une collection. Les cartes que vous aimez restent en favoris avec leur mode."
+  ],
+  [
+   "Puis-je bannir des joueurs ici ?",
+   "Non. Le jeu indique que sa propre commande est réservée au développement, donc personne ne peut promettre qu'elle tient. Les vrais bannissements viennent d'un plugin d'administration pour CounterStrikeSharp. L'exclusion fonctionne."
+  ],
+  [
+   "La page montre-t-elle mes mots de passe ?",
+   "Non. Elle dit seulement si un mot de passe est défini."
+  ]
+ ],
+ "limits": [
+  "Cette extension a été testée avec un jeu simulé, pas avec le vrai. Ce que fait le jeu vient de pages publiques.",
+  "Metamod et CounterStrikeSharp ont vraiment été téléchargés et placés comme prévu, mais pas exécutés.",
+  "Rien ne confirme encore que les commandes de cartes et d'exclusion font sur un vrai serveur ce pour quoi elles sont connues, ni que le jeu suit l'ordre des cartes. Une réponse que la page ne comprend pas est affichée telle quelle.",
+  "Après un redémarrage, l'ordre des cartes a besoin de `+mapgroup mg_panel` dans la commande de démarrage. La page le dit quand il manque.",
+  "Un plugin modifié compte à partir du prochain démarrage.",
+  "Ce n'est pas un outil officiel et il n'a aucun lien avec Valve."
+ ],
+ "short": "Tout ce qu'il faut à un serveur Counter-Strike 2, au même endroit : cartes et modes, joueurs, réglages en formulaire, Metamod et CounterStrikeSharp avec leurs plugins, admins, et la ligne des plugins remise après chaque mise à jour.",
+ "features": {
+  "See how the server is doing": [
+   "Voir comment va le serveur",
+   "La carte, les joueurs et la mémoire sont en haut. En dessous, ce qui demande votre attention, chaque fois avec un bouton qui aide, et si les plugins se chargent."
+  ],
+  "Change the map and set the order": [
+   "Changer de carte et fixer l'ordre",
+   "Les cartes que vous aimez restent en favoris avec leur mode. L'ordre décide de ce qui se joue après un match."
+  ],
+  "Look after the players": [
+   "S'occuper des joueurs",
+   "Qui est en ligne, depuis combien de temps et avec quel ping. Envoyez un message à tous ou excluez quelqu'un avec un motif."
+  ],
+  "Change the settings": [
+   "Changer les réglages",
+   "Cherchez par nom ou par le mot du fichier, pour tout le serveur ou pour un mode. Un mot de passe n'est jamais affiché, seulement s'il est défini."
+  ],
+  "Keep the plugins in order": [
+   "Garder les plugins en ordre",
+   "Metamod et CounterStrikeSharp avec leurs versions, et chaque plugin avec un interrupteur. Ce qui est supprimé est d'abord mis de côté et peut revenir."
+  ],
+  "Say who may do what in the game": [
+   "Dire qui peut faire quoi dans le jeu",
+   "Personnes et groupes avec leurs droits en mots simples. Vous voyez toute la liste avant qu'elle soit enregistrée."
+  ],
+  "Restart with a warning": [
+   "Redémarrer avec un avertissement",
+   "Tout le monde dans le jeu lit d'abord un message."
+  ]
+ }
+}

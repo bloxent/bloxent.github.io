@@ -1,0 +1,29 @@
+{
+ "title": "Servidor de Don't Starve Together en Pterodactyl v2: cuevas",
+ "description": "Herramientas para un servidor de Don't Starve Together en Pterodactyl v2: superficie y cuevas, ajustes como formulario, token de Klei, mods, wipes y bans.",
+ "line": "Superficie y cuevas, ajustes, mods y jugadores",
+ "problem": [
+  "Un mundo de Don't Starve Together tiene dos mitades, la superficie y las cuevas, cada una con sus archivos. A veces solo una de ellas debería empezar de nuevo.",
+  "Don't Starve Together pone los dos mundos, sus ajustes, mods, jugadores y copias en una página. Saves hace wipe solo de la superficie o solo de las cuevas, a mano o por plan, y aparta los archivos viejos en vez de borrarlos."
+ ],
+ "helps": {
+  "dontstarve": "Todo el servidor en una página: ajustes y opciones del mundo como formularios, el token de Klei, mods del Workshop, jugadores, copias, volver atrás en el tiempo y reinicios programados.",
+  "saves": "Mira y copia la partida, y haz wipe de todo, solo de la superficie o solo de las cuevas, a mano o por plan.",
+  "players": "Quién está, con nombre e id. Mensaje, expulsar, banear por un tiempo, y las listas de administradores, whitelist y bans."
+ },
+ "qa": [
+  [
+   "¿Puedo reiniciar solo las cuevas?",
+   "Sí. Eliges entre todo, la superficie y las cuevas, y ves qué archivos se mueven antes de pulsar."
+  ],
+  [
+   "¿Puedo levantar un ban con el servidor en marcha?",
+   "No. En este juego, levantar bans y cambiar las listas se hace con el servidor apagado."
+  ]
+ ],
+ "limits": [
+  "Don't Starve Together se probó en un panel y un nodo reales con un juego simulado, no con el real.",
+  "Saves se probó en un panel y un nodo reales con archivos inventados en los sitios documentados, no con un servidor real de este juego. Mira tu lista de partidas antes del primer wipe.",
+  "Players se hizo a partir de documentos y se probó contra servidores simulados de este juego, no contra uno real. Cuando una respuesta no es como está documentada, la página muestra las líneas tal como llegaron."
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "title": "Let users create their own servers in Pterodactyl: Creator",
+ "description": "People make their own game servers in Pterodactyl v2 within the share of memory, processor and disk you give them. Only what runs counts, if you like.",
+ "line": "Free servers for your people, within a share you set",
+ "problem": [
+  "Somebody wants to try a game, so you make a server for them. Next week another one, with other sizes. Half of them stand still and still hold the memory you gave them, and every wish lands on your desk.",
+  "With Creator people make their servers themselves, from the games you open and within the share you set. If you like, only what runs counts: somebody with 8 GB may keep five servers and run those that fit. The page shows what is left while they choose."
+ ],
+ "qa": [
+  [
+   "Can I give different people different amounts?",
+   "Yes. A share can be for everybody, for new accounts, for a role or for one person. The most specific one counts, and it can have an end."
+  ],
+  [
+   "What happens when somebody starts one server too many?",
+   "The page says so and asks which running one may go off. It stops that one in the normal way and then starts the other."
+  ],
+  [
+   "Can people get around the limit through the console or an API key?",
+   "No. The node asks the panel before every start, whichever way it comes. A container somebody starts by hand on the machine is noticed within a minute and stopped."
+  ],
+  [
+   "Can I look at each wish first?",
+   "Yes. Switch it on, and every new server waits for your yes. Its share is kept meanwhile."
+  ],
+  [
+   "Are servers deleted when a share ends?",
+   "Only if you switched that on, only what no longer fits, and only after a warning at least three days before."
+  ]
+ ],
+ "limits": [
+  "Hundreds of people at the same time were not tried. Tried were up to seven orders of one person and three starts at the same moment.",
+  "It was tried with one real node, not with several machines, and with a small pretended game server in place of real games.",
+  "E-mails and messages in Zrzur were checked as texts, but none was sent.",
+  "You can promise more memory than a node has. When it is full, the last start is refused, and the overview tells you before how far you have gone.",
+  "A disk never becomes smaller than the files on it.",
+  "Files copied along with a server are copied as they are, also with passwords in them."
+ ],
+ "features": {
+  "Say how much, and with which start values": [
+   "Say how much, and with which start values",
+   "Each game has a smallest, a starting and a largest size. You decide which values are fixed and which people fill in."
+  ],
+  "See who has what": [
+   "See who has what",
+   "Every person with their servers, memory and disk."
+  ]
+ }
+}

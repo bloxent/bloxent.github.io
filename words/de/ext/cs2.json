@@ -1,0 +1,70 @@
+{
+ "title": "Counter-Strike-2-Server in Pterodactyl: Karten, Plugins, Admins",
+ "description": "CS2-Server in Pterodactyl v2: Karten und Modi, server.cfg als Formular, Metamod und CounterStrikeSharp mit ihren Plugins, Admins und Kick mit Grund.",
+ "line": "Karten, Einstellungen, Plugins und Admins für CS2 auf einer Seite",
+ "problem": [
+  "Jedes Update von Counter-Strike 2 schreibt `gameinfo.gi` neu und wirft die Zeile hinaus, die Metamod lädt. Die Plugins sind weg, und du merkst es, wenn Spieler nachfragen. Modi, Admins und die Reihenfolge der Karten liegen jeweils in einer eigenen Datei.",
+  "Counter-Strike 2 setzt die Zeile mit einem Klick zurück, oder nach jedem Update von selbst. Karten, Spieler, Einstellungen für den Server und für jeden Modus, Plugins und Admins stehen auf derselben Seite, und Änderungen an Dateien lassen sich zurücknehmen."
+ ],
+ "qa": [
+  [
+   "Warum gehen meine CS2-Plugins nach einem Update nicht mehr?",
+   "Das Update schreibt `game/csgo/gameinfo.gi` neu, ohne die Zeile, die Metamod lädt. Die Seite sieht das und setzt die Zeile zurück. Ein Schalter erledigt es nach jedem Update von selbst."
+  ],
+  [
+   "Kann ich Metamod und CounterStrikeSharp im Panel installieren?",
+   "Ja, und auch aktualisieren oder entfernen. Sie kommen aus ihren Releases bei GitHub. Plugins kommen aus einem Release bei GitHub oder aus deiner eigenen Zip-Datei."
+  ],
+  [
+   "Kann ich Karten aus dem Workshop spielen?",
+   "Ja. Gib die Nummer oder die Adresse einer Karte oder einer Sammlung an. Karten, die du magst, bleiben mit ihrem Modus als Favoriten."
+  ],
+  [
+   "Kann ich hier Spieler bannen?",
+   "Nein. Das Spiel bezeichnet seinen eigenen Befehl dafür als nur für die Entwicklung gedacht, also kann niemand versprechen, dass er hält. Richtige Bans bringt ein Admin-Plugin für CounterStrikeSharp mit. Kicken geht."
+  ],
+  [
+   "Zeigt die Seite meine Passwörter?",
+   "Nein. Sie sagt nur, ob eines gesetzt ist."
+  ]
+ ],
+ "limits": [
+  "Diese Erweiterung wurde mit einem nachgestellten Spiel ausprobiert, nicht mit dem echten. Was das Spiel tut, stammt aus öffentlichen Seiten.",
+  "Metamod und CounterStrikeSharp wurden wirklich heruntergeladen und wie erwartet abgelegt, aber nicht ausgeführt.",
+  "Ob die Befehle für Karten und Kicks auf einem echten Server tun, wofür sie bekannt sind, und ob das Spiel der Reihenfolge der Karten folgt, ist nicht bestätigt. Eine Antwort, die die Seite nicht versteht, zeigt sie so, wie sie kam.",
+  "Nach einem Neustart braucht die Reihenfolge der Karten `+mapgroup mg_panel` im Startbefehl. Fehlt es, sagt die Seite das.",
+  "Ein geändertes Plugin zählt ab dem nächsten Start.",
+  "Das ist kein offizielles Werkzeug und hat nichts mit Valve zu tun."
+ ],
+ "short": "Alles, was ein Counter-Strike-2-Server braucht, an einem Ort: Karten und Modi, Spieler, Einstellungen als Formular, Metamod und CounterStrikeSharp mit ihren Plugins, Admins und nach jedem Update die Zeile für die Plugins zurück.",
+ "features": {
+  "See how the server is doing": [
+   "Sehen, wie es dem Server geht",
+   "Oben stehen Karte, Spieler und Arbeitsspeicher. Darunter steht, was Aufmerksamkeit braucht, jeweils mit einem Knopf, der hilft, und ob die Plugins laden."
+  ],
+  "Change the map and set the order": [
+   "Karte wechseln und Reihenfolge festlegen",
+   "Karten, die du magst, bleiben mit ihrem Modus als Favoriten. Die Reihenfolge entscheidet, was nach einem Match gespielt wird."
+  ],
+  "Look after the players": [
+   "Sich um die Spieler kümmern",
+   "Wer online ist, wie lange schon und mit welchem Ping. Schick allen eine Nachricht oder kicke jemanden mit Grund."
+  ],
+  "Change the settings": [
+   "Einstellungen ändern",
+   "Suche nach dem Namen oder nach dem Wort in der Datei, für den ganzen Server oder für einen Modus. Ein Passwort wird nie gezeigt, nur ob eines gesetzt ist."
+  ],
+  "Keep the plugins in order": [
+   "Plugins in Ordnung halten",
+   "Metamod und CounterStrikeSharp mit ihren Versionen und jedes Plugin mit einem Schalter. Gelöschtes wird erst zur Seite gelegt und kann zurückkommen."
+  ],
+  "Say who may do what in the game": [
+   "Festlegen, wer im Spiel was darf",
+   "Personen und Gruppen mit ihren Rechten in klaren Worten. Du siehst die ganze Liste, bevor sie gespeichert wird."
+  ],
+  "Restart with a warning": [
+   "Neustart mit Warnung",
+   "Alle im Spiel lesen vorher eine Nachricht."
+  ]
+ }
+}

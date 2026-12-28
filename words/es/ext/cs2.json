@@ -1,0 +1,70 @@
+{
+ "title": "Servidor de Counter-Strike 2 en Pterodactyl: mapas y plugins",
+ "description": "Lleva un servidor de CS2 en Pterodactyl v2: mapas y modos, server.cfg como formulario, plugins de Metamod y CounterStrikeSharp, administradores y kick con motivo.",
+ "line": "Mapas, ajustes, plugins y administradores de CS2 en una página",
+ "problem": [
+  "Cada actualización de Counter-Strike 2 escribe `gameinfo.gi` de nuevo y quita la línea que carga Metamod. Los plugins desaparecen, y te das cuenta cuando los jugadores preguntan. Los modos, los administradores y el orden de los mapas están cada uno en su propio archivo.",
+  "Counter-Strike 2 repone esa línea con un clic, o sin que hagas nada tras cada actualización. Mapas, jugadores, ajustes del servidor y de cada modo, plugins y administradores están en la misma página, y un cambio en un archivo se puede deshacer."
+ ],
+ "qa": [
+  [
+   "¿Por qué dejan de funcionar mis plugins de CS2 tras una actualización?",
+   "La actualización escribe `game/csgo/gameinfo.gi` de nuevo, sin la línea que carga Metamod. La página lo ve y repone la línea. Un interruptor lo hace solo tras cada actualización."
+  ],
+  [
+   "¿Puedo instalar Metamod y CounterStrikeSharp desde el panel?",
+   "Sí, y también actualizarlos o quitarlos. Vienen de sus versiones publicadas en GitHub. Los plugins vienen de una versión publicada en GitHub o de tu propio zip."
+  ],
+  [
+   "¿Puedo jugar en mapas del Workshop?",
+   "Sí. Da el número o la dirección de un mapa o de una colección. Los mapas que te gustan quedan como favoritos con su modo."
+  ],
+  [
+   "¿Puedo banear jugadores aquí?",
+   "No. El juego marca su propio comando como solo para desarrollo, así que nadie puede prometer que funcione. Los bans de verdad llegan con un plugin de administración para CounterStrikeSharp. Expulsar sí funciona."
+  ],
+  [
+   "¿Muestra la página mis contraseñas?",
+   "No. Solo dice si hay una puesta."
+  ]
+ ],
+ "limits": [
+  "Esta extensión se probó con un juego simulado, no con el real. Lo que hace el juego se tomó de páginas públicas.",
+  "Metamod y CounterStrikeSharp se descargaron de verdad y quedaron colocados como se esperaba, pero no se ejecutaron.",
+  "No está confirmado que los comandos de mapas y expulsiones hagan en un servidor real aquello por lo que se conocen, ni que el juego siga el orden de los mapas. Una respuesta que la página no entiende se muestra tal como llegó.",
+  "Tras un reinicio, el orden de los mapas necesita `+mapgroup mg_panel` en el comando de inicio. La página lo dice cuando falta.",
+  "Un plugin cambiado cuenta desde el próximo arranque.",
+  "No es una herramienta oficial y no tiene nada que ver con Valve."
+ ],
+ "short": "Todo lo que necesita un servidor de Counter-Strike 2 en un solo lugar: mapas y modos, jugadores, ajustes como formulario, Metamod y CounterStrikeSharp con sus plugins, administradores y la línea de los plugins de vuelta tras cada actualización.",
+ "features": {
+  "See how the server is doing": [
+   "Mira cómo está el servidor",
+   "Arriba están el mapa, los jugadores y la memoria. Debajo, lo que necesita atención, cada cosa con un botón que ayuda, y si los plugins cargan."
+  ],
+  "Change the map and set the order": [
+   "Cambia el mapa y pon el orden",
+   "Los mapas que te gustan quedan como favoritos con su modo. El orden decide qué se juega después de una partida."
+  ],
+  "Look after the players": [
+   "Cuida de los jugadores",
+   "Quién está, desde hace cuánto y con qué ping. Manda un mensaje a todos o expulsa a alguien con un motivo."
+  ],
+  "Change the settings": [
+   "Cambia los ajustes",
+   "Busca por nombre o por la palabra del archivo, para todo el servidor o para un modo. Una contraseña nunca se muestra, solo si está puesta."
+  ],
+  "Keep the plugins in order": [
+   "Mantén los plugins en orden",
+   "Metamod y CounterStrikeSharp con sus versiones, y cada plugin con un interruptor. Lo que se borra se aparta primero y puede volver."
+  ],
+  "Say who may do what in the game": [
+   "Di quién puede hacer qué en el juego",
+   "Personas y grupos con sus permisos en palabras sencillas. Ves la lista entera antes de guardarla."
+  ],
+  "Restart with a warning": [
+   "Reinicia con un aviso",
+   "Todos en el juego leen antes un mensaje."
+  ]
+ }
+}

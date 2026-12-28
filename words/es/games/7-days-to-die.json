@@ -1,12 +1,13 @@
 {
- "title": "Servidor de 7 Days to Die en Pterodactyl v2: partidas y jugadores",
- "description": "Herramientas para un servidor de 7 Days to Die en Pterodactyl v2: mira, copia, cambia y haz wipe de partidas a mano o por plan, y jugadores con kick y ban temporal.",
- "line": "Partidas y jugadores de un servidor de 7 Days to Die",
+ "title": "Servidor de 7 Days to Die en Pterodactyl v2: ajustes y mods",
+ "description": "Herramientas para un servidor de 7 Days to Die en Pterodactyl v2: ajustes como formulario, partidas, mundos aleatorios, mods, bans y reinicios sin luna de sangre.",
+ "line": "Ajustes, partidas, mods y jugadores en un solo lugar",
  "problem": [
-  "En 7 Days to Die una partida pertenece a un mundo y a un nombre, y los dos tienen que ser correctos para que un wipe acierte con la carpeta.",
-  "Saves las encuentra, muestra cuál está en uso y aparta la vieja en vez de borrarla. Players se ocupa de la gente."
+  "En 7 Days to Die una partida pertenece a un mundo y a un nombre, y los dos tienen que ser correctos para que un wipe acierte con la carpeta. Los ajustes están en un largo archivo XML.",
+  "7 Days to Die pone ajustes, jugadores, mundos, mods y reinicios en una página. Saves hace wipes por plan y aparta la partida vieja en vez de borrarla. Players guarda un historial de la gente."
  ],
  "helps": {
+  "sevendays": "Todo el servidor en una página: cada ajuste como formulario, jugadores y bans, partidas, mundos aleatorios nuevos, mods y reinicios que esquivan la luna de sangre.",
   "saves": "Cada partida como mundo y nombre, con tamaño y fecha. Cambia, copia, descarga y haz wipe a mano o el día que elijas.",
   "players": "Quién está, con nombre, id y ping. Mensaje, expulsar, banear por un tiempo y levantar el ban."
  },
@@ -21,6 +22,7 @@
   ]
  ],
  "limits": [
+  "7 Days to Die se probó en un panel y un nodo reales con un juego simulado, no con el real.",
   "Saves se probó en un panel y un nodo reales con archivos inventados en los sitios documentados, no con un servidor real de este juego. Mira tu lista de partidas antes del primer wipe.",
   "Players se hizo a partir de documentos y se probó contra servidores simulados de este juego, no contra uno real. Cuando una respuesta no es como está documentada, la página muestra las líneas tal como llegaron."
  ]

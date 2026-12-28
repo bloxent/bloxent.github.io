@@ -1,0 +1,74 @@
+{
+ "title": "Pourquoi mon serveur Minecraft lag ? Réponses dans Pterodactyl",
+ "description": "Trouvez dans Pterodactyl v2 pourquoi un serveur Minecraft lag : ce qui remplit chaque tick, les causes avec preuves, des réglages en formulaire, avant et après.",
+ "line": "Pourquoi votre serveur Minecraft est lent, et quoi faire",
+ "problem": [
+  "Le serveur saccade, et chacun a son idée : trop de créatures, un plugin, la mémoire. Vous changez dix réglages trouvés dans une liste quelque part, sans savoir si l'un d'eux a aidé.",
+  "Lag montre un tick comme une barre de 50 millisecondes et ce qui la remplit : les créatures, les chunks, chaque plugin ou mod par son nom. Les causes sont en dessous, avec ce qui a été vu sur votre serveur. Vous changez des réglages avec retour en arrière, et vous mesurez avant et après."
+ ],
+ "qa": [
+  [
+   "Comment trouver le plugin qui ralentit mon serveur ?",
+   "Avec Paper et Purpur, et partout où spark est installé, un examen plus poussé montre chaque plugin ou mod avec sa part du tick."
+  ],
+  [
+   "Quels réglages change-t-il ?",
+   "30 réglages de `server.properties`, `bukkit.yml`, `spigot.yml`, Paper et Purpur. Chacun dit ce qu'il coûte aux joueurs. Vous voyez la liste avant que quoi que ce soit soit écrit, et un clic remet les anciennes valeurs."
+  ],
+  [
+   "De combien mon serveur sera-t-il plus rapide ?",
+   "Personne ne peut le promettre. Mesurez quelques minutes, changez quelque chose et mesurez encore. La page dit quand la différence n'est que du hasard."
+  ],
+  [
+   "Et si le serveur va bien mais que des joueurs laguent ?",
+   "Alors la page le dit. Le problème vient de la connexion ou de l'ordinateur du joueur."
+  ],
+  [
+   "Un rapport spark est-il envoyé quelque part ?",
+   "Non. Le résultat reste un fichier sur votre serveur, il est lu puis supprimé. La page n'interroge aucun service extérieur."
+  ]
+ ],
+ "limits": [
+  "Testé avec de vrais serveurs : Paper 26.4.1 et 1.21.11 et le serveur de base 26.4.1. Les créatures et la charge venaient de commandes, sans vrais joueurs.",
+  "Folia, Purpur, Spigot, Forge, NeoForge, Fabric et Quilt n'ont pas été testés pour de vrai. Si leurs réponses sont différentes, la page dit qu'elle n'a pas reçu de chiffres.",
+  "Ce qui remplit un tick n'est montré que là où spark le dit. Sans lui, vous voyez les ticks et leur durée.",
+  "Rien ne change tout seul. Les ensembles tout prêts et la limite entre bien et lent sont notre propre choix.",
+  "Il ne peut pas donner plus de mémoire ou de processeur à un serveur. Il dit quand une limite est atteinte.",
+  "Ce n'est pas un outil officiel et il n'a aucun lien avec Mojang, Microsoft, PaperMC, Purpur ou les auteurs de spark."
+ ],
+ "short": "Pourquoi mon serveur Minecraft est-il lent, et que faire ? Une réponse claire, une image de ce qui remplit chaque tick, les causes avec leurs preuves, des réglages de vitesse en formulaire avec retour en arrière, des mesures avant et après, et les moments lents des derniers jours.",
+ "features": {
+  "See what fills a tick": [
+   "Voir ce qui remplit un tick",
+   "Le cadre, ce sont les 50 millisecondes. Tout ce qui dépasse est du temps que le serveur n'a pas. Au clavier, vous passez d'une partie à l'autre."
+  ],
+  "Know why": [
+   "Savoir pourquoi",
+   "Chaque cause dit comment elle a été vue. Il n'y a rien ici que ce serveur n'ait montré."
+  ],
+  "Change the settings that matter": [
+   "Changer les réglages qui comptent",
+   "Chaque réglage dit ce qu'il coûte aux joueurs. À vous de décider ce qui en vaut la peine."
+  ],
+  "See every change before it is written": [
+   "Voir chaque changement avant qu'il soit écrit",
+   "Un ensemble tout prêt ne fait qu'alléger ce qui est là. Les commentaires et les lignes que nous ne connaissons pas restent tels quels."
+  ],
+  "Bring it back": [
+   "Revenir en arrière",
+   "Un clic remet les anciennes valeurs. Ce que quelqu'un a encore changé depuis reste."
+  ],
+  "Compare before and after": [
+   "Comparer avant et après",
+   "Deux mesures côte à côte, avec ce qui a changé entre elles. Sur l'image, les ticks sont devenus plus courts, mais les minutes variaient tout autant entre elles. La page ne parle donc pas de gain."
+  ],
+  "See a slow moment again": [
+   "Revoir un moment lent",
+   "La ligne des derniers jours, et un de ses moments avec tout ce qui se passait. Les jours et le journal de cette image sont inventés, la barre vient d'un vrai serveur."
+  ],
+  "Keep an eye on all servers": [
+   "Garder un œil sur tous les serveurs",
+   "Les administrateurs voient quels serveurs sont lents en ce moment et si la machine elle-même est pleine."
+  ]
+ }
+}

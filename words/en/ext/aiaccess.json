@@ -1,0 +1,49 @@
+{
+ "title": "Claude Code for your Pterodactyl servers through MCP",
+ "description": "Let Claude Code or another AI program work on your servers in Pterodactyl v2 through MCP, with your rights, a level you choose and a list of every step.",
+ "line": "Let your own AI program work on your servers, step by step",
+ "problem": [
+  "An AI program can read a log and tell you why a server does not start. To let it help, you copy lines back and forth, or you hand over a key that opens everything and hope for the best.",
+  "AI access connects the program you already use to your panel. It never has more rights than you, works only on the servers you choose, and every step stands in a list. What is not known to be harmless waits until you press in the panel."
+ ],
+ "qa": [
+  [
+   "Do I need an account or a key with you?",
+   "No. There is no AI in the extension and no key of ours. You connect the AI program you already use."
+  ],
+  [
+   "Can the AI delete my server?",
+   "Not by itself. Deleting a server always waits for your press, and only administrators can open that level at all. Deleting files and backups waits too, unless you switch that off for a connection."
+  ],
+  [
+   "Does it see my passwords?",
+   "Passwords, tokens, keys, IP and e-mail addresses are covered before anything goes to the program. Covering finds the usual shapes, not every secret, so close files with secrets."
+  ],
+  [
+   "Which programs work with it?",
+   "Claude Code, with one line to copy, and others that speak MCP. Programs without a browser get a key that ends by itself."
+  ],
+  [
+   "What does it need?",
+   "Pterodactyl v2 with PHP 8.4 and a panel address that begins with `https`. After the installation it is off until the owner switches it on."
+  ]
+ ],
+ "limits": [
+  "No AI has worked through it yet. Claude Code signs in, connects and finds the tools, but the three real tasks were done by a test program with the same tools.",
+  "What you let the program see goes to its maker or to its model.",
+  "It cannot protect you from a press you did not read, from a plugin that is bad itself, or from bad advice. Let the program make a backup first.",
+  "If you switch on \"Do not ask me first\" for a connection, nobody looks at each step any more.",
+  "Programs that want to be called back at an address of their own kind, such as `cursor://`, are refused. Use a key there.",
+  "Some web servers hide the place where programs look for the sign-in. The page of the owner shows the lines to add for nginx."
+ ],
+ "features": {
+  "Connect Claude Code with one line": [
+   "Connect Claude Code with one line",
+   "Open **AI access** in your account, copy the line, run it in a terminal and type `/mcp` in Claude Code. Your browser opens. For other programs there is an address to enter, and for programs without a browser a key. You see it once; it ends by itself and can be tied to IP addresses."
+  ],
+  "See every step on a server, and take it back": [
+   "See every step on a server, and take it back",
+   "The list fills while the program works. Most steps can be taken back."
+  ]
+ }
+}

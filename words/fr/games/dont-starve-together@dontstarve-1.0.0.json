@@ -1,0 +1,29 @@
+{
+ "title": "Serveur Don't Starve Together sur Pterodactyl v2 : grottes",
+ "description": "Outils pour un serveur Don't Starve Together sur Pterodactyl v2 : surface et grottes, réglages en formulaire, jeton Klei, mods du Workshop, wipes, bannis.",
+ "line": "Surface et grottes, réglages, mods et joueurs",
+ "problem": [
+  "Un monde de Don't Starve Together a deux moitiés, la surface et les grottes, chacune avec ses fichiers. Parfois, une seule des deux doit repartir de zéro.",
+  "Don't Starve Together met les deux mondes, leurs réglages, les mods, les joueurs et les copies sur une page. Saves wipe seulement la surface ou seulement les grottes, à la main ou selon un plan, et met les anciens fichiers de côté au lieu de les supprimer."
+ ],
+ "helps": {
+  "dontstarve": "Tout le serveur sur une page : réglages et options du monde en formulaires, le jeton Klei, mods du Workshop, joueurs, copies, retour en arrière et redémarrages prévus.",
+  "saves": "Voir et copier la sauvegarde, et tout wiper, ou seulement la surface ou les grottes, à la main ou selon un plan.",
+  "players": "Qui est en ligne, avec nom et identifiant. Message, exclusion, bannissement temporaire, et les listes des admins, de la liste blanche et des bannis."
+ },
+ "qa": [
+  [
+   "Puis-je réinitialiser seulement les grottes ?",
+   "Oui. Vous choisissez entre tout, la surface et les grottes, et vous voyez quels fichiers sont déplacés avant de cliquer."
+  ],
+  [
+   "Puis-je lever un bannissement pendant que le serveur tourne ?",
+   "Non. Pour ce jeu, le débannissement et les listes se modifient serveur éteint."
+  ]
+ ],
+ "limits": [
+  "Don't Starve Together a été testé sur un vrai panel et un vrai nœud avec un jeu simulé, pas avec le vrai.",
+  "Saves a été testé sur un vrai panel et un vrai nœud, avec des fichiers inventés aux emplacements documentés, pas avec un vrai serveur de ce jeu. Vérifiez votre liste de sauvegardes avant le premier wipe.",
+  "Players a été construit d'après des documentations et testé avec des serveurs simulés de ce jeu, pas avec un vrai. Quand une réponse ne ressemble pas à ce qui est documenté, la page affiche les lignes telles qu'elles sont arrivées."
+ ]
+}

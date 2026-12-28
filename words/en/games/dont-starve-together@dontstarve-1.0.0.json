@@ -1,0 +1,29 @@
+{
+ "title": "Don't Starve Together server on Pterodactyl v2: caves, mods",
+ "description": "Tools for a Don't Starve Together server on Pterodactyl v2: surface and caves, settings as a form, Klei token, Workshop mods, wipes with a way back, bans.",
+ "line": "Surface and caves, settings, mods and players",
+ "problem": [
+  "A world in Don't Starve Together has two halves, the surface and the caves, each with files of its own. Sometimes only one of them should start anew.",
+  "Don't Starve Together puts both worlds, their settings, mods, players and copies on one page. Saves wipes only the surface or only the caves, by hand or by plan, and moves the old files aside instead of deleting them."
+ ],
+ "helps": {
+  "dontstarve": "The whole server on one page: settings and world options as forms, the Klei token, Workshop mods, players, copies, going back in time and planned restarts.",
+  "saves": "See and copy the save, and wipe everything, only the surface or only the caves, by hand or by plan.",
+  "players": "Who is on with name and id. Message, kick, ban for a time, and the lists of admins, whitelist and bans."
+ },
+ "qa": [
+  [
+   "Can I reset only the caves?",
+   "Yes. You choose between everything, the surface and the caves, and see which files are moved before you press."
+  ],
+  [
+   "Can I lift a ban while the server runs?",
+   "No. For this game unban and the lists are changed while the server is off."
+  ]
+ ],
+ "limits": [
+  "Don't Starve Together was tried on a real panel and node with a pretended game, not with the real one.",
+  "Saves was tried on a real panel and node with made-up files in the documented places, not with a real server of this game. Look at your list of saves before the first wipe.",
+  "Players was built from documents and tried against pretended servers of this game, not against a real one. When an answer looks different from what is documented, the page shows the lines as they came."
+ ]
+}

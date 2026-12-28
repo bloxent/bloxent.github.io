@@ -1,0 +1,74 @@
+{
+ "title": "7 Days to Die sur Pterodactyl : réglages, mondes et mods",
+ "description": "Gérez un serveur 7 Days to Die dans Pterodactyl v2 : serverconfig.xml en formulaire, joueurs, parties, mondes aléatoires, mods, redémarrages hors lune de sang.",
+ "line": "Réglages, joueurs, mondes et mods sur une page",
+ "problem": [
+  "Un serveur 7 Days to Die se règle dans un long fichier XML, et certaines lignes commencent une autre partie quand on les change. Et un redémarrage prévu ne se demande pas si la horde est à la porte.",
+  "7 Days to Die fait de ce fichier un formulaire et signale les réglages qui commencent une autre partie. Vous voyez chaque changement avant qu'il soit écrit. Joueurs, parties, mondes aléatoires et mods sont sur la même page, et un redémarrage prévu ne tombe jamais dans la nuit de la lune de sang."
+ ],
+ "qa": [
+  [
+   "Le serveur peut-il redémarrer tout seul sans gâcher la lune de sang ?",
+   "Oui. Les redémarrages ont lieu à heures fixes, avec un avertissement et une copie du monde. Celui qui tomberait dans la nuit de la horde attend le matin."
+  ],
+  [
+   "Dois-je modifier `serverconfig.xml` moi-même ?",
+   "Non. Chaque ligne de votre fichier est dans le formulaire, avec recherche, limites et explications. Le fichier d'avant un changement peut revenir."
+  ],
+  [
+   "Puis-je commencer un nouveau monde aléatoire et garder l'ancien ?",
+   "Oui. Choisissez une graine et une taille. La partie actuelle reste et peut être choisie à nouveau."
+  ],
+  [
+   "Comment installer des mods ?",
+   "Depuis un zip ou une adresse. La page dit quand un mod a été fait pour une autre version, et quand il contient un programme qui demande en général de couper EasyAntiCheat."
+  ],
+  [
+   "Puis-je bannir quelqu'un pour quelques jours ?",
+   "Oui, un bannissement peut avoir une fin. Vous pouvez aussi exclure, mettre sur la liste blanche, nommer des administrateurs, téléporter et donner des objets."
+  ]
+ ],
+ "limits": [
+  "Cette version n'a pas été testée avec le vrai jeu. Elle l'a été sur un vrai panel et un vrai nœud, avec un jeu simulé qui répond comme le montrent des guides et des journaux d'autres personnes.",
+  "Ce qui a besoin du jeu en marche passe par la console du panel. Si Telnet est coupé, seuls marchent encore les réglages, les mondes, les mods et les listes quand le serveur est éteint.",
+  "Quand `BloodMoonRange` n'est pas à 0, seul le jeu connaît la nuit exacte. Les redémarrages prévus évitent alors toutes les nuits.",
+  "On ne peut pas réinitialiser une seule zone de la carte, et un monde venu d'ailleurs doit être envoyé avec le gestionnaire de fichiers.",
+  "Un serveur qui ne s'arrête pas en dix minutes n'est jamais tué. La page abandonne et le dit.",
+  "Ce n'est pas un outil officiel et il n'a aucun lien avec The Fun Pimps, les créateurs du jeu."
+ ],
+ "short": "Tout ce qu'il faut à un serveur 7 Days to Die, au même endroit : chaque réglage en formulaire, joueurs, bannissements et admins, parties avec retour en arrière, nouveaux mondes aléatoires, mods, et des redémarrages qui évitent la lune de sang.",
+ "features": {
+  "See how the server is doing": [
+   "Voir comment va le serveur",
+   "Qui est en ligne, le jour et l'heure dans le jeu, et le temps qui reste avant la prochaine lune de sang. En dessous, en phrases, ce qui mérite un coup d'œil, avec un bouton qui y mène."
+  ],
+  "Change the settings": [
+   "Changer les réglages",
+   "Chaque ligne de votre `serverconfig.xml`, en groupes et avec une recherche. Vous voyez les limites, la valeur habituelle et une explication quand le nom ne dit pas tout."
+  ],
+  "See every change before it is written": [
+   "Voir chaque changement avant qu'il soit écrit",
+   "Ce qui était et ce qui sera, côte à côte. Puis choisissez : redémarrer maintenant avec un avertissement, ou attendre le prochain démarrage."
+  ],
+  "Look after the players": [
+   "S'occuper des joueurs",
+   "Qui est en ligne, avec niveau, santé et ping. Envoyez un message, excluez, bannissez avec une fin, téléportez ou donnez un objet. En dessous : administrateurs, liste blanche et bannissements."
+  ],
+  "Keep saved games apart": [
+   "Bien séparer les parties",
+   "Chaque partie avec son monde et sa taille, les mondes aléatoires, et des copies à remettre ou à emporter. Ce que vous supprimez devient aussi une copie."
+  ],
+  "Begin a new game": [
+   "Commencer une nouvelle partie",
+   "Sur un nouveau monde aléatoire, avec une graine et une taille, ou sur un monde déjà là. La partie actuelle reste et peut être choisie à nouveau."
+  ],
+  "Add and switch mods": [
+   "Ajouter et activer des mods",
+   "Le nom, la version et l'auteur viennent du mod lui-même. La page dit quand un mod a été fait pour une autre version du jeu."
+  ],
+  "Restart, but never during a blood moon": [
+   "Redémarrer, mais jamais pendant une lune de sang",
+   "Des heures fixes, avec un avertissement et une copie du monde. Un redémarrage qui tomberait dans la nuit de la horde attend le matin."
+  ]
+ }
+}

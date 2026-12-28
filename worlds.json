@@ -5,7 +5,7 @@
  "helper": "meadow:3", "importer": "route", "insights": "orbit", "languages": "isle:5", "library": "keep", "logs": "outpost", "news": "avenue",
  "node": "orbit:2", "pages": "farm", "plans": "circuit", "proxy": "avenue:2", "roost": "fjord", "saves": "keep:2", "scanner": "outpost:2",
  "seasons": "fjord:3", "shop": "avenue:3", "signin": "city:2", "signup": "meadow:4", "splitter": "isle:8", "staff": "keep:3", "starter": "farm:2",
- "subdomains": "route:2", "support": "signal:3", "trash": "reef", "zrzurbot": "orbit:3", "backups-plus": "harbour:3", "databases-plus": "harbour:4",
+ "subdomains": "route:2", "support": "signal:3", "trash": "reef", "zrzurbot": "orbit:3", "valheim": "fjord", "sevendays": "wastes:6", "dontstarve": "haunt", "cs2": "outpost:4", "garrysmod": "tinker:4", "lag": "blocks:6", "aiaccess": "signal:6", "creator": "tinker:5", "backups-plus": "harbour:3", "databases-plus": "harbour:4",
  "game-minecraft": "blocks:7", "game-minecraft-bedrock": "blocks:9", "game-rust": "wastes:4", "game-ark": "isle:3", "game-fivem": "city:4", "game-satisfactory": "works:5",
  "game-project-zomboid": "deadtown:2", "game-palworld": "meadow:6", "game-valheim": "fjord:5", "game-terraria": "cavern:2", "game-7-days-to-die": "deadtown:5",
  "game-dont-starve-together": "haunt", "game-conan-exiles": "wastes:8",

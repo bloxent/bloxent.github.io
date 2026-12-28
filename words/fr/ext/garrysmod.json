@@ -1,0 +1,74 @@
+{
+ "title": "Serveur Garry's Mod sur Pterodactyl : addons, erreurs Lua, ULX",
+ "description": "Gérez un serveur Garry's Mod dans Pterodactyl v2 : erreurs Lua par addon, contenu du Workshop pour les joueurs, server.cfg en formulaire, ULX, redémarrages prévus.",
+ "line": "Addons, erreurs Lua, bannissements et réglages sur une page",
+ "problem": [
+  "Les joueurs voient des carrés violets et des modèles ERROR, et personne ne sait quel addon est en cause. La console est pleine d'erreurs Lua. Pour trouver la raison, il faut fouiller des dossiers, une collection du Workshop et une liste écrite à la main.",
+  "Garry's Mod regroupe les erreurs Lua par addon et propose une explication pour chacune. Il trouve les addons dont les modèles, images ou sons n'arrivent pas aux joueurs et écrit la liste de téléchargement en un clic. Réglages, cartes, bannissements et ULX sont là aussi."
+ ],
+ "qa": [
+  [
+   "Comment supprimer les carrés violets et les modèles ERROR ?",
+   "La page regarde dans vos addons et dit lesquels ont du contenu que les joueurs ne reçoivent pas. Un clic les met sur la liste de ce que les joueurs téléchargent."
+  ],
+  [
+   "Puis-je installer DarkRP et ULX ?",
+   "Oui. DarkRP s'installe en un clic, avec l'addon où vont ses réglages. ULib et ULX viennent des projets de leurs auteurs."
+  ],
+  [
+   "Les bannissements marchent-ils sans ULX ?",
+   "Oui, mais le jeu lui-même ne garde ni noms ni motifs, et les bannissements avec une fin disparaissent après un redémarrage. Avec ULX, ils ont un nom et un motif."
+  ],
+  [
+   "Puis-je copier l'argent et les rangs de mes joueurs ?",
+   "Oui. Les copies contiennent `garrysmod/data` et `sv.db`, où se trouvent l'argent, les rangs et les bannissements, et peuvent être remises."
+  ],
+  [
+   "Quels addons puis-je ajouter ?",
+   "Des addons seuls et une collection du Workshop, des projets de GitHub et votre propre archive. Ceux en dossiers peuvent être désactivés, mis à jour et supprimés."
+  ]
+ ],
+ "limits": [
+  "Seul un jeu simulé a été utilisé, jamais le vrai. De vrais joueurs, un vrai téléchargement du Workshop, et ULX et DarkRP en marche n'ont pas été testés.",
+  "Les mots de certaines réponses du jeu viennent de descriptions courantes. Une réponse que la page ne comprend pas est affichée telle quelle.",
+  "Si le serveur garde ses fichiers du Workshop ailleurs que d'habitude, la page ne peut pas dire quels addons ont du contenu. La liste peut toujours être remplie à la main.",
+  "Les modes de jeu du Workshop ne sont pas dans la liste des modes.",
+  "Ce que fait ULX, par exemple supprimer un groupe, ne peut pas être annulé ici.",
+  "Ce n'est pas un outil officiel et il n'a aucun lien avec Facepunch ou Valve."
+ ],
+ "short": "Tout ce qu'il faut à un serveur Garry's Mod, au même endroit : erreurs Lua par addon, réglages en formulaire, addons du Workshop et en dossiers, ce que les joueurs téléchargent, modes de jeu, cartes, joueurs et bannissements, admins ULX, copies des données et redémarrages prévus.",
+ "features": {
+  "See how the server is doing": [
+   "Voir comment va le serveur",
+   "La carte, les joueurs et la mémoire sont en haut. Les erreurs Lua sont regroupées par addon, chacune avec une idée de ce qu'elle veut dire."
+  ],
+  "Look after the players": [
+   "S'occuper des joueurs",
+   "Qui est en ligne, depuis combien de temps et avec quel ping. Envoyez un message à tous, excluez quelqu'un ou levez un bannissement."
+  ],
+  "Ban for a time or for ever": [
+   "Bannir pour un temps ou pour toujours",
+   "Un bannissement a une durée et un motif. Avec ULX, il va dans les bannissements d'ULX."
+  ],
+  "Change the map": [
+   "Changer de carte",
+   "Toutes les cartes du serveur sont dans la liste, même celles dans les addons. Changez tout de suite ou laissez le serveur commencer avec elle."
+  ],
+  "Change the settings": [
+   "Changer les réglages",
+   "Ce avec quoi le serveur démarre est en haut, tout le contenu de `server.cfg` en dessous. Cherchez par nom ou par le mot du fichier."
+  ],
+  "Give players what they need": [
+   "Donner aux joueurs ce qu'il leur faut",
+   "Des addons du Workshop avec noms et tailles. La page dit lesquels ont des modèles que les joueurs ne reçoivent pas et les met sur la liste en un clic."
+  ],
+  "Say who may do what in the game": [
+   "Dire qui peut faire quoi dans le jeu",
+   "Personnes et groupes d'ULX avec leurs droits."
+  ],
+  "Copy the data and plan restarts": [
+   "Copier les données et prévoir des redémarrages",
+   "L'argent, les rangs et les bannissements peuvent être copiés et remis. Les redémarrages ont lieu à heures fixes, avec un avertissement dans le jeu."
+  ]
+ }
+}

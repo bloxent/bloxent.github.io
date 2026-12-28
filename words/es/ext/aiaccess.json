@@ -1,0 +1,62 @@
+{
+ "title": "Claude Code para tus servidores de Pterodactyl por MCP",
+ "description": "Deja que Claude Code u otro programa de IA trabaje en tus servidores en Pterodactyl v2 por MCP, con tus permisos, un nivel que eliges y una lista de cada paso.",
+ "line": "Tu propio programa de IA trabaja en tus servidores",
+ "problem": [
+  "Un programa de IA sabe leer un registro y decirte por qué no arranca un servidor. Para que ayude, copias líneas de un lado a otro, o le das una clave que lo abre todo y esperas que salga bien.",
+  "AI access conecta con tu panel el programa que ya usas. Nunca tiene más permisos que tú, trabaja solo en los servidores que eliges, y cada paso queda en una lista. Lo que no se sabe que es inofensivo espera a que pulses en el panel."
+ ],
+ "qa": [
+  [
+   "¿Necesito una cuenta o una clave vuestra?",
+   "No. En la extensión no hay ninguna IA ni ninguna clave nuestra. Conectas el programa de IA que ya usas."
+  ],
+  [
+   "¿Puede la IA borrar mi servidor?",
+   "Por su cuenta, no. Borrar un servidor siempre espera a que tú pulses, y ese nivel solo lo pueden abrir los administradores. Borrar archivos y copias de seguridad también espera, salvo que lo quites para una conexión."
+  ],
+  [
+   "¿Ve mis contraseñas?",
+   "Las contraseñas, tokens, claves y direcciones IP y de correo se tapan antes de que algo llegue al programa. Se reconocen las formas habituales, no todos los secretos, así que cierra los archivos que los tengan."
+  ],
+  [
+   "¿Con qué programas funciona?",
+   "Claude Code, con una línea para copiar, y otros que hablan MCP. Los programas sin navegador reciben una clave que caduca sola."
+  ],
+  [
+   "¿Qué hace falta?",
+   "Pterodactyl v2 con PHP 8.4 y una dirección del panel que empiece por `https`. Tras instalarlo está apagado hasta que el dueño lo encienda."
+  ]
+ ],
+ "limits": [
+  "Ninguna IA ha trabajado aún con ella. Claude Code inicia sesión, se conecta y encuentra las herramientas, pero las tres tareas reales las hizo un programa de prueba con las mismas herramientas.",
+  "Lo que dejas ver al programa llega a su fabricante o a su modelo.",
+  "No te protege de pulsar sin leer, de un plugin que es malo de por sí, ni de un mal consejo. Haz que el programa saque antes una copia de seguridad.",
+  "Si activas «No preguntarme antes» en una conexión, ya nadie mira cada paso.",
+  "Se rechazan los programas que quieren volver a una dirección de su propio tipo, como `cursor://`. Usa una clave en ese caso.",
+  "Algunos servidores web esconden el sitio donde los programas buscan el inicio de sesión. La página del dueño muestra las líneas que hay que añadir en nginx."
+ ],
+ "short": "Claude Code u otro programa de IA trabaja en tus servidores, con tus permisos, un nivel que tú eliges y una lista de cada paso.",
+ "features": {
+  "Connect Claude Code with one line": [
+   "Conecta Claude Code con una línea",
+   "Abre **AI access** en tu cuenta, copia la línea, ejecútala en una terminal y escribe `/mcp` en Claude Code. Se abre tu navegador. Para otros programas hay una dirección que introducir, y para programas sin navegador una clave. La ves una vez; caduca sola y se puede atar a direcciones IP."
+  ],
+  "Decide what it may do": [
+   "Decide qué puede hacer",
+   "El panel muestra quién pregunta y de dónde viene el programa. Tú eliges los servidores, el nivel, el tiempo y los tipos de pasos."
+  ],
+  "Press, or say no": [
+   "Pulsa, o di que no",
+   "Una pulsación cuenta una vez, para ese paso exacto, durante diez minutos. Si el archivo cambió entretanto, no cuenta."
+  ],
+  "See every step on a server, and take it back": [
+   "Mira cada paso en un servidor y deshazlo",
+   "La lista se llena mientras el programa trabaja. La mayoría de los pasos se pueden deshacer."
+  ],
+  "Decide for the whole panel, as its owner": [
+   "Decide para todo el panel, como dueño",
+   "Quién puede usarlo, el nivel más alto, claves, límites, archivos que quedan cerrados y un botón que termina todas las conexiones."
+  ]
+ }
+}

@@ -1,12 +1,13 @@
 {
- "title": "Valheim-Server mit Pterodactyl v2: Mods, Welten, Admins",
- "description": "Werkzeuge für einen Valheim-Server auf Pterodactyl v2: Mods von Thunderstore, Welten wechseln und sichern, Startoptionen als Formular, Listen für Bans, Erlaubte und Admins.",
- "line": "Mods von Thunderstore, Welten mit einem Weg zurück",
+ "title": "Valheim-Server mit Pterodactyl v2: Mods, Welten, Beitrittscode",
+ "description": "Werkzeuge für einen Valheim-Server auf Pterodactyl v2: Beitrittscode, Modifikatoren und Startoptionen als Formular, Welten mit Weg zurück, Thunderstore-Mods, Bans.",
+ "line": "Beitrittscode, Welten, Mods und Modifikatoren im Panel",
  "problem": [
-  "Ein Valheim-Server hat keine Einstellungsdatei und keine Liste, wer online ist. Steuern lassen sich die Startoptionen, die Weltdateien, die Mods und drei Listen mit Namen.",
-  "Unsere Erweiterungen bringen genau das auf Seiten und sagen offen, was das Spiel nicht hergibt."
+  "Ein Valheim-Server hat keine Einstellungsdatei und beantwortet keine Fragen. Steuern lassen sich die Startoptionen, die Weltdateien, die Mods und drei Listen mit Namen. Wer online ist, steht nur im Protokoll.",
+  "Valheim bringt das alles auf eine Seite und sagt offen, was das Spiel nicht hergibt. Market, Saves, Config und Players können einen Teil davon, für viele Spiele auf dieselbe Art."
  ],
  "helps": {
+  "valheim": "Der ganze Server auf einer Seite: Beitrittscode, Name, Passwort und Weltmodifikatoren als Formular, Spieler aus dem Protokoll, Welten, Mods und geplante Neustarts.",
   "market": "Durchsuche Thunderstore und installiere Mods, mit einem Plan, bevor etwas geschrieben wird.",
   "saves": "Jede Welt mit Größe und Datum. Wechseln, kopieren, herunterladen, hochladen und wipen, mit einem Weg zurück.",
   "config": "Die Startoptionen als Formular, denn eine Einstellungsdatei hat Valheim nicht.",
@@ -15,7 +16,7 @@
  "qa": [
   [
    "Kann ich sehen, wer auf einem Valheim-Server online ist?",
-   "Nein. Das Spiel sagt es nicht so, dass das Panel es lesen kann. Die Seite sagt das."
+   "Ja, mit Valheim. Es liest die Namen aus dem Protokoll des Spiels. Schreibt das Spiel sein Protokoll in eine Datei statt in die Konsole, sieht die Seite sie nicht und sagt das."
   ],
   [
    "Gehören Charaktere zum Spielstand der Welt?",
@@ -23,7 +24,8 @@
   ]
  ],
  "limits": [
-  "Pakete von Thunderstore, die mehr als Plugins mitbringen, musst du von Hand installieren.",
+  "Valheim lief auf einem echten Panel und einer echten Node mit einem nachgestellten Spiel, nicht neben dem echten Serverprogramm.",
+  "Mit Market musst du Pakete von Thunderstore, die mehr als Plugins mitbringen, von Hand installieren.",
   "Saves wurde auf einem echten Panel und einer echten Node mit erfundenen Dateien an den dokumentierten Stellen ausprobiert, nicht mit einem echten Server dieses Spiels. Sieh dir vor dem ersten Wipe die Liste deiner Spielstände an.",
   "Players ist nach Dokumenten gebaut und mit nachgestellten Servern dieses Spiels ausprobiert, nicht mit einem echten. Sieht eine Antwort anders aus als dokumentiert, zeigt die Seite die Zeilen so, wie sie kamen."
  ]

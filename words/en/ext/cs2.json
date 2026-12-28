@@ -1,0 +1,39 @@
+{
+ "title": "Counter-Strike 2 on Pterodactyl: maps, plugins and admins",
+ "description": "Run a CS2 server in Pterodactyl v2: maps and modes, server.cfg as a form, Metamod and CounterStrikeSharp with their plugins, admins, and kicks with a reason.",
+ "line": "CS2 maps, settings, plugins and admins on one page",
+ "problem": [
+  "Every update of Counter-Strike 2 writes `gameinfo.gi` anew and takes out the line that loads Metamod. The plugins are gone, and you notice when players ask. Modes, admins and the order of maps each sit in a file of their own.",
+  "Counter-Strike 2 puts that line back with one press, or by itself after every update. Maps, players, settings for the server and for each mode, plugins and admins stand on the same page, and a change to a file can be taken back."
+ ],
+ "qa": [
+  [
+   "Why do my CS2 plugins stop working after an update?",
+   "The update writes `game/csgo/gameinfo.gi` anew, without the line that loads Metamod. The page sees that and puts the line back. A switch does it by itself after every update."
+  ],
+  [
+   "Can I install Metamod and CounterStrikeSharp from the panel?",
+   "Yes, and update or remove them. They come from their releases on GitHub. Plugins come from a release on GitHub or from a zip of your own."
+  ],
+  [
+   "Can I play maps from the Workshop?",
+   "Yes. Give the number or the address of a map or a collection. Maps you like stay as favourites with their mode."
+  ],
+  [
+   "Can I ban players here?",
+   "No. The game marks its own command for that as one for development only, so nobody can promise that it holds. Real bans come with an admin plugin for CounterStrikeSharp. Kicking works."
+  ],
+  [
+   "Does the page show my passwords?",
+   "No. It only says whether one is set."
+  ]
+ ],
+ "limits": [
+  "This extension was tried with a pretended game, not with the real one. What the game does was taken from public pages.",
+  "Metamod and CounterStrikeSharp were fetched for real and laid out as expected, but not run.",
+  "Whether the commands for maps and kicks do on a real server what they are known for, and whether the game follows the order of maps, is not confirmed. An answer the page does not understand is shown as it came.",
+  "After a restart the order of maps needs `+mapgroup mg_panel` in the start command. The page says so when it is missing.",
+  "A changed plugin counts from the next start.",
+  "This is not an official tool and has nothing to do with Valve."
+ ]
+}
