@@ -29,6 +29,7 @@
   ]
  ],
  "limits": [
+  "Tried on a panel with a real node, all on one computer. Not tried: domains in the real internet, certificates from a public authority, an address behind Cloudflare, real mail servers, how letters look in mail programs, and more than one node.",
   "The line \"Bloxent by Zrzur\" has to stay, also in the look of a seller. A customer can see that Bloxent is used, but not whose panel it is.",
   "At an own address the seller holds the domain, so they are able to read all that is typed there, passwords too. Approve only sellers you trust with that.",
   "Whoever looks closely can still find the host: in the address of a node, in SFTP and downloads, in the IP address behind the domain or in the sender of a letter.",

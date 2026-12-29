@@ -30,11 +30,66 @@
   ]
  ],
  "limits": [
+  "Se probó en un panel con un nodo real, todo en un solo ordenador. Sin probar: dominios en el internet real, certificados de una autoridad pública, una dirección detrás de Cloudflare, servidores de correo reales, el aspecto de los correos en los programas de correo y más de un nodo.",
   "La línea «Bloxent by Zrzur» tiene que quedarse, también en el aspecto de un revendedor. Un cliente puede ver que se usa Bloxent, pero no de quién es el panel.",
   "En una dirección propia el dominio es del revendedor, así que puede leer todo lo que se escribe allí, también las contraseñas. Aprueba solo a quienes te den confianza.",
   "Quien mira de cerca aún puede encontrar al proveedor: en la dirección de un nodo, en SFTP y las descargas, en la IP detrás del dominio o en el remitente de un correo.",
   "Mientras un revendedor no tenga dirección propia, sus clientes entran por tu página de siempre, que muestra tu nombre.",
   "Las cuentas que ya tenías no pueden pasar a ser clientes de un revendedor, y nadie es cliente de dos.",
-  "Si suspendes en el propio panel un servidor que el revendedor ya había suspendido, él puede abrirlo. La cuota tiene un interruptor que mantiene suspendido un servidor."
- ]
+  "Si pausas en el propio panel un servidor que el revendedor ya había pausado, él puede abrirlo. La cuota tiene un interruptor que mantiene pausado un servidor."
+ ],
+ "features": {
+  "Build the shop window": [
+   "Monta el escaparate",
+   "Nombre, logo y dos colores. Al lado, el panel como lo verán los clientes, mientras eliges."
+  ],
+  "Letters, too": [
+   "También los correos",
+   "La invitación con el aspecto del revendedor, clara u oscura, ancha o en un teléfono."
+  ],
+  "An address of their own": [
+   "Una dirección propia",
+   "Los clientes entran por el dominio del revendedor."
+  ],
+  "What customers see": [
+   "Lo que ven los clientes",
+   "Sus servidores bajo el nombre del revendedor."
+  ],
+  "Help and news": [
+   "Ayuda y noticias",
+   "Dónde encontrar al revendedor, por qué está pausado un servidor y qué ha escrito el revendedor."
+  ],
+  "Servers inside the share": [
+   "Servidores dentro de la cuota",
+   "Para clientes o para el revendedor, con lo que usa cada uno en este momento."
+  ],
+  "Make a server": [
+   "Crear un servidor",
+   "Un plan o un tamaño propio. Las barras muestran lo que queda después."
+  ],
+  "One server": [
+   "Un servidor",
+   "Cambia su tamaño, páusalo con un motivo, ábrelo o bórralo."
+  ],
+  "Customers": [
+   "Clientes",
+   "Invitados por correo. Las notas son solo para el revendedor."
+  ],
+  "The share at a glance": [
+   "La cuota de un vistazo",
+   "Memoria, procesador, disco y más, siempre contados a partir de los servidores tal como están."
+  ],
+  "For administrators: all sellers": [
+   "Para administradores: todos los revendedores",
+   "Quién vende, cuánto tiene y cuánto está ocupado."
+  ],
+  "One seller": [
+   "Un revendedor",
+   "Cambia la cuota, páusala, termínala o mantén pausado un solo servidor."
+  ],
+  "Say yes to an address": [
+   "Aprobar una dirección",
+   "Con las líneas para nginx o Caddy listas para copiar."
+  ]
+ }
 }

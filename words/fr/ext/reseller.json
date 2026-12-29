@@ -30,11 +30,66 @@
   ]
  ],
  "limits": [
+  "Essayé sur un panel avec un vrai node, le tout sur un seul ordinateur. Pas essayé : des domaines sur le vrai Internet, des certificats d'une autorité publique, une adresse derrière Cloudflare, de vrais serveurs de messagerie, l'aspect des e-mails dans les logiciels de messagerie et plus d'un node.",
   "La ligne « Bloxent by Zrzur » doit rester, même dans l'apparence d'un revendeur. Un client peut voir que Bloxent est utilisé, mais pas à qui est le panel.",
   "À une adresse à lui, le revendeur tient le domaine. Il peut donc lire tout ce qui y est tapé, même les mots de passe. Ne donnez votre accord qu'à ceux en qui vous avez confiance.",
   "En regardant de près, on peut encore trouver l'hébergeur : à l'adresse d'un node, dans SFTP et les téléchargements, à l'adresse IP derrière le domaine ou à l'expéditeur d'un e-mail.",
   "Tant qu'un revendeur n'a pas d'adresse à lui, ses clients se connectent sur votre page habituelle, qui montre votre nom.",
   "Les comptes que vous aviez déjà ne peuvent pas devenir clients d'un revendeur, et personne n'est client de deux revendeurs.",
   "Si vous suspendez dans le panel un serveur que le revendeur avait déjà suspendu, il peut le rouvrir. La part a un interrupteur qui garde un serveur suspendu."
- ]
+ ],
+ "features": {
+  "Build the shop window": [
+   "Construire la vitrine",
+   "Nom, logo et deux couleurs. À côté, le panel tel que les clients le verront, pendant que vous choisissez."
+  ],
+  "Letters, too": [
+   "Les e-mails aussi",
+   "L'invitation aux couleurs du revendeur, claire ou sombre, en grand ou sur un téléphone."
+  ],
+  "An address of their own": [
+   "Une adresse à eux",
+   "Les clients se connectent sur le domaine du revendeur."
+  ],
+  "What customers see": [
+   "Ce que voient les clients",
+   "Leurs serveurs sous le nom du revendeur."
+  ],
+  "Help and news": [
+   "Aide et nouvelles",
+   "Où joindre le revendeur, pourquoi un serveur est suspendu et ce que le revendeur a écrit."
+  ],
+  "Servers inside the share": [
+   "Des serveurs dans la part",
+   "Pour les clients ou pour le revendeur, avec ce que chacun utilise en ce moment."
+  ],
+  "Make a server": [
+   "Créer un serveur",
+   "Une offre ou une taille à part. Les barres montrent ce qui reste ensuite."
+  ],
+  "One server": [
+   "Un serveur",
+   "Changez sa taille, suspendez-le avec un motif, rouvrez-le ou supprimez-le."
+  ],
+  "Customers": [
+   "Les clients",
+   "Invités par e-mail. Les notes sont pour le revendeur seul."
+  ],
+  "The share at a glance": [
+   "La part d'un coup d'œil",
+   "Mémoire, processeur, disque et le reste, toujours comptés d'après les serveurs tels qu'ils sont."
+  ],
+  "For administrators: all sellers": [
+   "Pour les administrateurs : tous les revendeurs",
+   "Qui vend, combien chacun a et combien est pris."
+  ],
+  "One seller": [
+   "Un revendeur",
+   "Changez la part, suspendez-la, mettez-y fin, ou gardez un seul serveur suspendu."
+  ],
+  "Say yes to an address": [
+   "Dire oui à une adresse",
+   "Avec les lignes pour nginx ou Caddy à copier."
+  ]
+ }
 }

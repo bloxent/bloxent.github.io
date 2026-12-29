@@ -30,11 +30,66 @@
   ]
  ],
  "limits": [
+  "Getestet auf einem Panel mit einer echten Node, alles auf einem Computer. Nicht getestet: Domains im echten Internet, Zertifikate einer öffentlichen Stelle, eine Adresse hinter Cloudflare, echte Mailserver, das Aussehen der E-Mails in Mailprogrammen und mehr als eine Node.",
   "Die Zeile „Bloxent by Zrzur“ muss bleiben, auch im Aussehen eines Verkäufers. Ein Kunde kann sehen, dass Bloxent benutzt wird, aber nicht, wessen Panel es ist.",
   "Bei einer eigenen Adresse gehört die Domain dem Verkäufer. Er kann also alles mitlesen, was dort eingegeben wird, auch Passwörter. Stimm nur bei Verkäufern zu, denen du vertraust.",
   "Wer genau hinsieht, kann den Hoster trotzdem finden: an der Adresse eines Nodes, bei SFTP und Downloads, an der IP-Adresse hinter der Domain oder am Absender einer E-Mail.",
   "Solange ein Verkäufer keine eigene Adresse hat, melden sich seine Kunden auf deiner üblichen Seite an, und die zeigt deinen Namen.",
   "Konten, die du schon hattest, können keine Kunden eines Verkäufers werden, und niemand ist Kunde bei zweien.",
-  "Sperrst du im Panel selbst einen Server, den der Verkäufer schon gesperrt hatte, kann er ihn öffnen. Im Anteil gibt es einen Schalter, der einen Server gesperrt hält."
- ]
+  "Pausierst du im Panel selbst einen Server, den der Verkäufer schon pausiert hatte, kann er ihn öffnen. Im Anteil gibt es einen Schalter, der einen Server pausiert hält."
+ ],
+ "features": {
+  "Build the shop window": [
+   "Das Schaufenster bauen",
+   "Name, Logo und zwei Farben. Daneben das Panel, wie Kunden es sehen werden, schon während du auswählst."
+  ],
+  "Letters, too": [
+   "Auch die E-Mails",
+   "Die Einladung im Aussehen des Verkäufers, hell oder dunkel, breit oder auf dem Handy."
+  ],
+  "An address of their own": [
+   "Eine eigene Adresse",
+   "Kunden melden sich auf der Domain des Verkäufers an."
+  ],
+  "What customers see": [
+   "Was Kunden sehen",
+   "Ihre Server unter dem Namen des Verkäufers."
+  ],
+  "Help and news": [
+   "Hilfe und Neues",
+   "Wo man den Verkäufer erreicht, warum ein Server pausiert ist und was der Verkäufer geschrieben hat."
+  ],
+  "Servers inside the share": [
+   "Server im Anteil",
+   "Für Kunden oder für den Verkäufer, mit dem, was jeder gerade verbraucht."
+  ],
+  "Make a server": [
+   "Einen Server erstellen",
+   "Ein Plan oder eine eigene Größe. Die Balken zeigen, was danach übrig ist."
+  ],
+  "One server": [
+   "Ein einzelner Server",
+   "Ändere seine Größe, pausiere ihn mit einem Grund, öffne oder lösche ihn."
+  ],
+  "Customers": [
+   "Kunden",
+   "Per E-Mail eingeladen. Notizen sieht nur der Verkäufer."
+  ],
+  "The share at a glance": [
+   "Der Anteil auf einen Blick",
+   "Arbeitsspeicher, Prozessor, Speicherplatz und mehr, immer aus den Servern gezählt, wie sie sind."
+  ],
+  "For administrators: all sellers": [
+   "Für Administratoren: alle Verkäufer",
+   "Wer verkauft, wie viel er hat und wie viel davon vergeben ist."
+  ],
+  "One seller": [
+   "Ein einzelner Verkäufer",
+   "Ändere den Anteil, pausiere oder beende ihn, oder halte einen einzelnen Server pausiert."
+  ],
+  "Say yes to an address": [
+   "Einer Adresse zustimmen",
+   "Mit den Zeilen für nginx oder Caddy zum Kopieren."
+  ]
+ }
 }
