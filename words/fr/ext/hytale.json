@@ -35,6 +35,7 @@
   "Hytale est en accès anticipé. Les réglages, le journal et les commandes sont ceux de la version 0.8 et peuvent changer avec une mise à jour.",
   "La plupart des changements demandent que le serveur soit arrêté. La page demande, l'arrête, change les fichiers et le redémarre.",
   "« Convient » veut dire que l'auteur du mod le dit, pas que quelqu'un l'a essayé. Beaucoup ne disent rien.",
+  "Certains auteurs n'indiquent un mod nécessaire que chez Modtale. Il vient alors avec l'installation, mais rien ne vous avertit si vous le désactivez plus tard.",
   "Les mondes d'une version plus récente ne s'ouvrent pas dans une plus ancienne."
  ],
  "features": {

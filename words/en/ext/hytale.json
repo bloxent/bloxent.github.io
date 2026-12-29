@@ -34,6 +34,7 @@
   "Hytale is in early access. Settings, log and commands are those of version 0.8 and may change with an update.",
   "Most changes need the server to be off. The page asks, stops it, changes the files and starts it again.",
   "\"Fits\" means that the maker of a mod says so, not that somebody tried it. Many say nothing.",
+  "Some makers name a needed mod only at Modtale. It then comes along when you install, but nothing warns you when you switch it off later.",
   "Worlds of a newer version do not open in an older one."
  ]
 }

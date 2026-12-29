@@ -29,9 +29,25 @@
   ]
  ],
  "limits": [
+  "Tried on a real panel with MariaDB and a real node. Not tried: a panel with two nodes, a real mail provider, Safari, Firefox and a real phone.",
   "What a guest did or saw outlives the key: files, schedules, a password they read. Give only what is needed.",
   "If a node cannot be reached, the rights are gone in the panel at once, and the panel tries three times to tell the node.",
   "If the scheduler does not run and nobody uses the panel, an open console can live up to ten minutes longer.",
+  "On a panel with 300 servers and 200 people, a line for 6000 entries is drawn at once, but some minutes pass until everybody has the rights. What is taken away opens nothing any more in that time.",
   "The line \"Bloxent by Zrzur\" has to stay. Without it the extension stops until it is back, and what has an end stays that long."
- ]
+ ],
+ "features": {
+  "What others gave you": [
+   "What others gave you",
+   "Teams and servers that somebody else opened for you."
+  ],
+  "Who gave what": [
+   "Who gave what",
+   "The record, newest first."
+  ],
+  "The rules for the whole panel": [
+   "The rules for the whole panel",
+   "Administrators decide who may start a map, what goes for guest keys, and what happens on removal."
+  ]
+ }
 }

@@ -30,9 +30,49 @@
   ]
  ],
  "limits": [
+  "Essayé sur un vrai panel avec MariaDB et un vrai node. Pas essayé : un panel avec deux nodes, un vrai fournisseur de courrier, Safari, Firefox et un vrai téléphone.",
   "Ce qu'un invité a fait ou vu reste après la clé : des fichiers, des tâches planifiées, un mot de passe lu. Ne donnez que le nécessaire.",
   "Si un node est injoignable, les droits disparaissent tout de suite du panel, et le panel essaie trois fois de prévenir le node.",
   "Si le planificateur ne tourne pas et que personne n'utilise le panel, une console ouverte peut durer jusqu'à dix minutes de plus.",
+  "Sur un panel de 300 serveurs et 200 personnes, une ligne pour 6000 entrées est tracée tout de suite, mais il faut quelques minutes pour que tout le monde ait les droits. Ce qui est retiré n'ouvre plus rien pendant ce temps.",
   "La ligne « Bloxent by Zrzur » doit rester. Sans elle, l'extension s'arrête jusqu'à son retour, et ce qui a une fin reste pendant ce temps."
- ]
+ ],
+ "features": {
+  "Draw a line to give": [
+   "Tracez une ligne pour donner",
+   "Les personnes d'un côté, les groupes de serveurs de l'autre. Le mot sur une ligne dit combien elle donne."
+  ],
+  "Choose how much": [
+   "Choisissez combien",
+   "Quatre niveaux, ou chaque droit séparément."
+  ],
+  "Teams with people who come and go": [
+   "Des équipes où l'on entre et d'où l'on sort",
+   "Pour toujours ou jusqu'à un jour donné. Quelqu'un peut mener une équipe sans pouvoir changer ses droits."
+  ],
+  "Groups of servers": [
+   "Des groupes de serveurs",
+   "Choisissez-les un par un, ou prenez tous les vôtres, avec ceux qui viendront plus tard."
+  ],
+  "Let a guest in for a few hours": [
+   "Laissez entrer un invité pour quelques heures",
+   "Chaque clé montre combien de temps elle ouvre encore et combien de personnes l'ont utilisée."
+  ],
+  "What the guest sees": [
+   "Ce que voit l'invité",
+   "Ce qu'il reçoit, de qui et pour combien de temps, avant d'entrer."
+  ],
+  "What others gave you": [
+   "Ce que d'autres vous ont donné",
+   "Les équipes et les serveurs que quelqu'un d'autre vous a ouverts."
+  ],
+  "Who gave what": [
+   "Qui a donné quoi",
+   "L'historique, le plus récent en premier."
+  ],
+  "The rules for the whole panel": [
+   "Les règles pour tout le panel",
+   "Les administrateurs décident qui peut commencer une carte, ce qui vaut pour les clés d'invité et ce qui se passe à la suppression."
+  ]
+ }
 }

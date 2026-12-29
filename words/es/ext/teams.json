@@ -30,9 +30,49 @@
   ]
  ],
  "limits": [
+  "Se probó en un panel real con MariaDB y un nodo real. Sin probar: un panel con dos nodos, un proveedor de correo real, Safari, Firefox y un teléfono real.",
   "Lo que un invitado hizo o vio sigue ahí después de la llave: archivos, tareas programadas, una contraseña que leyó. Da solo lo necesario.",
   "Si no se puede llegar a un nodo, los permisos desaparecen del panel al momento, y el panel intenta tres veces avisar al nodo.",
   "Si el planificador no funciona y nadie usa el panel, una consola abierta puede durar hasta diez minutos más.",
+  "En un panel con 300 servidores y 200 personas, una línea para 6000 entradas se traza al momento, pero pasan unos minutos hasta que todos tienen los permisos. Lo que se quita ya no abre nada en ese tiempo.",
   "La línea «Bloxent by Zrzur» tiene que quedarse. Sin ella la extensión se para hasta que vuelva, y mientras tanto se queda lo que tiene un final."
- ]
+ ],
+ "features": {
+  "Draw a line to give": [
+   "Traza una línea para dar",
+   "Las personas a un lado, los grupos de servidores al otro. La palabra en una línea dice cuánto da."
+  ],
+  "Choose how much": [
+   "Elige cuánto",
+   "Cuatro niveles, o cada permiso por separado."
+  ],
+  "Teams with people who come and go": [
+   "Equipos con gente que entra y sale",
+   "Para siempre o hasta un día. Alguien puede dirigir un equipo sin poder cambiar sus permisos."
+  ],
+  "Groups of servers": [
+   "Grupos de servidores",
+   "Elígelos uno por uno, o toma todos los tuyos, con los que vengan después."
+  ],
+  "Let a guest in for a few hours": [
+   "Deja entrar a un invitado unas horas",
+   "Cada llave muestra cuánto tiempo abre todavía y cuántas personas la han usado."
+  ],
+  "What the guest sees": [
+   "Lo que ve el invitado",
+   "Qué recibe, de quién y por cuánto tiempo, antes de entrar."
+  ],
+  "What others gave you": [
+   "Lo que otros te han dado",
+   "Los equipos y servidores que otra persona ha abierto para ti."
+  ],
+  "Who gave what": [
+   "Quién dio qué",
+   "El historial, lo más nuevo primero."
+  ],
+  "The rules for the whole panel": [
+   "Las reglas para todo el panel",
+   "Los administradores deciden quién puede empezar un mapa, qué vale para las llaves de invitado y qué pasa al quitar la extensión."
+  ]
+ }
 }

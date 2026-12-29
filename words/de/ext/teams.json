@@ -30,9 +30,49 @@
   ]
  ],
  "limits": [
+  "Getestet auf einem echten Panel mit MariaDB und einer echten Node. Nicht getestet: ein Panel mit zwei Nodes, ein echter Mailanbieter, Safari, Firefox und ein echtes Handy.",
   "Was ein Gast getan oder gesehen hat, bleibt nach dem Schlüssel: Dateien, Zeitpläne, ein gelesenes Passwort. Gib nur, was nötig ist.",
   "Ist ein Node nicht erreichbar, sind die Rechte im Panel sofort weg, und das Panel versucht dreimal, es dem Node zu sagen.",
   "Läuft der Scheduler nicht und benutzt niemand das Panel, kann eine offene Konsole bis zu zehn Minuten länger leben.",
+  "Auf einem Panel mit 300 Servern und 200 Leuten ist eine Linie für 6000 Einträge sofort gezogen, aber es dauert einige Minuten, bis alle die Rechte haben. Was weggenommen wurde, öffnet in dieser Zeit nichts mehr.",
   "Die Zeile „Bloxent by Zrzur“ muss bleiben. Ohne sie hält die Erweiterung an, bis sie wieder da ist, und so lange bleibt auch, was ein Ende hat."
- ]
+ ],
+ "features": {
+  "Draw a line to give": [
+   "Zieh eine Linie, um etwas zu geben",
+   "Leute auf der einen Seite, Gruppen von Servern auf der anderen. Das Wort an einer Linie sagt, wie viel sie gibt."
+  ],
+  "Choose how much": [
+   "Wähle, wie viel",
+   "Vier Stufen, oder jedes Recht einzeln."
+  ],
+  "Teams with people who come and go": [
+   "Teams, in denen Leute kommen und gehen",
+   "Auf Dauer oder bis zu einem Tag. Jemand kann ein Team leiten, ohne dessen Rechte ändern zu können."
+  ],
+  "Groups of servers": [
+   "Gruppen von Servern",
+   "Wähle sie einzeln, oder nimm alle deine Server, auch die, die später dazukommen."
+  ],
+  "Let a guest in for a few hours": [
+   "Lass einen Gast für ein paar Stunden herein",
+   "Jeder Schlüssel zeigt, wie lange er noch öffnet und wie viele ihn benutzt haben."
+  ],
+  "What the guest sees": [
+   "Was der Gast sieht",
+   "Was er bekommt, von wem und wie lange, bevor er eintritt."
+  ],
+  "What others gave you": [
+   "Was andere dir gegeben haben",
+   "Teams und Server, die jemand anderes für dich geöffnet hat."
+  ],
+  "Who gave what": [
+   "Wer was gegeben hat",
+   "Der Verlauf, das Neueste zuerst."
+  ],
+  "The rules for the whole panel": [
+   "Die Regeln für das ganze Panel",
+   "Administratoren legen fest, wer eine Karte anfangen darf, was für Gastschlüssel gilt und was beim Entfernen passiert."
+  ]
+ }
 }

@@ -35,6 +35,7 @@
   "Hytale ist im Early Access. Einstellungen, Log und Befehle sind die von Version 0.8 und können sich mit einem Update ändern.",
   "Für die meisten Änderungen muss der Server aus sein. Die Seite fragt, stoppt ihn, ändert die Dateien und startet ihn wieder.",
   "„Passt“ heißt, dass der Autor der Mod es sagt, nicht, dass es jemand ausprobiert hat. Viele sagen nichts.",
+  "Manche Macher nennen eine benötigte Mod nur bei Modtale. Dann kommt sie beim Installieren mit, aber nichts warnt dich, wenn du sie später ausschaltest.",
   "Welten einer neueren Version öffnen sich nicht in einer älteren."
  ],
  "features": {
