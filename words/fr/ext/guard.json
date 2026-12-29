@@ -1,0 +1,40 @@
+{
+ "title": "Pare-feu Pterodactyl pour chaque serveur : Guard",
+ "description": "Une porte pour chaque port d'un serveur dans Pterodactyl v2 : ouverte, entrouverte ou fermée. Seuls vos amis entrent, et vous voyez combien ont frappé.",
+ "line": "Règles de pare-feu, amis seulement, limites de connexions",
+ "short": "La porte d'un serveur. Chaque port est ouvert, entrouvert ou fermé, un clic ne laisse entrer que les amis, et vous voyez combien ont frappé aujourd'hui et depuis quel pays.",
+ "problem": [
+  "Un serveur pour cinq amis est ouvert à tout Internet. Des inconnus entrent, des scanners frappent, et pour les arrêter il faut un shell sur la machine et des règles de pare-feu. Le propriétaire d'un serveur n'a ni l'un ni l'autre.",
+  "Guard donne à chaque port une porte que le propriétaire ouvre et ferme sur la page du serveur. Un clic ne laisse entrer que les amis. Un ami ouvre un lien une fois et entre depuis la connexion qu'il utilise à ce moment. Vous voyez combien ont frappé aujourd'hui et depuis quel pays, jamais qui."
+ ],
+ "qa": [
+  [
+   "Faut-il autre chose pour l'utiliser ?",
+   "Oui, notre extension [Node](/extensions/node), 1.6 ou plus récente, sur la machine de vos serveurs. Elle y travaille avec nftables sous Linux. Sans Node, vous pouvez déjà noter amis et règles, et ils comptent dès que Node est là."
+  ],
+  [
+   "Mes amis n'ont pas d'adresse fixe. Comment entrent-ils ?",
+   "Envoyez à chacun son propre lien. Il l'ouvre, clique une fois, et la connexion qu'il utilise à ce moment entre. Sur Minecraft Java, Velocity et Rust, vous pouvez aussi nommer un joueur qui y a déjà joué."
+  ],
+  [
+   "Puis-je m'enfermer dehors ?",
+   "SSH, Wings, SFTP et le serveur web ne reçoivent jamais de porte. Chaque changement est un essai d'une minute : si le panel n'atteint plus la machine, elle remet ce qu'il y avait avant."
+  ],
+  [
+   "Quelles adresses sont gardées ?",
+   "Les visiteurs sont comptés, et leurs adresses restent seulement dans la mémoire du pare-feu jusqu'à la fin de la journée. Celles des amis sont gardées chiffrées dans le panel. Aucune page ne montre l'adresse d'un visiteur."
+  ],
+  [
+   "Est-ce que cela arrête les attaques ?",
+   "L'extension limite les nouvelles connexions et les connexions simultanées de chaque adresse. Une attaque qui remplit la ligne de la machine doit être arrêtée avant la machine, et Guard n'en protège pas."
+  ]
+ ],
+ "limits": [
+  "Sans notre extension Node sur la machine, il n'y a pas de portes. Wings dans Docker n'est pas pris en charge.",
+  "Elle ne voit que les connexions aux ports d'un serveur, pas SFTP ni les noms qui passent par le serveur web.",
+  "Derrière le proxy de quelqu'un d'autre, tout le monde vient de l'adresse du proxy, et les règles par pays et par adresse touchent le proxy.",
+  "Les listes de pays et de VPN ne sont jamais complètes. De vraies personnes utilisent aussi un VPN.",
+  "Les joueurs sont lus dans le journal du serveur. Cela ne marche pas si le serveur cache les adresses, et le format de Rust n'a pas encore été essayé sur un vrai serveur.",
+  "Quand un serveur change de machine, ses amis le suivent et ses portes sont à régler de nouveau."
+ ]
+}

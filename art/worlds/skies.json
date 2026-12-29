@@ -309,6 +309,21 @@
   "edge": "#5f6887",
   "near": "#21243a"
  },
+ "guard": {
+  "sky": "#57536c",
+  "edge": "#6b6885",
+  "near": "#24203a"
+ },
+ "hytale": {
+  "sky": "#475376",
+  "edge": "#61688c",
+  "near": "#292747"
+ },
+ "reseller": {
+  "sky": "#312a4f",
+  "edge": "#524d73",
+  "near": "#17152e"
+ },
  "backups-plus": {
   "sky": "#4d566c",
   "edge": "#656a85",
@@ -378,6 +393,11 @@
   "sky": "#323352",
   "edge": "#535374",
   "near": "#151426"
+ },
+ "game-hytale": {
+  "sky": "#475376",
+  "edge": "#61688c",
+  "near": "#292747"
  },
  "game-conan-exiles": {
   "sky": "#5f4b4d",

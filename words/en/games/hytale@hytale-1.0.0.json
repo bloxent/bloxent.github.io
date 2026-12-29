@@ -1,0 +1,31 @@
+{
+ "title": "Hytale server hosting on Pterodactyl v2: mods and worlds",
+ "description": "Mods, worlds, players, settings and updates of a Hytale server on Pterodactyl v2, on one page. So far tried only with a pretended game, not with the real one.",
+ "line": "Mods, worlds, players and updates of a Hytale server",
+ "problem": [
+  "A Hytale server wants its owner to sign in, keeps its settings in files that it writes itself, and gets updates that some mods are not made for. In the panel you have a console and a file manager for all of it.",
+  "Hytale puts all of this on one page. Settings and worlds become forms, players get their rights, and each mod is held against your version and the next one. Before an update it copies everything. So far it ran only against a pretended game, not against the real one."
+ ],
+ "helps": {
+  "hytale": "Everything on one page: signing in, settings, players, worlds with a way back, mods from Modtale, updates with a copy first, and planned restarts."
+ },
+ "qa": [
+  [
+   "Do I need an egg of yours?",
+   "No. It finds servers by their egg: those of Pterodactyl and Pelican both fit, and any other that starts `HytaleServer.jar`."
+  ],
+  [
+   "Where do mods come from?",
+   "From Modtale, with everything a mod needs, or from a file of yours. CurseForge lets nobody ask without a key of its own, so it is not here."
+  ],
+  [
+   "Can I go back after an update?",
+   "The way back is the copy made before, together with the older version. With the egg of Pterodactyl that always brings the newest, a version cannot be held, and the page says so."
+  ]
+ ],
+ "limits": [
+  "Nothing here was tried with the real game. Lines of the log, commands, the layout of the files, worlds, mods and updates were read in what others have written down, not tried.",
+  "Hytale is in early access. Settings, log and commands are those of version 0.8 and may change with an update.",
+  "Worlds of a newer version do not open in an older one."
+ ]
+}

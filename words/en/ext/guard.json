@@ -1,0 +1,39 @@
+{
+ "title": "Pterodactyl firewall for each server: Guard",
+ "description": "A door for every port of a server in Pterodactyl v2: open, ajar or shut. Let only friends in with one press, and see how many knocked and from which country.",
+ "line": "Firewall rules, friends only and connection limits",
+ "problem": [
+  "A server for five friends stands open to the whole internet. Strangers join, scanners knock, and whoever wants to stop them needs a shell on the machine and firewall rules. The owner of a server has neither.",
+  "Guard gives every port a door that the owner can open and shut on the page of the server. One press lets only friends in. A friend opens a link once and gets in from the connection they use right now. You see how many knocked today and from which country, never who it was."
+ ],
+ "qa": [
+  [
+   "Do I need anything else for it?",
+   "Yes, our extension [Node](/extensions/node), 1.6 or newer, on the machine with your servers. It works there with nftables on Linux. Without Node you can write down friends and rules, and they count as soon as Node is there."
+  ],
+  [
+   "My friends have no fixed address. How do they get in?",
+   "Send them a link of their own. They open it, press once, and the connection they use right now gets in. On Minecraft Java, Velocity and Rust you can also name a player who has played there before."
+  ],
+  [
+   "Can I lock myself out of the machine?",
+   "SSH, Wings, SFTP and the web server never get a door. Every change is a trial of a minute: if the panel cannot reach the machine again, the machine puts back what was there before."
+  ],
+  [
+   "Which addresses does it keep?",
+   "Visitors are counted, and their addresses lie only in the memory of the firewall until the end of the day. Addresses of friends are kept encrypted in the panel. No page shows the address of a visitor."
+  ],
+  [
+   "Does it stop attacks?",
+   "It limits new connections and connections at the same time for each address. An attack that fills the line of the machine has to be stopped before the machine; Guard is no protection against that."
+  ]
+ ],
+ "limits": [
+  "Without our extension Node on the machine there are no doors. Wings that runs inside Docker is not supported.",
+  "It sees only connections to the ports of a server, not SFTP and not names that go through the web server.",
+  "Behind a proxy of somebody else, everybody comes from the address of the proxy, and rules by country and address hit the proxy.",
+  "Lists of countries and VPNs are never complete. Real people use a VPN, too.",
+  "Players are read from the log of the server. That does not work where the server hides addresses, and the format of Rust has not been tried on a real server yet.",
+  "When a server moves to another machine, its friends come along and its doors have to be set again."
+ ]
+}

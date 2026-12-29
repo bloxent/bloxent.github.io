@@ -133,7 +133,7 @@ def link(l, path):
     return ROOT + (l['dir'] + '/' if l['dir'] and has(l, path) else '') + path
 def has(l, path):
     m = re.match(r'(games|guides)/([^/#]+)', path)
-    return not m or l is EN or os.path.exists(at('words', l['id'], m[1], m[2] + '.json'))
+    return not m or l is EN or os.path.exists(at('words', l['id'], m[1], chosen(at('words', l['id'], m[1]), m[2])))
 def land(world): return f'<picture class="land"><source media="(max-width:700px)" srcset="{ROOT}w/{world}-narrow.svg"><img src="{ROOT}w/{world}-wide.svg" width="2200" height="400" alt=""></picture>'
 def command(l, line): return f'<div class="line" dir="ltr"><code>{esc(line).replace('/', '/<wbr>')}</code><button type="button" hidden data-done="{esc(UI[l["id"]]["copied"])}" lang="{l["tag"]}">{UI[l["id"]]["copy"]}</button></div>'
 CURL = safe.same_command(SET['install'], repo('bloxent', 'README.md'))  # written in settings.json, only compared with the README

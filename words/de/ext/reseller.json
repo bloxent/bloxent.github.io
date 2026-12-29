@@ -1,0 +1,40 @@
+{
+ "title": "Pterodactyl White Label für Wiederverkäufer: Reseller",
+ "description": "Deine Kunden verkaufen Server auf Pterodactyl v2 unter eigenem Namen, Logo, Farben und Adresse, in einem Anteil an Speicher und Prozessor, den du ihnen gibst.",
+ "line": "Wiederverkäufer mit eigener Marke, Domain und Kunden",
+ "short": "Kunden von dir verkaufen Server an eigene Kunden, in einem Anteil, den du ihnen gibst, unter eigenem Namen, mit eigenem Logo, eigenen Farben und eigener Adresse.",
+ "problem": [
+  "Jemand will Gameserver verkaufen und fragt dich nach den Maschinen. Du kannst ihn zum Administrator deines Panels machen oder jeden Server selbst für ihn anlegen. Seine Kunden sehen in beiden Fällen deinen Namen.",
+  "Mit Reseller gibst du ihm einen Anteil an Arbeitsspeicher, Prozessor und Speicherplatz. Er lädt seine Kunden ein, legt Server in diesem Anteil an und richtet Namen, Logo, zwei Farben und eine eigene Adresse ein. E-Mails gehen in seinem Namen hinaus, und die Kunden sehen sein Panel, nicht deines."
+ ],
+ "qa": [
+  [
+   "Kann ein Verkäufer eine eigene Domain benutzen?",
+   "Ja. Er weist sie mit einem TXT-Eintrag nach und richtet sie auf dein Panel. Du sorgst am Webserver für das Zertifikat und erlaubst die Adresse in Wings. Die Zeilen zum Kopieren stehen auf der Seite. Eine Adresse öffnet sich erst, wenn du ihr zugestimmt hast."
+  ],
+  [
+   "Sieht ein Verkäufer meine anderen Kunden?",
+   "Nein. Er sieht nur seine eigenen Kunden und Server, keine Namen von Nodes und keine anderen Verkäufer. Dateien und Konsole eines Kundenservers öffnen sich nur, wenn der Kunde Zugriff gibt."
+  ],
+  [
+   "Nimmt es Zahlungen an?",
+   "Nein. Was ein Verkäufer von seinen Kunden verlangt und du von ihm, wird anderswo geregelt."
+  ],
+  [
+   "Kann ein Verkäufer mehr verbrauchen als seinen Anteil?",
+   "Nein. Der Anteil wird in dem Moment geprüft, in dem ein Server angelegt oder geändert wird, auch bei zweien zugleich. Du kannst ihn ändern, pausieren, samt allen Servern pausieren oder beenden."
+  ],
+  [
+   "Was wird aus den Servern, wenn ich es entferne?",
+   "Sie bleiben und laufen, die Konten auch, und beides gehört dann dir. Aussehen, Adressen, Pläne und Nachrichten der Verkäufer sind weg."
+  ]
+ ],
+ "limits": [
+  "Die Zeile „Bloxent by Zrzur“ muss bleiben, auch im Aussehen eines Verkäufers. Ein Kunde kann sehen, dass Bloxent benutzt wird, aber nicht, wessen Panel es ist.",
+  "Bei einer eigenen Adresse gehört die Domain dem Verkäufer. Er kann also alles mitlesen, was dort eingegeben wird, auch Passwörter. Stimm nur bei Verkäufern zu, denen du vertraust.",
+  "Wer genau hinsieht, kann den Hoster trotzdem finden: an der Adresse eines Nodes, bei SFTP und Downloads, an der IP-Adresse hinter der Domain oder am Absender einer E-Mail.",
+  "Solange ein Verkäufer keine eigene Adresse hat, melden sich seine Kunden auf deiner üblichen Seite an, und die zeigt deinen Namen.",
+  "Konten, die du schon hattest, können keine Kunden eines Verkäufers werden, und niemand ist Kunde bei zweien.",
+  "Sperrst du im Panel selbst einen Server, den der Verkäufer schon gesperrt hatte, kann er ihn öffnen. Im Anteil gibt es einen Schalter, der einen Server gesperrt hält."
+ ]
+}

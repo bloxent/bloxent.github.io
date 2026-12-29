@@ -1,0 +1,40 @@
+{
+ "title": "Pterodactyl Firewall für jeden Server: Guard",
+ "description": "Eine Tür für jeden Port eines Servers in Pterodactyl v2: offen, angelehnt oder zu. Mit einem Klick nur Freunde hereinlassen und sehen, wie viele angeklopft haben.",
+ "line": "Firewall-Regeln, nur Freunde und Verbindungsgrenzen",
+ "short": "Die Tür eines Servers. Jeder Port ist offen, angelehnt oder zu, ein Klick lässt nur Freunde herein, und du siehst, wie viele heute angeklopft haben und aus welchem Land.",
+ "problem": [
+  "Ein Server für fünf Freunde steht dem ganzen Internet offen. Fremde kommen herein, Scanner klopfen an, und wer sie aufhalten will, braucht eine Shell auf der Maschine und Firewall-Regeln. Der Besitzer eines Servers hat beides nicht.",
+  "Guard gibt jedem Port eine Tür, die der Besitzer auf der Seite des Servers öffnet und schließt. Ein Klick lässt nur Freunde herein. Ein Freund öffnet einmal einen Link und kommt über die Verbindung herein, die er gerade benutzt. Du siehst, wie viele heute angeklopft haben und aus welchem Land, aber nie, wer es war."
+ ],
+ "qa": [
+  [
+   "Brauche ich dafür noch etwas?",
+   "Ja, unsere Erweiterung [Node](/extensions/node) ab 1.6 auf der Maschine mit deinen Servern. Sie arbeitet dort mit nftables unter Linux. Ohne Node kannst du Freunde und Regeln schon eintragen, sie gelten, sobald Node da ist."
+  ],
+  [
+   "Meine Freunde haben keine feste Adresse. Wie kommen sie herein?",
+   "Schick ihnen einen eigenen Link. Sie öffnen ihn, klicken einmal, und die Verbindung, die sie gerade benutzen, kommt herein. Bei Minecraft Java, Velocity und Rust kannst du auch einen Spieler nennen, der dort schon gespielt hat."
+  ],
+  [
+   "Kann ich mich selbst von der Maschine aussperren?",
+   "SSH, Wings, SFTP und der Webserver bekommen nie eine Tür. Jede Änderung ist eine Probe von einer Minute: Erreicht das Panel die Maschine nicht wieder, stellt sie den Zustand von vorher her."
+  ],
+  [
+   "Welche Adressen werden gespeichert?",
+   "Besucher werden gezählt, ihre Adressen liegen nur im Arbeitsspeicher der Firewall, bis der Tag zu Ende ist. Adressen von Freunden liegen verschlüsselt im Panel. Keine Seite zeigt die Adresse eines Besuchers."
+  ],
+  [
+   "Hält es Angriffe auf?",
+   "Es begrenzt neue und gleichzeitige Verbindungen je Adresse. Ein Angriff, der die Leitung der Maschine füllt, muss vor der Maschine aufgehalten werden. Davor schützt Guard nicht."
+  ]
+ ],
+ "limits": [
+  "Ohne unsere Erweiterung Node auf der Maschine gibt es keine Türen. Wings in Docker wird nicht unterstützt.",
+  "Es sieht nur Verbindungen zu den Ports eines Servers, nicht SFTP und nicht Namen, die über den Webserver laufen.",
+  "Hinter dem Proxy eines anderen kommen alle von der Adresse des Proxys, und Regeln nach Land und Adresse treffen den Proxy.",
+  "Listen von Ländern und VPNs sind nie vollständig. Auch echte Leute benutzen ein VPN.",
+  "Spieler werden aus dem Log des Servers gelesen. Das geht nicht, wenn der Server Adressen verbirgt, und das Format von Rust wurde noch nicht auf einem echten Server ausprobiert.",
+  "Zieht ein Server auf eine andere Maschine um, kommen seine Freunde mit, und seine Türen müssen neu gesetzt werden."
+ ]
+}

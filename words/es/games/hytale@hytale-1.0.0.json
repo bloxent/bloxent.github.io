@@ -1,0 +1,31 @@
+{
+ "title": "Alojar un servidor de Hytale con Pterodactyl v2",
+ "description": "Mods, mundos, jugadores, ajustes y actualizaciones de un servidor de Hytale en Pterodactyl v2, en una página. Probado solo con un juego simulado, no con el real.",
+ "line": "Mods, mundos, jugadores y actualizaciones de Hytale",
+ "problem": [
+  "Un servidor de Hytale quiere que su dueño inicie sesión, guarda sus ajustes en archivos que escribe él mismo y recibe actualizaciones para las que algunos mods no están hechos. En el panel tienes para todo eso una consola y un gestor de archivos.",
+  "Hytale pone todo esto en una página. Los ajustes y los mundos son formularios, los jugadores reciben sus permisos, y cada mod se compara con tu versión y con la siguiente. Antes de actualizar lo copia todo. Hasta ahora solo corrió con un juego simulado, no con el real."
+ ],
+ "helps": {
+  "hytale": "Todo en una página: inicio de sesión, ajustes, jugadores, mundos con vuelta atrás, mods de Modtale, actualizaciones con copia previa y reinicios planificados."
+ },
+ "qa": [
+  [
+   "¿Necesito un egg vuestro?",
+   "No. Encuentra los servidores por su egg: valen los de Pterodactyl y Pelican, y cualquier otro que arranque `HytaleServer.jar`."
+  ],
+  [
+   "¿De dónde vienen los mods?",
+   "De Modtale, con todo lo que necesita un mod, o de un archivo tuyo. CurseForge no deja preguntar a nadie sin una clave propia, por eso no está."
+  ],
+  [
+   "¿Puedo volver atrás después de actualizar?",
+   "La vuelta atrás es la copia hecha antes, junto con la versión anterior. El egg de Pterodactyl trae siempre la más nueva, así que con él no se puede fijar una versión, y la página lo dice."
+  ]
+ ],
+ "limits": [
+  "Nada de esto se probó con el juego real. Las líneas del registro, los comandos, la forma de los archivos, los mundos, los mods y las actualizaciones se leyeron en lo que otros han escrito, no se probaron.",
+  "Hytale está en acceso anticipado. Los ajustes, el registro y los comandos son los de la versión 0.8 y pueden cambiar con una actualización.",
+  "Los mundos de una versión más nueva no se abren en una más antigua."
+ ]
+}

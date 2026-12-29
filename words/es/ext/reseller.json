@@ -1,0 +1,40 @@
+{
+ "title": "Pterodactyl de marca blanca para revendedores: Reseller",
+ "description": "Tus clientes venden servidores en Pterodactyl v2 con su nombre, logo, colores y dirección, dentro de la cuota de memoria, procesador y disco que les das.",
+ "line": "Revendedores con su marca, su dominio y sus clientes",
+ "short": "Clientes tuyos venden servidores a sus propios clientes, dentro de una cuota que les das, con nombre, logo, colores y dirección propios.",
+ "problem": [
+  "Alguien quiere vender servidores de juegos y te pide las máquinas. Puedes hacerlo administrador de tu panel, o crear tú cada servidor para él. En los dos casos sus clientes ven tu nombre.",
+  "Con Reseller le das una cuota de memoria, procesador y disco. Él invita a sus clientes, crea servidores dentro de la cuota y pone un nombre, un logo, dos colores y una dirección propia. Los correos salen en su nombre, y los clientes ven su panel, no el tuyo."
+ ],
+ "qa": [
+  [
+   "¿Puede un revendedor usar su propio dominio?",
+   "Sí. Lo demuestra con un registro TXT y lo apunta a tu panel. De tu parte quedan el certificado en el servidor web y permitir la dirección en Wings. La página muestra las líneas para copiar. Una dirección solo se abre después de que la apruebes."
+  ],
+  [
+   "¿Ve un revendedor a mis otros clientes?",
+   "No. Solo ve a sus clientes y sus servidores, sin nombres de nodos ni otros revendedores. Los archivos y la consola del servidor de un cliente solo se abren si ese cliente da acceso."
+  ],
+  [
+   "¿Cobra pagos?",
+   "No. Lo que un revendedor pide a sus clientes, y tú al revendedor, se acuerda en otro sitio."
+  ],
+  [
+   "¿Puede un revendedor pasarse de la cuota?",
+   "No. La cuota se comprueba en el momento en que se crea o cambia un servidor, también cuando son dos a la vez. Puedes cambiarla, pausarla, pausarla con todos sus servidores o terminarla."
+  ],
+  [
+   "¿Qué pasa con los servidores si la quito?",
+   "Se quedan y funcionan, las cuentas también, y todo pasa a ser tuyo. Desaparecen el aspecto, las direcciones, los planes y los mensajes de los revendedores."
+  ]
+ ],
+ "limits": [
+  "La línea «Bloxent by Zrzur» tiene que quedarse, también en el aspecto de un revendedor. Un cliente puede ver que se usa Bloxent, pero no de quién es el panel.",
+  "En una dirección propia el dominio es del revendedor, así que puede leer todo lo que se escribe allí, también las contraseñas. Aprueba solo a quienes te den confianza.",
+  "Quien mira de cerca aún puede encontrar al proveedor: en la dirección de un nodo, en SFTP y las descargas, en la IP detrás del dominio o en el remitente de un correo.",
+  "Mientras un revendedor no tenga dirección propia, sus clientes entran por tu página de siempre, que muestra tu nombre.",
+  "Las cuentas que ya tenías no pueden pasar a ser clientes de un revendedor, y nadie es cliente de dos.",
+  "Si suspendes en el propio panel un servidor que el revendedor ya había suspendido, él puede abrirlo. La cuota tiene un interruptor que mantiene suspendido un servidor."
+ ]
+}

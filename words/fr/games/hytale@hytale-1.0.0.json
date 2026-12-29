@@ -1,0 +1,31 @@
+{
+ "title": "Héberger un serveur Hytale avec Pterodactyl v2",
+ "description": "Mods, mondes, joueurs, réglages et mises à jour d'un serveur Hytale dans Pterodactyl v2, sur une page. Essayé seulement avec un jeu simulé, pas avec le vrai.",
+ "line": "Mods, mondes, joueurs et mises à jour d'un serveur Hytale",
+ "problem": [
+  "Un serveur Hytale demande que son propriétaire se connecte, garde ses réglages dans des fichiers qu'il écrit lui-même et reçoit des mises à jour pour lesquelles certains mods ne sont pas faits. Dans le panel, vous avez pour cela une console et un gestionnaire de fichiers.",
+  "Hytale met tout cela sur une page. Réglages et mondes deviennent des formulaires, les joueurs reçoivent leurs droits, et chaque mod est comparé à votre version et à la suivante. Avant une mise à jour, tout est copié. Jusqu'ici, l'extension n'a tourné qu'avec un jeu simulé, pas avec le vrai."
+ ],
+ "helps": {
+  "hytale": "Tout sur une page : connexion, réglages, joueurs, mondes avec retour en arrière, mods de Modtale, mises à jour après une copie et redémarrages planifiés."
+ },
+ "qa": [
+  [
+   "Faut-il un egg de chez vous ?",
+   "Non. Elle trouve les serveurs par leur egg : ceux de Pterodactyl et de Pelican conviennent, comme tout autre qui démarre `HytaleServer.jar`."
+  ],
+  [
+   "D'où viennent les mods ?",
+   "De Modtale, avec tout ce qu'il faut à un mod, ou d'un fichier à vous. CurseForge ne laisse personne l'interroger sans clé propre, il n'est donc pas là."
+  ],
+  [
+   "Puis-je revenir en arrière après une mise à jour ?",
+   "Le retour, c'est la copie faite avant, avec l'ancienne version. L'egg de Pterodactyl prend toujours la plus récente : on ne peut pas y garder une version, et la page le dit."
+  ]
+ ],
+ "limits": [
+  "Rien ici n'a été essayé avec le vrai jeu. Les lignes du journal, les commandes, la forme des fichiers, les mondes, les mods et les mises à jour ont été lus chez d'autres, pas essayés.",
+  "Hytale est en accès anticipé. Les réglages, le journal et les commandes sont ceux de la version 0.8 et peuvent changer avec une mise à jour.",
+  "Les mondes d'une version plus récente ne s'ouvrent pas dans une plus ancienne."
+ ]
+}

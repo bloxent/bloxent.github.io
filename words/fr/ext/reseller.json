@@ -1,0 +1,40 @@
+{
+ "title": "Pterodactyl en marque blanche pour revendeurs : Reseller",
+ "description": "Vos clients vendent des serveurs sur Pterodactyl v2 sous leur nom, leur logo, leurs couleurs et leur adresse, dans la part de ressources que vous leur donnez.",
+ "line": "Des revendeurs avec leur marque, leur domaine, leurs clients",
+ "short": "Des clients à vous vendent des serveurs à leurs propres clients, dans une part que vous leur donnez, avec un nom, un logo, des couleurs et une adresse à eux.",
+ "problem": [
+  "Quelqu'un veut vendre des serveurs de jeu et vous demande les machines. Vous pouvez le nommer administrateur de votre panel, ou créer chaque serveur pour lui. Dans les deux cas, ses clients voient votre nom.",
+  "Avec Reseller, vous lui donnez une part de mémoire, de processeur et de disque. Il invite ses clients, crée des serveurs dans cette part et choisit un nom, un logo, deux couleurs et une adresse à lui. Les e-mails partent en son nom, et les clients voient son panel, pas le vôtre."
+ ],
+ "qa": [
+  [
+   "Un revendeur peut-il utiliser son propre domaine ?",
+   "Oui. Il le prouve avec un enregistrement TXT et le dirige vers votre panel. De votre côté, il faut le certificat sur le serveur web et autoriser l'adresse dans Wings. La page montre les lignes à copier. Une adresse ne s'ouvre qu'après votre accord."
+  ],
+  [
+   "Un revendeur voit-il mes autres clients ?",
+   "Non. Il ne voit que ses propres clients et serveurs, ni noms de nodes ni autres revendeurs. Les fichiers et la console du serveur d'un client ne s'ouvrent que si ce client donne l'accès."
+  ],
+  [
+   "L'extension encaisse-t-elle des paiements ?",
+   "Non. Ce qu'un revendeur demande à ses clients, et vous au revendeur, se règle ailleurs."
+  ],
+  [
+   "Un revendeur peut-il dépasser sa part ?",
+   "Non. La part est vérifiée au moment où un serveur est créé ou modifié, même quand deux le sont en même temps. Vous pouvez la changer, la mettre en pause, seule ou avec tous ses serveurs, ou y mettre fin."
+  ],
+  [
+   "Que deviennent les serveurs si je la retire ?",
+   "Ils restent et tournent, les comptes aussi, et tout vous appartient alors. L'apparence, les adresses, les offres et les messages des revendeurs disparaissent."
+  ]
+ ],
+ "limits": [
+  "La ligne « Bloxent by Zrzur » doit rester, même dans l'apparence d'un revendeur. Un client peut voir que Bloxent est utilisé, mais pas à qui est le panel.",
+  "À une adresse à lui, le revendeur tient le domaine. Il peut donc lire tout ce qui y est tapé, même les mots de passe. Ne donnez votre accord qu'à ceux en qui vous avez confiance.",
+  "En regardant de près, on peut encore trouver l'hébergeur : à l'adresse d'un node, dans SFTP et les téléchargements, à l'adresse IP derrière le domaine ou à l'expéditeur d'un e-mail.",
+  "Tant qu'un revendeur n'a pas d'adresse à lui, ses clients se connectent sur votre page habituelle, qui montre votre nom.",
+  "Les comptes que vous aviez déjà ne peuvent pas devenir clients d'un revendeur, et personne n'est client de deux revendeurs.",
+  "Si vous suspendez dans le panel un serveur que le revendeur avait déjà suspendu, il peut le rouvrir. La part a un interrupteur qui garde un serveur suspendu."
+ ]
+}

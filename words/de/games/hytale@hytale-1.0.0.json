@@ -1,0 +1,31 @@
+{
+ "title": "Hytale-Server hosten mit Pterodactyl v2: Mods und Welten",
+ "description": "Mods, Welten, Spieler, Einstellungen und Updates eines Hytale-Servers in Pterodactyl v2 auf einer Seite. Bisher nur mit einem nachgestellten Spiel getestet.",
+ "line": "Mods, Welten, Spieler und Updates eines Hytale-Servers",
+ "problem": [
+  "Ein Hytale-Server will, dass sein Besitzer sich anmeldet, hält seine Einstellungen in Dateien, die er selbst schreibt, und bekommt Updates, für die manche Mods nicht gemacht sind. Im Panel hast du dafür eine Konsole und einen Dateimanager.",
+  "Hytale bringt das alles auf eine Seite. Einstellungen und Welten werden Formulare, Spieler bekommen ihre Rechte, und jede Mod wird mit deiner und der nächsten Version verglichen. Vor einem Update wird alles kopiert. Bisher lief es nur gegen ein nachgestelltes Spiel, nicht gegen das echte."
+ ],
+ "helps": {
+  "hytale": "Alles auf einer Seite: Anmeldung, Einstellungen, Spieler, Welten mit Weg zurück, Mods von Modtale, Updates mit einer Kopie vorher und geplante Neustarts."
+ },
+ "qa": [
+  [
+   "Brauche ich ein Egg von euch?",
+   "Nein. Es findet Server an ihrem Egg: Die von Pterodactyl und Pelican passen beide, und jedes andere, das `HytaleServer.jar` startet."
+  ],
+  [
+   "Woher kommen die Mods?",
+   "Von Modtale, mit allem, was eine Mod braucht, oder aus einer eigenen Datei. CurseForge lässt niemanden ohne eigenen Schlüssel fragen, darum ist es nicht dabei."
+  ],
+  [
+   "Kann ich nach einem Update zurück?",
+   "Der Weg zurück ist die Kopie von vorher zusammen mit der älteren Version. Das Egg von Pterodactyl holt immer die neueste, damit lässt sich eine Version nicht festhalten, und die Seite sagt das."
+  ]
+ ],
+ "limits": [
+  "Nichts davon wurde mit dem echten Spiel ausprobiert. Zeilen im Log, Befehle, Aufbau der Dateien, Welten, Mods und Updates haben wir bei anderen nachgelesen, nicht getestet.",
+  "Hytale ist im Early Access. Einstellungen, Log und Befehle sind die von Version 0.8 und können sich mit einem Update ändern.",
+  "Welten einer neueren Version öffnen sich nicht in einer älteren."
+ ]
+}

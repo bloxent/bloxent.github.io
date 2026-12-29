@@ -1,0 +1,98 @@
+{
+ "title": "Servidor de Hytale en Pterodactyl: mods, mundos, jugadores",
+ "description": "Un servidor de Hytale en Pterodactyl v2 en una página: ajustes, mundos, jugadores y mods comparados con la versión del juego. Aún sin probar con el juego real.",
+ "line": "Mods, mundos, jugadores y actualizaciones de Hytale",
+ "short": "Todo lo que necesita un servidor de Hytale en un solo sitio: el servidor como una tarjeta, ajustes como formularios, mundos con vuelta atrás, jugadores con sus permisos, mods comparados con la versión exacta del juego antes de que una actualización los rompa, y reinicios planificados.",
+ "problem": [
+  "Un servidor de Hytale quiere que su dueño inicie sesión, guarda sus ajustes en archivos que escribe él mismo y recibe actualizaciones para las que algunos mods no están hechos. En el panel tienes para todo eso una consola y un gestor de archivos.",
+  "Hytale pone todo esto en una página. Los ajustes y los mundos son formularios, los jugadores reciben sus permisos, y cada mod se compara con tu versión y con la siguiente. Antes de actualizar lo copia todo. Hasta ahora solo corrió con un juego simulado, no con el real."
+ ],
+ "qa": [
+  [
+   "¿Se probó con el juego real?",
+   "No. Para eso hace falta una cuenta que tenga Hytale, y no tenemos ninguna. Corrió con el código del panel, un nodo simulado y un juego simulado. Haz primero una copia, mira bien la primera vez y dinos qué no cuadra."
+  ],
+  [
+   "¿Necesito un egg vuestro?",
+   "No. Encuentra los servidores por su egg: valen los de Pterodactyl y Pelican, y cualquier otro que arranque `HytaleServer.jar`."
+  ],
+  [
+   "¿De dónde vienen los mods?",
+   "De Modtale, con todo lo que necesita un mod, o de un archivo tuyo. CurseForge no deja preguntar a nadie sin una clave propia, por eso no está."
+  ],
+  [
+   "¿Puedo volver atrás después de actualizar?",
+   "La vuelta atrás es la copia hecha antes, junto con la versión anterior. El egg de Pterodactyl trae siempre la más nueva, así que con él no se puede fijar una versión, y la página lo dice."
+  ],
+  [
+   "¿Es oficial?",
+   "No. No tiene nada que ver con Hypixel Studios, que hace el juego, ni con Modtale."
+  ]
+ ],
+ "limits": [
+  "Nada de esto se probó con el juego real. Las líneas del registro, los comandos, la forma de los archivos, los mundos, los mods y las actualizaciones se leyeron en lo que otros han escrito, no se probaron.",
+  "Si una línea del registro dice otra cosa, a la página se le escapa: un jugador no sale en la lista, o no aparece el código para iniciar sesión.",
+  "Hytale está en acceso anticipado. Los ajustes, el registro y los comandos son los de la versión 0.8 y pueden cambiar con una actualización.",
+  "La mayoría de los cambios necesitan el servidor apagado. La página pregunta, lo para, cambia los archivos y lo arranca otra vez.",
+  "«Encaja» significa que lo dice el autor del mod, no que alguien lo haya probado. Muchos no dicen nada.",
+  "Los mundos de una versión más nueva no se abren en una más antigua."
+ ],
+ "features": {
+  "See how the server is doing": [
+   "Mira cómo está el servidor",
+   "Mundo, jugadores, mods y versión en una tarjeta. Debajo, en frases, lo que estorba, con un botón que lleva hasta ahí."
+  ],
+  "Sign the server in": [
+   "Inicia la sesión del servidor",
+   "Un clic pide el código al servidor. Lo escribes en la página de Hytale; esta página nunca ve tu contraseña. El código de la imagen es inventado."
+  ],
+  "Change the settings": [
+   "Cambia los ajustes",
+   "Nombre, contraseña, jugadores, distancia de visión, modo de juego, copias y protección, con límites y explicaciones claras. La contraseña nunca se muestra."
+  ],
+  "Give each world its own rules": [
+   "Da a cada mundo sus reglas",
+   "Pelea entre jugadores, caídas, día y noche, criaturas y bloques, un mundo cada vez."
+  ],
+  "Look after the players": [
+   "Cuida de los jugadores",
+   "Quién está conectado, con nombre, ID y permisos. Un clic hace administrador a alguien, lo banea o lo expulsa. Debajo, las listas del juego."
+  ],
+  "Ban with a reason": [
+   "Banea con un motivo",
+   "El jugador lee el motivo. Puede quedar vacío."
+  ],
+  "Keep worlds safe": [
+   "Guarda bien los mundos",
+   "Cada mundo con su tamaño, su último guardado y su semilla, y debajo las copias. Lo que reemplazas o borras también pasa a ser una copia."
+  ],
+  "Bring a copy back": [
+   "Recupera una copia",
+   "Todo o un solo mundo. La página dice qué se reemplaza antes de hacer nada."
+  ],
+  "Begin a new world": [
+   "Empieza un mundo nuevo",
+   "Con una semilla tuya o con una que elige el juego. Tú decides si los jugadores llegan allí."
+  ],
+  "See which mods fit": [
+   "Mira qué mods encajan",
+   "Cada mod con las versiones para las que se hizo, comparadas con la tuya y con la siguiente. Actívalo, actualízalo o bórralo con vuelta atrás."
+  ],
+  "Install from Modtale": [
+   "Instala desde Modtale",
+   "Ves lo que viene con un mod antes de que se descargue nada."
+  ],
+  "Know what an update breaks": [
+   "Sabe qué rompe una actualización",
+   "Qué corre aquí, qué es lo más nuevo y qué mods no seguirán."
+  ],
+  "Update with a copy first": [
+   "Copia antes de actualizar",
+   "Los mundos, jugadores, listas y ajustes se copian antes de descargar la versión nueva."
+  ],
+  "Plan restarts": [
+   "Planifica reinicios",
+   "Horas y días, esperar a que no quede nadie, un aviso en el chat y una copia antes."
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Cortafuegos para cada servidor de Pterodactyl: Guard",
+ "description": "Una puerta para cada puerto de un servidor en Pterodactyl v2: abierta, entornada o cerrada. Deja entrar solo a tus amigos y mira cuántos llamaron.",
+ "line": "Reglas de cortafuegos, solo amigos y límites de conexiones",
+ "short": "La puerta de un servidor. Cada puerto está abierto, entornado o cerrado, un clic deja entrar solo a los amigos, y ves cuántos llamaron hoy y desde qué país.",
+ "problem": [
+  "Un servidor para cinco amigos está abierto a todo internet. Entran desconocidos, llaman los escáneres, y para pararlos hace falta una shell en la máquina y reglas de cortafuegos. El dueño de un servidor no tiene ninguna de las dos.",
+  "Guard da a cada puerto una puerta que el dueño abre y cierra en la página del servidor. Un clic deja entrar solo a los amigos. Un amigo abre un enlace una vez y entra desde la conexión que usa en ese momento. Ves cuántos llamaron hoy y desde qué país, nunca quién fue."
+ ],
+ "qa": [
+  [
+   "¿Necesito algo más para usarlo?",
+   "Sí, nuestra extensión [Node](/extensions/node), 1.6 o más nueva, en la máquina de tus servidores. Allí trabaja con nftables en Linux. Sin Node ya puedes anotar amigos y reglas, y cuentan en cuanto Node esté ahí."
+  ],
+  [
+   "Mis amigos no tienen dirección fija. ¿Cómo entran?",
+   "Envía a cada uno su propio enlace. Lo abre, hace un clic, y entra la conexión que usa en ese momento. En Minecraft Java, Velocity y Rust también puedes nombrar a un jugador que ya haya jugado allí."
+  ],
+  [
+   "¿Puedo quedarme fuera de la máquina?",
+   "SSH, Wings, SFTP y el servidor web nunca tienen puerta. Cada cambio es una prueba de un minuto: si el panel no vuelve a llegar a la máquina, ella restaura lo que había antes."
+  ],
+  [
+   "¿Qué direcciones guarda?",
+   "Los visitantes se cuentan, y sus direcciones están solo en la memoria del cortafuegos hasta el final del día. Las de los amigos se guardan cifradas en el panel. Ninguna página muestra la dirección de un visitante."
+  ],
+  [
+   "¿Para los ataques?",
+   "Limita las conexiones nuevas y simultáneas de cada dirección. Un ataque que llena la línea de la máquina hay que pararlo antes de la máquina, y Guard no protege de eso."
+  ]
+ ],
+ "limits": [
+  "Sin nuestra extensión Node en la máquina no hay puertas. No se admite Wings dentro de Docker.",
+  "Solo ve conexiones a los puertos de un servidor, no SFTP ni nombres que pasan por el servidor web.",
+  "Detrás del proxy de otra persona todos vienen de la dirección del proxy, y las reglas por país y dirección afectan al proxy.",
+  "Las listas de países y de VPN nunca están completas. También hay gente real que usa una VPN.",
+  "Los jugadores se leen del registro del servidor. Eso no funciona si el servidor oculta las direcciones, y el formato de Rust aún no se ha probado en un servidor real.",
+  "Cuando un servidor pasa a otra máquina, sus amigos van con él y sus puertas hay que ponerlas otra vez."
+ ]
+}

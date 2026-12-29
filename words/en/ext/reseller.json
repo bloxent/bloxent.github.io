@@ -1,0 +1,39 @@
+{
+ "title": "White label reseller panel for Pterodactyl: Reseller",
+ "description": "Your customers sell servers on Pterodactyl v2 under their own name, logo, colours and address, inside a share of memory, processor and disk you give them.",
+ "line": "Resellers with their own brand, domain and customers",
+ "problem": [
+  "Somebody wants to sell game servers and asks you for the machines. You can make them administrator of your panel, or create every server for them yourself. Their customers see your name either way.",
+  "With Reseller you give them a share of memory, processor and disk. They invite their customers, make servers inside the share and set up a name, a logo, two colours and an address of their own. Letters go out in their name, and customers see their panel, not yours."
+ ],
+ "qa": [
+  [
+   "Can a reseller use an own domain?",
+   "Yes. They prove it with a TXT record and point it to your panel. Your part is the certificate at your web server and allowing the address in Wings; the page shows the lines to copy. An address opens only after you have approved it."
+  ],
+  [
+   "Can a reseller see my other customers?",
+   "No. They see only their own customers and servers, no names of nodes and no other sellers. Files and console of a customer's server open only if that customer gives access."
+  ],
+  [
+   "Does it take payments?",
+   "No. What a seller asks of their customers, and you of the seller, is settled elsewhere."
+  ],
+  [
+   "Can a reseller go over the share?",
+   "No. The share is checked at the moment a server is made or changed, also when two are made at once. You can change the share, pause it, pause it with all its servers, or end it."
+  ],
+  [
+   "What happens to the servers when I remove it?",
+   "They stay and work, and so do the accounts. Both belong to you then. The look, the addresses, plans and messages of the sellers are gone."
+  ]
+ ],
+ "limits": [
+  "The line \"Bloxent by Zrzur\" has to stay, also in the look of a seller. A customer can see that Bloxent is used, but not whose panel it is.",
+  "At an own address the seller holds the domain, so they are able to read all that is typed there, passwords too. Approve only sellers you trust with that.",
+  "Whoever looks closely can still find the host: in the address of a node, in SFTP and downloads, in the IP address behind the domain or in the sender of a letter.",
+  "Until a seller has an address of their own, their customers sign in at your usual page, which shows your name.",
+  "Accounts you had before cannot become customers of a seller, and nobody is a customer of two sellers.",
+  "If you pause a server in the panel itself that the seller had paused already, the seller can open it. The share has a switch that keeps a server paused."
+ ]
+}

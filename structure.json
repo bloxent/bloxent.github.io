@@ -1,12 +1,12 @@
 {
  "languages": [["en", "", "English", "en", "ltr"], ["ar", "ar", "العربية", "ar", "rtl"], ["de", "de", "Deutsch", "de", "ltr"], ["fr", "fr", "Français", "fr", "ltr"], ["es", "es", "Español", "es", "ltr"], ["ru", "ru", "Русский", "ru", "ltr"], ["zh-Hans", "zh-hans", "简体中文", "zh-Hans", "ltr"]],
  "groups": {
-  "games": ["rusttools", "arktools", "cfxtools", "satisfactorytools", "zomboidtools", "terraria", "palworld", "factorio", "valheim", "sevendays", "dontstarve", "cs2", "garrysmod", "players", "saves", "config", "eggs", "library", "templates"],
+  "games": ["rusttools", "arktools", "cfxtools", "satisfactorytools", "zomboidtools", "terraria", "palworld", "factorio", "valheim", "sevendays", "dontstarve", "hytale", "cs2", "garrysmod", "players", "saves", "config", "eggs", "library", "templates"],
   "minecraft": ["versions", "market", "worlds", "lag", "motd", "network"],
-  "trouble": ["helper", "startup", "aiaccess", "logs", "insights", "alerts", "hooks", "commands", "automation", "planner", "scanner"],
+  "trouble": ["helper", "startup", "aiaccess", "logs", "insights", "alerts", "hooks", "commands", "automation", "planner", "scanner", "guard"],
   "files": ["files", "trash", "backups-plus", "databases-plus", "importer", "apps"],
   "people": ["signin", "signup", "staff", "teams", "support", "mail", "news", "zrzurbot", "botstudio"],
-  "owner": ["roost", "fleet", "creator", "plans", "splitter", "subdomains", "proxy", "languages", "seasons", "pages", "node"]
+  "owner": ["roost", "fleet", "creator", "reseller", "plans", "splitter", "subdomains", "proxy", "languages", "seasons", "pages", "node"]
  },
  "related": {
   "market": ["versions", "worlds", "config", "trash"], "rusttools": ["players", "config", "backups-plus", "automation"], "arktools": ["players", "config", "saves", "backups-plus"],
@@ -15,17 +15,17 @@
   "factorio": ["config", "saves", "players", "backups-plus"], "hooks": ["alerts", "zrzurbot", "automation", "plans"], "botstudio": ["zrzurbot", "apps", "templates", "alerts"],
   "valheim": ["market", "saves", "players", "backups-plus"], "sevendays": ["saves", "players", "backups-plus", "automation"], "dontstarve": ["saves", "players", "sevendays", "backups-plus"],
   "cs2": ["garrysmod", "config", "players", "backups-plus"], "garrysmod": ["cs2", "config", "players", "backups-plus"], "lag": ["startup", "versions", "market", "insights", "helper"],
-  "aiaccess": ["helper", "logs", "market", "staff"], "creator": ["plans", "splitter", "templates", "staff", "teams"],
+  "aiaccess": ["helper", "logs", "market", "staff"], "creator": ["plans", "splitter", "templates", "staff", "teams", "reseller"],
   "terraria": ["players", "saves", "config", "backups-plus"], "players": ["commands", "rusttools", "staff", "alerts"], "saves": ["worlds", "backups-plus", "valheim", "config"],
   "config": ["startup", "market", "versions", "players", "saves"], "eggs": ["library", "saves", "versions", "plans"], "library": ["eggs", "config", "plans", "importer"],
   "versions": ["market", "worlds", "lag", "eggs", "logs"], "worlds": ["saves", "versions", "backups-plus", "market"], "motd": ["network", "alerts", "news", "subdomains"], "network": ["motd", "subdomains", "versions", "market"],
   "helper": ["logs", "startup", "alerts", "aiaccess", "scanner"], "logs": ["helper", "commands", "alerts", "aiaccess"], "alerts": ["zrzurbot", "automation", "insights", "logs"], "commands": ["automation", "logs", "players", "helper"],
-  "automation": ["alerts", "commands", "backups-plus", "zrzurbot"], "scanner": ["trash", "backups-plus", "staff", "logs"], "files": ["trash", "backups-plus", "node", "databases-plus"], "trash": ["files", "backups-plus", "scanner", "saves"],
+  "automation": ["alerts", "commands", "backups-plus", "zrzurbot"], "scanner": ["guard", "trash", "backups-plus", "staff", "logs"], "files": ["trash", "backups-plus", "node", "databases-plus"], "trash": ["files", "backups-plus", "scanner", "saves"],
   "backups-plus": ["node", "trash", "saves", "importer"], "databases-plus": ["cfxtools", "files", "backups-plus", "apps"], "importer": ["library", "files", "backups-plus", "node"], "apps": ["databases-plus", "proxy", "logs", "files"],
   "signin": ["signup", "staff", "support", "languages"], "signup": ["signin", "mail", "plans", "splitter", "staff"], "staff": ["teams", "support", "signin", "plans", "scanner"], "support": ["news", "mail", "staff", "helper", "zrzurbot"],
-  "news": ["support", "mail", "alerts", "motd", "zrzurbot"], "mail": ["news", "support", "signup", "alerts"], "teams": ["staff", "creator", "signup", "planner"], "startup": ["config", "versions", "lag", "helper"], "zrzurbot": ["alerts", "automation", "commands", "players"], "roost": ["seasons", "languages", "commands", "news"], "plans": ["creator", "splitter", "library", "eggs", "staff"],
-  "splitter": ["plans", "creator", "insights", "subdomains", "signup"], "subdomains": ["proxy", "network", "motd", "splitter"], "proxy": ["subdomains", "apps", "node", "databases-plus"], "languages": ["roost", "seasons", "support", "signin"],
-  "fleet": ["insights", "news", "plans", "node"], "insights": ["fleet", "alerts", "lag", "logs", "splitter"], "seasons": ["roost", "languages", "news", "motd"], "pages": ["signup", "roost", "languages", "news"], "node": ["backups-plus", "files", "importer", "proxy"]
+  "news": ["support", "mail", "alerts", "motd", "zrzurbot"], "mail": ["news", "support", "signup", "alerts"], "guard": ["node", "scanner", "proxy", "players"], "hytale": ["planner", "backups-plus", "plans", "zrzurbot"], "reseller": ["creator", "plans", "mail", "roost"], "teams": ["staff", "creator", "signup", "planner"], "startup": ["config", "versions", "lag", "helper"], "zrzurbot": ["alerts", "automation", "commands", "players"], "roost": ["seasons", "languages", "commands", "news"], "plans": ["creator", "reseller", "splitter", "library", "eggs", "staff"],
+  "splitter": ["plans", "creator", "insights", "subdomains", "signup"], "subdomains": ["proxy", "network", "motd", "splitter"], "proxy": ["subdomains", "guard", "apps", "node", "databases-plus"], "languages": ["roost", "seasons", "support", "signin"],
+  "fleet": ["insights", "news", "plans", "node"], "insights": ["fleet", "alerts", "lag", "logs", "splitter"], "seasons": ["roost", "languages", "news", "motd"], "pages": ["signup", "roost", "languages", "news"], "node": ["guard", "backups-plus", "files", "importer", "proxy"]
  },
  "windows": ["minecraft", "rust", "ark", "fivem", "satisfactory", "project-zomboid"],
  "games": {
@@ -41,7 +41,7 @@
   "terraria": ["Terraria", ["terraria", "config", "saves", "players"]],
   "7-days-to-die": ["7 Days to Die", ["sevendays", "saves", "players"]],
   "dont-starve-together": ["Don't Starve Together", ["dontstarve", "saves", "players"]],
-  "conan-exiles": ["Conan Exiles", ["saves", "players"]],
+  "hytale": ["Hytale", ["hytale"]], "conan-exiles": ["Conan Exiles", ["saves", "players"]],
   "dayz": ["DayZ", ["saves", "players"]]
  },
  "small_games": {
