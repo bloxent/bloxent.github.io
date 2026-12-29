@@ -1,0 +1,112 @@
+{
+ "short": "On se connecte au panel avec un compte qu'on a déjà : Zrzur, Google, Microsoft, GitHub, GitLab, Twitch, Steam ou votre fournisseur OpenID Connect ou OAuth 2. Ou avec une clé d'accès.",
+ "title": "SSO Pterodactyl : connexion avec Google, GitHub ou OIDC",
+ "description": "Connexion sociale, SSO et clés d'accès pour Pterodactyl v2. Connectez-vous avec Zrzur, Google, Microsoft, GitHub, GitLab, Steam ou votre fournisseur OpenID Connect.",
+ "line": "Se connecter avec Zrzur, Google, GitHub ou votre fournisseur",
+ "problem": [
+  "Vos utilisateurs ont déjà un compte quelque part, chez Google, GitHub ou dans votre propre Keycloak. Pour le panel, il leur faut un mot de passe de plus, et ils l'oublient. Ils vous écrivent alors, et vous le réinitialisez à la main.",
+  "Sign-in met un bouton par fournisseur sur la page de connexion. Vous ajoutez un fournisseur en quatre étapes, avec l'adresse de redirection à copier, et une vérification dit ce qui ne va pas. Vous décidez qui peut l'utiliser et si les nouveaux venus reçoivent un compte. Le formulaire avec mot de passe reste toujours."
+ ],
+ "qa": [
+  [
+   "Quels fournisseurs puis-je utiliser ?",
+   "Zrzur, Google, Microsoft, GitHub, GitLab, Twitch, Steam, tout fournisseur OpenID Connect qui signe avec une clé, et les services qui ne parlent qu'OAuth 2. Vous pouvez aussi activer les clés d'accès : un doigt, un visage ou un code PIN au lieu d'un mot de passe."
+  ],
+  [
+   "De nouvelles personnes peuvent-elles obtenir un compte toutes seules ?",
+   "Seulement si vous l'activez pour ce fournisseur. Au départ, seules les personnes qui ont un compte ici peuvent utiliser le bouton, après l'avoir lié. Les nouveaux comptes ne sont jamais administrateurs."
+  ],
+  [
+   "Quelqu'un peut-il prendre un compte avec la même adresse e-mail ?",
+   "Une adresse seule ne suffit jamais. Avant la première liaison, la personne entre un code envoyé à cette adresse et le mot de passe du compte. Les administrateurs ne se lient qu'à la main."
+  ],
+  [
+   "La double authentification est-elle toujours demandée ?",
+   "Oui. L'étape de double authentification du panel vient aussi après le fournisseur."
+  ],
+  [
+   "Puis-je arrêter les robots qui devinent des mots de passe ?",
+   "Oui, avec Cloudflare Turnstile ou hCaptcha et vos propres clés. La vérification se place devant le formulaire de mot de passe, toujours ou seulement après trois mots de passe faux. Si le service ne répond pas, on se connecte sans elle, donc elle ne peut pas vous enfermer dehors."
+  ]
+ ],
+ "limits": [
+  "Google, Microsoft, GitHub, GitLab, Twitch, Steam, Authentik, Keycloak et Paymenter n'ont pas encore été testés avec un vrai compte, ni les clés d'accès avec un vrai téléphone ou une vraie clé de sécurité. L'extension a été testée avec des versions simulées et avec un Zrzur 27.0.0 sur un ordinateur à nous.",
+  "Retirer quelqu'un chez le fournisseur ne supprime pas son compte ici, et les sessions ouvertes continuent.",
+  "Le panel ne peut pas verrouiller de comptes, cette extension non plus.",
+  "L'adresse d'un fournisseur ne peut pas changer tant que des personnes y sont liées.",
+  "Le panel a besoin d'une adresse https, et `APP_URL` doit être exactement l'adresse que les gens ouvrent.",
+  "Les fournisseurs OpenID Connect qui signent avec le secret client (HS256) sont refusés.",
+  "Avec la vérification contre les robots, le navigateur charge le script de Cloudflare ou de hCaptcha. Mentionnez-le dans votre texte sur la vie privée.",
+  "Les programmes qui se connectent avec un mot de passe au lieu d'une clé API ne peuvent pas passer la vérification contre les robots."
+ ],
+ "features": {
+  "Add a provider": [
+   "Ajouter un fournisseur",
+   "Neuf types, Zrzur en premier."
+  ],
+  "Copy the redirect address and enter the keys": [
+   "Copier l'adresse de redirection et entrer les clés",
+   "De courtes instructions sont au-dessus des champs."
+  ],
+  "Use your own provider": [
+   "Utiliser votre propre fournisseur",
+   "OpenID Connect demande son adresse et peut porter votre propre image."
+  ],
+  "Change a provider later": [
+   "Modifier un fournisseur plus tard",
+   "Le secret client n'est plus jamais affiché."
+  ],
+  "Say who may use it": [
+   "Dire qui peut l'utiliser",
+   ""
+  ],
+  "See who is linked": [
+   "Voir qui est lié",
+   "Déliez quelqu'un, ou permettez à une personne qui s'est déliée de revenir."
+  ],
+  "Delete a provider": [
+   "Supprimer un fournisseur",
+   ""
+  ],
+  "Sign in with one press": [
+   "Se connecter en un clic",
+   "Un fournisseur qui est la voie principale est en premier, et le formulaire avec mot de passe est à un clic."
+  ],
+  "Use the password all the same": [
+   "Utiliser quand même le mot de passe",
+   ""
+  ],
+  "Link your own accounts": [
+   "Lier vos propres comptes",
+   "La page du compte montre chaque moyen de se connecter et quand il a servi pour la dernière fois."
+  ],
+  "Unlink with your password": [
+   "Délier avec votre mot de passe",
+   ""
+  ],
+  "Microsoft: say which accounts may come": [
+   "Microsoft : dire quels comptes peuvent venir",
+   "Tout le monde, les comptes professionnels et scolaires, les comptes personnels, ou une seule organisation."
+  ],
+  "GitLab: gitlab.com or your own": [
+   "GitLab : gitlab.com ou le vôtre",
+   "Activez votre propre GitLab et entrez son adresse."
+  ],
+  "Steam: nothing to enter": [
+   "Steam : rien à saisir",
+   "Steam ne donne pas de clés pour cela."
+  ],
+  "Add a passkey": [
+   "Ajouter une clé d'accès",
+   "On lui donne un nom et on prouve une fois qui on est. Ensuite, l'appareil demande le doigt, le visage ou le code PIN."
+  ],
+  "Sign in with a passkey": [
+   "Se connecter avec une clé d'accès",
+   "Un bouton à côté des autres. L'appareil montre les clés d'accès qu'il a pour ce panel, personne n'a donc de nom à taper."
+  ],
+  "See who has passkeys": [
+   "Voir qui a des clés d'accès",
+   "L'interrupteur général est sur la page du propriétaire. Ici, vous pouvez en retirer une à la fois."
+  ]
+ }
+}

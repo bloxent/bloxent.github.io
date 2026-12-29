@@ -30,10 +30,43 @@
   ]
  ],
  "limits": [
+  "Se probó en un panel y un nodo reales con un servidor Paper y programas pequeños, y los flags con Java 11, 17, 21 y 25. Los comandos de otros servidores de juego solo se separaron, revisaron y cambiaron.",
+  "Sin probar: otras distribuciones de Java que la de las imágenes del panel, correos reales y mensajes en Zrzur, Safari, Firefox y un teléfono real.",
+  "Java anterior a 15 puede no ver el límite de memoria de un servidor en un Linux actual. Allí las plantillas escriben un tamaño fijo, que no crece solo cuando el servidor recibe más memoria.",
+  "Una imagen que arranca su propio programa y no lee el comando de inicio no se puede probar. Funciona, diga lo que diga el comando.",
   "Un programa puede leer todas las variables con las que arranca, también las secretas. Quien pueda ver sus archivos o su consola quizá las encuentre allí.",
   "El juego cuenta como arrancado cuando lo dice el nodo. En algunos eggs eso ocurre en cuanto corre el programa.",
   "Después de un inicio de prueba fallido, un servidor que antes corría arranca otra vez alrededor de un minuto más tarde. Si lo paraste mientras tanto, se queda apagado.",
-  "Lo que dice sobre los flags se probó con Java 11, 17, 21 y 25. Sobre otras versiones dice menos.",
   "La línea «Bloxent by Zrzur» tiene que quedarse. Sin ella la extensión se para hasta que vuelva. El panel sigue funcionando."
- ]
+ ],
+ "features": {
+  "What is wrong is said before the start": [
+   "Lo que está mal se dice antes de arrancar",
+   "Cada bloque dice qué tiene mal, y casi todo se repara con un clic."
+  ],
+  "Add a piece": [
+   "Añade un bloque",
+   "Busca en la lista el bloque que necesitas y añádelo al comando."
+  ],
+  "Sets made for your server": [
+   "Plantillas a la medida de tu servidor",
+   "Ajustadas a su memoria y a su versión de Java, cada una con su fuente. Ves lo que cambia una plantilla antes de ponerla."
+  ],
+  "Try it first": [
+   "Pruébalo primero",
+   "El servidor arranca con el cambio. Si no está listo en el tiempo que elegiste, lo que funcionaba antes vuelve por sí solo."
+  ],
+  "Variables of your own": [
+   "Variables propias",
+   "Junto a las del egg, para el programa y en el comando. Las secretas no se vuelven a mostrar."
+  ],
+  "Compare and go back": [
+   "Compara y vuelve atrás",
+   "Lo que difiere del egg, todo lo que se cambió y quién lo hizo, con la vuelta atrás."
+  ],
+  "For administrators": [
+   "Para administradores",
+   "Para cada egg: qué se puede cambiar, qué es fijo y qué no se permite nunca. Y una lista de los servidores que arrancan algo distinto de lo que dice su egg."
+  ]
+ }
 }

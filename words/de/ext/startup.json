@@ -30,10 +30,43 @@
   ]
  ],
  "limits": [
+  "Getestet wurde auf einem echten Panel mit echtem Node, mit einem Paper-Server und kleinen Programmen, die Flags mit Java 11, 17, 21 und 25. Befehle anderer Spielserver wurden nur zerlegt, geprüft und geändert.",
+  "Nicht getestet: andere Java-Distributionen als die in den Images des Panels, echte E-Mails und Nachrichten in Zrzur, Safari, Firefox und ein echtes Handy.",
+  "Java vor 15 sieht die Speichergrenze eines Servers auf einem heutigen Linux vielleicht nicht. Die Vorlagen schreiben dort eine feste Größe, und die wächst nicht von selbst mit, wenn der Server mehr Speicher bekommt.",
+  "Ein Image, das ein eigenes Programm startet und den Startbefehl nicht liest, lässt sich nicht ausprobieren. Es läuft, egal was im Befehl steht.",
   "Ein Programm kann alle Variablen lesen, mit denen es gestartet wird, auch die geheimen. Wer seine Dateien oder die Konsole sehen darf, findet sie dort vielleicht.",
   "Das Spiel gilt als gestartet, wenn der Node es sagt. Bei manchen Eggs ist das, sobald das Programm läuft.",
   "Nach einem misslungenen Probestart startet ein Server, der vorher lief, etwa eine Minute später wieder. Hast du ihn inzwischen gestoppt, bleibt er aus.",
-  "Was es zu Flags sagt, wurde mit Java 11, 17, 21 und 25 getestet. Zu anderen Versionen sagt es weniger.",
   "Die Zeile „Bloxent by Zrzur“ muss bleiben. Ohne sie hält die Erweiterung an, bis sie wieder da ist. Das Panel läuft weiter."
- ]
+ ],
+ "features": {
+  "What is wrong is said before the start": [
+   "Fehler stehen schon vor dem Start da",
+   "Jeder Baustein sagt, was an ihm nicht stimmt, und das meiste ist mit einem Klick repariert."
+  ],
+  "Add a piece": [
+   "Einen Baustein hinzufügen",
+   "Such in der Liste nach dem Baustein, den du brauchst, und füg ihn in den Befehl ein."
+  ],
+  "Sets made for your server": [
+   "Vorlagen, passend zu deinem Server",
+   "Angepasst an seinen Speicher und seine Java-Version, jede mit ihrer Quelle. Was eine Vorlage ändert, siehst du, bevor sie eingesetzt wird."
+  ],
+  "Try it first": [
+   "Erst ausprobieren",
+   "Der Server startet mit der Änderung. Kommt er in der gewählten Zeit nicht hoch, kommt von selbst zurück, was vorher funktioniert hat."
+  ],
+  "Variables of your own": [
+   "Eigene Variablen",
+   "Neben denen des Eggs, für das Programm und im Befehl. Geheime werden nie wieder gezeigt."
+  ],
+  "Compare and go back": [
+   "Vergleichen und zurückgehen",
+   "Was vom Egg abweicht, alles, was geändert wurde und von wem, und der Weg zurück."
+  ],
+  "For administrators": [
+   "Für Administratoren",
+   "Für jedes Egg: was Leute ändern dürfen, was fest ist und was nie erlaubt ist. Dazu eine Liste der Server, die etwas anderes starten, als ihr Egg sagt."
+  ]
+ }
 }

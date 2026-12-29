@@ -1,0 +1,58 @@
+{
+ "title": "Search all server files in Pterodactyl, restore old versions",
+ "description": "File search for Pterodactyl v2: find text in all files of a server, see what takes the disk space, download from a URL and get earlier versions back.",
+ "line": "Search files, see disk usage, fetch from a URL, restore versions",
+ "problem": [
+  "You know the word stands in some settings file, but not in which one. The file manager shows one folder at a time and at most 250 entries. And when you save a wrong change, the text from before is gone.",
+  "Files adds a page that searches names and text over the whole server and opens the hit at its line. It keeps the earlier version of text files you save in the panel, so you can bring one back. It also shows which folders are the largest and loads files from an https link."
+ ],
+ "qa": [
+  [
+   "Can I search the text of all files on my server?",
+   "Yes, with the extension Node and its program on the machine. You can limit the search to a folder or some kinds of files, and use whole words or regular expressions. Without Node only names are searched, which is slower."
+  ],
+  [
+   "How do I get an old version of a config file back?",
+   "When a text file is saved in the panel, the one before is kept. You compare the two line by line and bring the old one back. At first 20 versions of a file are kept, for 30 days."
+  ],
+  [
+   "Can I use Git on my game server?",
+   "Yes, in the browser: clone a project over https, see what has changed, commit, pull, push and change the branch. Nothing has to be installed on the server. For a private project you give an access token, which is kept encrypted."
+  ],
+  [
+   "Can I download a file from a URL straight to the server?",
+   "Yes. Paste an https link, look at name and size, and choose the folder. The node loads the file, not your computer. The host has to say how large the file is."
+  ],
+  [
+   "Can I upload large files that break off half way?",
+   "Yes. An upload goes in pieces and goes on after a break, a reload or another day. At first you have 48 hours to come back. While the pieces are put together, the server needs room for twice the file."
+  ]
+ ],
+ "limits": [
+  "Versions are made only when a file is saved through the panel. Changes over SFTP, by the game or by a plugin are not seen.",
+  "Searching in text and adding up folders need the extension Node with its program on the machine.",
+  "A password you take out of a file is still in its earlier versions until their days are over or you delete them.",
+  "Passwords in hits and comparisons are covered by the name of their key. One in a sentence or under a harmless name is not recognised.",
+  "Files from addresses in private networks are refused.",
+  "Git goes over https only, not over SSH. Files over 24 MiB cannot be read or committed here.",
+  "When several people edit one file together, what others type appears about a second later. It is for plain text up to 1 MiB."
+ ],
+ "features": {
+  "Edit one file together": [
+   "Edit one file together",
+   "Everybody types at once, and each cursor carries a name. Who may only read can read along."
+  ],
+  "Work with Git": [
+   "Work with Git",
+   "See each changed file beside the last commit, then commit and push. Pulling never writes over a file with changes that are in no commit."
+  ],
+  "Change a picture, look at a sound": [
+   "Change a picture, look at a sound",
+   "Cut, turn or resize a picture, or make it the icon of the server. Of a sound you see length, sample rate and title."
+  ],
+  "Set your own shortcuts": [
+   "Set your own shortcuts",
+   "Saving, searching, a second file beside and more get the keys you want. The place of the key counts, also while you write Arabic or Russian."
+  ]
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "title": "Pterodactyl Spieler verwalten: Kick, Ban, Whitelist",
+ "description": "Spieler verwalten in Pterodactyl v2. Sieh, wer online ist, kicke, banne, pflege die Whitelist und lies Besuche. Minecraft Java und Bedrock und 19 weitere Spiele.",
+ "line": "Sehen, wer online ist, und im Panel kicken und bannen",
+ "problem": [
+  "Jemand macht auf deinem Server Sachen kaputt und soll weg. Also öffnest du die Konsole, suchst den richtigen Namen, tippst den Befehl und hoffst, dass alles richtig geschrieben ist. Wer an dem Abend sonst noch da war, steht irgendwo in den Logs.",
+  "Players bringt alle auf eine Seite: wer online ist, wer da war und wer beitreten darf. Du öffnest eine Person, siehst ihre letzten Besuche und kickst oder bannst sie mit einem Grund. Bei Minecraft Java siehst du auch Leben, Ort und Inventar. Andere Spiele zeigen, was sie hergeben."
+ ],
+ "qa": [
+  [
+   "Mit welchen Spielen funktioniert es?",
+   "Minecraft Java und Bedrock und 19 weitere, darunter Rust, ARK, Palworld, Valheim, Factorio und DayZ. Die Seite zeigt nur, was das Spiel wirklich hat, und sagt, warum der Rest fehlt."
+  ],
+  [
+   "Kann ich jemanden bannen oder auf die Whitelist setzen, während der Server aus ist?",
+   "Bei Minecraft Java ja: Whitelist, Operatoren und Bans werden dann in den Dateien des Servers geändert. Bedrock hat keine Bans, und bei anderen Spielen ist es verschieden."
+  ],
+  [
+   "Kann ich sehen und ändern, was ein Minecraft-Spieler bei sich hat?",
+   "Ja, bei Java: was jemand trägt, dabeihat und in der Endertruhe aufhebt. Solange jemand online ist, kannst du etwas wegnehmen, die Anzahl ändern oder etwas hineinlegen. Ab Minecraft 1.17 geht das auch in Shulkerkisten und Bündeln."
+  ],
+  [
+   "Kann ein Ban von selbst enden?",
+   "Ja. Bei Minecraft kann er eine Stunde bis 90 Tage dauern, und das Panel hebt ihn auf, wenn die Zeit um ist. Dafür braucht es den Scheduler (Cron) des Panels."
+  ],
+  [
+   "Können Helfer moderieren, ohne dass ich ihnen die Konsole gebe?",
+   "Ja. Es gibt vier Rechte für Subuser. Der Betreiber des Panels kann „Auch die Rechte des Panels verlangen“ ausschalten, dann braucht das Moderieren kein Recht auf die Konsole."
+  ]
+ ],
+ "limits": [
+  "Keines der 19 anderen Spiele wurde mit einem echten Server ausprobiert. Sie sind nach Dokumenten gebaut und mit nachgestellten Servern ausprobiert, die wie dokumentiert antworten.",
+  "Bedrock-Server zeigen die Allowlist, Operatoren und wer online ist, aber kein Leben, keine Gegenstände, keine Statistik und keine Tage.",
+  "Das Inventar von jemandem, der nicht online ist, kann man ansehen, aber nicht ändern. Leben, Ort und Gegenstände kommen dann aus der Datei, die der Server zuletzt gespeichert hat. Vor Minecraft 1.13 gilt das für alle.",
+  "Die letzten Besuche, die Tagesansicht und die Stunden der Woche kommen aus den Logs. Löscht der Server seine Logs, sind sie auch hier weg.",
+  "Antwortet der Server auf einen Befehl nichts, kann die Seite nur sagen, dass er gesendet wurde.",
+  "RCON, BattlEye, die Liste von FiveM und die REST-Schnittstelle von TShock sind nicht verschlüsselt. Lass Panel und Node in Netzen, denen du vertraust.",
+  "Auf einem Server lässt sich immer nur eine Kiste auf einmal ändern, und nur eine, die allein liegt, nicht mehrere auf einem Stapel."
+ ],
+ "short": "Spielerverwaltung für Minecraft: wer online ist, Kick, Ban, Teleport, Blick ins Inventar, Leben und Statistik. Dazu 19 weitere Spiele.",
+ "features": {
+  "See who is on and who was there": [
+   "Sehen, wer online ist und wer da war",
+   "Suche, filtere und sortiere. Die Seite sagt, woher ihre Liste der Leute online kommt."
+  ],
+  "Look at one person": [
+   "Eine Person ansehen",
+   "Leben, Ort, Statistik, letzte Besuche und was sie trägt und dabeihat."
+  ],
+  "Add a person": [
+   "Eine Person hinzufügen",
+   "Setz jemanden auf die Whitelist, mach ihn zum Operator oder banne ihn, auch wenn er nie da war."
+  ],
+  "Send a message": [
+   "Eine Nachricht senden",
+   "Die Nachricht erscheint nur im Chat dieser Person."
+  ],
+  "Ban with a reason": [
+   "Mit Grund bannen",
+   "Die Seite fragt, bevor sie bannt."
+  ],
+  "Read a day": [
+   "Einen Tag nachlesen",
+   "Wer an einem Tag kam und ging, mit einer Zeile pro Person."
+  ],
+  "Teleport to a place": [
+   "An einen Ort teleportieren",
+   "Wähle eine der Welten, die der Server wirklich hat. Der jetzige Ort ist schon eingetragen, und Zahlen außerhalb der Welt werden abgelehnt, bevor etwas gesendet wird."
+  ],
+  "See and change the inventory": [
+   "Das Inventar ansehen und ändern",
+   "Zeig auf einen Platz oder geh mit den Pfeiltasten hin, um zu lesen, was darin liegt. Klick darauf, um es wegzunehmen, die Anzahl zu ändern oder etwas hineinzulegen."
+  ],
+  "Give and take experience": [
+   "Erfahrung geben und nehmen",
+   "Level oder Punkte, zum Geben oder zum Nehmen."
+  ],
+  "Read the statistics": [
+   "Die Statistik lesen",
+   "Die ersten jeder Liste, und alle mit einer Suche."
+  ],
+  "Choose a thing by its picture": [
+   "Einen Gegenstand am Bild auswählen",
+   "Gib etwas oder leg es auf einen leeren Platz: Alle Gegenstände der Serverversion stehen zur Wahl, gefunden über jeden Teil ihres Namens. Eine ID aus einer Mod lässt sich weiter eintippen."
+  ],
+  "Move things": [
+   "Gegenstände verschieben",
+   "Zieh einen Gegenstand mit der Maus. Auf einem Touchscreen drückst du ihn, wählst „Verschieben“ und drückst den neuen Platz."
+  ],
+  "Give an effect": [
+   "Einen Effekt geben",
+   "Wähle den Effekt, seine Stärke und wie lange er anhält."
+  ],
+  "See and change advancements": [
+   "Fortschritte sehen und ändern",
+   "Alle Fortschritte des Spiels nach Gruppen, mit dem Tag, an dem sie erreicht wurden."
+  ],
+  "See the world around somebody": [
+   "Die Welt um jemanden herum sehen",
+   "Braucht die Erweiterung Worlds, die die Welt liest und zeichnet."
+  ],
+  "Turn the skin": [
+   "Den Skin drehen",
+   "Bei allen mit einem echten Konto. Der Skin auf diesem Bild ist von uns gezeichnet."
+  ],
+  "Ban an address": [
+   "Eine Adresse bannen",
+   "Gebannte Adressen stehen in einer eigenen Liste."
+  ],
+  "See who came how often": [
+   "Sehen, wer wie oft da war",
+   "Die Leute mit ihren Besuchen, ihren Tagen und ihrer Zeit auf dem Server."
+  ],
+  "See who is on above the console": [
+   "Über der Konsole sehen, wer online ist",
+   "Die Zahl der Leute auf dem Server steht über seiner Konsole."
+  ],
+  "The game's pictures": [
+   "Die Bilder des Spiels",
+   "Sie gehören Mojang, darum steckt keines davon in dieser Erweiterung. Das Panel holt sie aus der Datei des Spiels, die Mojang bereitstellt, und nur für Server, die Mojangs EULA akzeptiert haben. Das passiert einmal für jede Version. Nur wer angemeldet ist und die Seite sehen darf, bekommt sie, und der Betreiber kann sie abschalten."
+  ],
+  "Change what is in a box": [
+   "Ändern, was in einer Kiste ist",
+   "Eine Shulkerkiste oder ein Bündel öffnet sich wie im Spiel. Nimm etwas heraus, ändere die Anzahl oder verschieb es an einen anderen Platz."
+  ]
+ }
+}

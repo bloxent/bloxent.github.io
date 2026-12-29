@@ -1,0 +1,151 @@
+{
+ "title": "Alle Dateien in Pterodactyl durchsuchen, alte Version holen",
+ "description": "Dateisuche für Pterodactyl v2: Finde Text in allen Dateien eines Servers, sieh, was den Speicherplatz belegt, lade von einer URL und hole frühere Versionen zurück.",
+ "line": "Dateien durchsuchen, Platz prüfen, von URL laden, Version holen",
+ "problem": [
+  "Du weißt, dass das Wort in irgendeiner Einstellungsdatei steht, aber nicht in welcher. Der Dateimanager zeigt immer nur einen Ordner und höchstens 250 Einträge. Und wenn du eine falsche Änderung speicherst, ist der Text von vorher weg.",
+  "Files bringt eine Seite, die Namen und Text auf dem ganzen Server durchsucht und den Treffer an seiner Zeile öffnet. Von Textdateien, die du im Panel speicherst, hebt es die frühere Version auf, damit du sie zurückholen kannst. Es zeigt auch, welche Ordner am größten sind, und lädt Dateien von einem https-Link."
+ ],
+ "qa": [
+  [
+   "Kann ich den Text aller Dateien auf meinem Server durchsuchen?",
+   "Ja, mit der Erweiterung Node und ihrem Programm auf der Maschine. Du kannst die Suche auf einen Ordner oder bestimmte Dateiarten begrenzen und ganze Wörter oder reguläre Ausdrücke benutzen. Ohne Node werden nur Namen durchsucht, und das ist langsamer."
+  ],
+  [
+   "Wie bekomme ich eine alte Version einer Config-Datei zurück?",
+   "Wird eine Textdatei im Panel gespeichert, bleibt die vorige erhalten. Du vergleichst beide Zeile für Zeile und holst die alte zurück. Voreingestellt bleiben 20 Versionen einer Datei 30 Tage lang."
+  ],
+  [
+   "Kann ich Git auf meinem Spielserver benutzen?",
+   "Ja, im Browser: ein Projekt über https klonen, sehen, was sich geändert hat, committen, pullen, pushen und den Branch wechseln. Auf dem Server muss nichts installiert werden. Für ein privates Projekt gibst du einen Zugriffstoken an, der verschlüsselt gespeichert wird."
+  ],
+  [
+   "Kann ich eine Datei von einer URL direkt auf den Server laden?",
+   "Ja. Füge einen https-Link ein, sieh dir Name und Größe an und wähle den Ordner. Die Node lädt die Datei, nicht dein Computer. Der Host muss sagen, wie groß die Datei ist."
+  ],
+  [
+   "Kann ich große Dateien hochladen, wenn die Verbindung abbricht?",
+   "Ja. Ein Upload läuft in Teilen und geht nach einer Unterbrechung, einem Neuladen oder an einem anderen Tag weiter. Anfangs hast du dafür 48 Stunden Zeit. Während die Teile zusammengesetzt werden, braucht der Server Platz für das Doppelte der Datei."
+  ]
+ ],
+ "limits": [
+  "Versionen entstehen nur, wenn eine Datei über das Panel gespeichert wird. Änderungen über SFTP, durch das Spiel oder durch ein Plugin werden nicht gesehen.",
+  "Die Suche im Text und das Zusammenzählen von Ordnern brauchen die Erweiterung Node mit ihrem Programm auf der Maschine.",
+  "Ein Passwort, das du aus einer Datei nimmst, steht noch in ihren früheren Versionen, bis deren Tage um sind oder du sie löschst.",
+  "Passwörter in Treffern und Vergleichen werden am Namen ihres Schlüssels erkannt und verdeckt. Eines in einem Satz oder unter einem harmlosen Namen wird nicht erkannt.",
+  "Dateien von Adressen in privaten Netzwerken werden abgelehnt.",
+  "Git läuft nur über https, nicht über SSH. Dateien über 24 MiB lassen sich hier nicht lesen oder committen.",
+  "Bearbeiten mehrere eine Datei zusammen, erscheint das Getippte der anderen etwa eine Sekunde später. Das geht mit reinem Text bis 1 MiB."
+ ],
+ "short": "Ordner neben der Liste, Tabs, Archive, Tabellen, NBT und Datenbanken im Browser, große Uploads, die nach einer Unterbrechung weitergehen, Git, gemeinsames Bearbeiten, Suche und frühere Versionen.",
+ "features": {
+  "Find things in the file manager": [
+   "Im Dateimanager etwas finden",
+   "Das Feld über der Liste sucht in allem, was im Ordner liegt, auch in dem, was das Panel weglässt. Die letzte Zeile sucht dieselben Wörter in allen Dateien."
+  ],
+  "Keep folders and files close": [
+   "Ordner und Dateien griffbereit halten",
+   "Markiere einen Ordner als Favorit. Die zuletzt geöffneten Dateien stehen neben den Favoriten."
+  ],
+  "Look at pictures and packed logs": [
+   "Bilder und gepackte Logs ansehen",
+   "Sieh ein Bild, ohne es herunterzuladen. Ein als `.gz` gepacktes Log wird entpackt und vom Ende her gezeigt."
+  ],
+  "Do more with one file": [
+   "Mehr mit einer Datei tun",
+   "Im Menü einer Datei gibt es jetzt frühere Versionen und das Kopieren des Pfads. Einen Ordner kannst du dort zum Favoriten machen."
+  ],
+  "Start from a template": [
+   "Mit einer Vorlage anfangen",
+   "Wähle eine Vorlage, sieh dir ihren Text an und gib der Datei einen Namen. Die Vorlagen schreibt der Betreiber des Panels."
+  ],
+  "Rename several files at once": [
+   "Mehrere Dateien auf einmal umbenennen",
+   "Suchen und ersetzen, Text davor oder dahinter setzen, Groß- und Kleinschreibung ändern oder Nummern anhängen. Die neuen Namen siehst du, bevor sich etwas ändert."
+  ],
+  "Search all files": [
+   "Alle Dateien durchsuchen",
+   "Namen, Text oder beides, in einem Ordner oder überall, auch nur bestimmte Dateiarten. Treffer sind nach Datei gruppiert, mit der Zeile drumherum, und ein Klick öffnet die Datei an dieser Zeile. Die Suche im Text braucht die Erweiterung Node."
+  ],
+  "See mistakes before saving": [
+   "Fehler vor dem Speichern sehen",
+   "JSON, YAML und `.properties` werden beim Tippen geprüft. Beim Speichern einer kaputten Datei wird gefragt, und du kannst trotzdem speichern."
+  ],
+  "Get an earlier version back": [
+   "Eine frühere Version zurückholen",
+   "Bei jeder im Panel gespeicherten Textdatei bleibt die vorige erhalten. Die Liste zeigt die Dateien, von denen es Versionen gibt."
+  ],
+  "Compare two versions": [
+   "Zwei Versionen vergleichen",
+   "Wähle eine Version und vergleiche sie Zeile für Zeile mit der jetzigen Datei. Hole sie zurück oder entferne sie."
+  ],
+  "Delete the versions": [
+   "Die Versionen löschen",
+   "Entferne alle früheren Versionen, wenn sie nicht lesbar bleiben sollen. Die Dateien selbst bleiben."
+  ],
+  "See what takes the space": [
+   "Sehen, was den Platz belegt",
+   "Jeder Ordner mit allem, was darin liegt, der größte zuerst, und darunter die größten Dateien. Braucht die Erweiterung Node."
+  ],
+  "Fetch a file from an address": [
+   "Eine Datei von einer Adresse holen",
+   "Füge einen https-Link ein und sieh ihn dir erst an: Name, Größe und Host. Dann wähle den Ordner. Die Node lädt die Datei."
+  ],
+  "Set the limits": [
+   "Die Grenzen festlegen",
+   "Der Betreiber des Panels legt unter Admin, Extensions die Grenzen fest und schaltet Teile aus."
+  ],
+  "Go to a file by its name": [
+   "Mit dem Namen zu einer Datei springen",
+   "Strg+P öffnet ein Feld. Tippe einen Teil des Namens oder `>` für Aktionen. `:` und eine Zahl führt zu einer Zeile."
+  ],
+  "Two files side by side": [
+   "Zwei Dateien nebeneinander",
+   "Leg eine zweite Datei neben die erste, ändere beide und speichere jede für sich."
+  ],
+  "Look into an archive": [
+   "In ein Archiv hineinsehen",
+   "zip, jar, tar, tar.gz und gz. Öffne die Ordner darin, lies einen Text, lade eine Datei herunter oder leg sie in einen Ordner des Servers."
+  ],
+  "Edit CSV as a table": [
+   "CSV als Tabelle bearbeiten",
+   "Klick in eine Zelle und tippe. Nur die Zeilen, die du änderst, werden neu geschrieben, der Rest der Datei bleibt, wie er war."
+  ],
+  "Change values in NBT files": [
+   "Werte in NBT-Dateien ändern",
+   "`level.dat` und andere `.dat`- und `.nbt`-Dateien, gepackt oder nicht. Große Zahlen behalten jede Stelle."
+  ],
+  "Read a database": [
+   "Eine Datenbank lesen",
+   "Die Tabellen einer SQLite-Datei, 100 Zeilen je Seite, mit Suche. Nur zum Lesen: Ein laufender Server hält die Datei offen, und eine Änderung von außen könnte sie beschädigen."
+  ],
+  "See the end of a large log": [
+   "Das Ende eines großen Logs sehen",
+   "Der letzte Teil einer Datei, die für den Editor viel zu groß ist. Mit der Erweiterung Node kannst du weiter nach oben gehen und mitlesen."
+  ],
+  "Upload large files": [
+   "Große Dateien hochladen",
+   "Bricht die Verbindung ab, geht der Upload von selbst weiter. Nach dem Neuladen wählst du dieselbe Datei noch einmal, und er macht dort weiter, wo er aufgehört hat."
+  ],
+  "Share one file": [
+   "Eine einzelne Datei teilen",
+   "Wähle, wie lange und wie viele Downloads. Der Link wird einmal gezeigt. Die offenen Links des Servers stehen darunter, jeder mit einem Knopf zum Beenden."
+  ],
+  "Edit one file together": [
+   "Eine Datei zusammen bearbeiten",
+   "Alle tippen gleichzeitig, und jeder Cursor trägt einen Namen. Wer nur lesen darf, liest mit."
+  ],
+  "Work with Git": [
+   "Mit Git arbeiten",
+   "Sieh jede geänderte Datei neben dem letzten Commit, dann committe und pushe. Dateien mit Änderungen ohne Commit werden beim Pullen nie überschrieben."
+  ],
+  "Change a picture, look at a sound": [
+   "Ein Bild ändern, einen Ton ansehen",
+   "Bilder zuschneiden, drehen, in der Größe ändern oder zum Server-Icon machen. Bei einem Ton siehst du Länge, Abtastrate und Titel."
+  ],
+  "Set your own shortcuts": [
+   "Eigene Tastenkürzel",
+   "Speichern, Suchen, eine zweite Datei daneben und mehr bekommen die Tasten, die du willst. Es zählt der Platz der Taste, auch wenn du Arabisch oder Russisch schreibst."
+  ]
+ }
+}

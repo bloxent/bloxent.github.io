@@ -29,10 +29,31 @@
   ]
  ],
  "limits": [
+  "Tried on a real panel and node with a Paper server and small programs, and the flags with Java 11, 17, 21 and 25. Commands of other game servers were only taken apart, checked and changed.",
+  "Not tried: other Java distributions than the one in the panel's images, real emails and messages in Zrzur, Safari, Firefox and a real phone.",
+  "Java before 15 may not see the memory limit of a server on a Linux of today. There the sets write a fixed size, and it does not grow by itself when the server gets more memory.",
+  "An image that starts a program of its own and does not read the start command cannot be tried out. It runs, whatever the command says.",
   "A program can read all variables it is started with, also the secret ones. Whoever may see its files or console may find them there.",
   "The game counts as up when the node says so. For some eggs that is as soon as the program runs.",
   "After a trial that failed, a server that ran before starts again about a minute later. If you stopped it meanwhile, it stays off.",
-  "What it says about flags was tried with Java 11, 17, 21 and 25. For other versions it says less.",
   "The line \"Bloxent by Zrzur\" has to stay. Without it the extension stops until it is back. The panel goes on."
- ]
+ ],
+ "features": {
+  "Add a piece": [
+   "Add a piece",
+   "Search the list for the piece you need and add it to the command."
+  ],
+  "Variables of your own": [
+   "Variables of your own",
+   "Beside those of the egg, for the program and in the command. Secret ones are never shown again."
+  ],
+  "Compare and go back": [
+   "Compare and go back",
+   "What differs from the egg, everything that was changed and by whom, and the way back."
+  ],
+  "For administrators": [
+   "For administrators",
+   "For each egg: what people may change, what is fixed and what is never allowed. And a list of the servers that run something other than their egg says."
+  ]
+ }
 }

@@ -30,10 +30,43 @@
   ]
  ],
  "limits": [
+  "Essayé sur un vrai panel et un vrai node avec un serveur Paper et de petits programmes, et les flags avec Java 11, 17, 21 et 25. Les commandes d'autres serveurs de jeu ont seulement été découpées, vérifiées et modifiées.",
+  "Pas essayé : d'autres distributions Java que celle des images du panel, de vrais e-mails et messages dans Zrzur, Safari, Firefox et un vrai téléphone.",
+  "Avant la version 15, Java peut ne pas voir la limite de mémoire d'un serveur sur un Linux actuel. Les modèles y écrivent une taille fixe, qui ne grandit pas toute seule quand le serveur reçoit plus de mémoire.",
+  "Une image qui démarre son propre programme sans lire la commande de démarrage ne peut pas être essayée. Elle tourne, quoi que dise la commande.",
   "Un programme peut lire toutes les variables avec lesquelles il démarre, même les secrètes. Qui voit ses fichiers ou sa console peut les y trouver.",
   "Le jeu compte comme démarré quand le node le dit. Pour certains eggs, c'est dès que le programme tourne.",
   "Après un essai raté, un serveur qui tournait avant redémarre environ une minute plus tard. Si vous l'avez arrêté entre-temps, il reste éteint.",
-  "Ce qu'il dit des flags a été essayé avec Java 11, 17, 21 et 25. Pour les autres versions, il en dit moins.",
   "La ligne « Bloxent by Zrzur » doit rester. Sans elle, l'extension s'arrête jusqu'à son retour. Le panel continue."
- ]
+ ],
+ "features": {
+  "What is wrong is said before the start": [
+   "Ce qui ne va pas est dit avant le démarrage",
+   "Chaque bloc dit ce qui ne va pas chez lui, et l'essentiel se répare en un clic."
+  ],
+  "Add a piece": [
+   "Ajouter un bloc",
+   "Cherchez dans la liste le bloc qu'il vous faut et ajoutez-le à la commande."
+  ],
+  "Sets made for your server": [
+   "Des modèles adaptés à votre serveur",
+   "Adaptés à sa mémoire et à sa version de Java, chacun avec sa source. Vous voyez ce qu'un modèle change avant de l'appliquer."
+  ],
+  "Try it first": [
+   "Essayer d'abord",
+   "Le serveur démarre avec le changement. S'il n'est pas prêt dans le temps choisi, ce qui marchait avant revient tout seul."
+  ],
+  "Variables of your own": [
+   "Vos propres variables",
+   "À côté de celles de l'egg, pour le programme et dans la commande. Les secrètes ne sont plus jamais montrées."
+  ],
+  "Compare and go back": [
+   "Comparer et revenir en arrière",
+   "Ce qui diffère de l'egg, tout ce qui a été changé et par qui, avec le retour en arrière."
+  ],
+  "For administrators": [
+   "Pour les administrateurs",
+   "Pour chaque egg : ce qu'on peut changer, ce qui est fixe et ce qui n'est jamais permis. Et la liste des serveurs qui lancent autre chose que leur egg."
+  ]
+ }
 }

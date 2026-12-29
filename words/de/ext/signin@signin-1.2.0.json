@@ -1,0 +1,112 @@
+{
+ "title": "Pterodactyl SSO und Social Login: Google, GitHub, OIDC",
+ "description": "Social Login, SSO und Passkeys für Pterodactyl v2. Anmelden mit Zrzur, Google, Microsoft, GitHub, GitLab, Steam oder deinem eigenen Anbieter mit OpenID Connect.",
+ "line": "Mit Zrzur, Google, GitHub oder eigenem Anbieter anmelden",
+ "problem": [
+  "Deine Leute haben schon irgendwo ein Konto, bei Google, GitHub oder in deinem eigenen Keycloak. Für das Panel brauchen sie noch ein Passwort, und das vergessen sie. Dann schreiben sie dir, und du setzt es von Hand zurück.",
+  "Sign-in setzt für jeden Anbieter einen Knopf auf die Anmeldeseite. Du fügst einen Anbieter in vier Schritten hinzu, mit der Weiterleitungsadresse zum Kopieren, und eine Prüfung sagt, was nicht stimmt. Du entscheidest, wer ihn benutzen darf und ob neue Leute ein Konto bekommen. Das Formular mit dem Passwort bleibt immer."
+ ],
+ "qa": [
+  [
+   "Welche Anbieter kann ich benutzen?",
+   "Zrzur, Google, Microsoft, GitHub, GitLab, Twitch, Steam, jeder Anbieter mit OpenID Connect, der mit einem Schlüssel signiert, und Dienste, die nur OAuth 2 sprechen. Du kannst auch Passkeys einschalten: Finger, Gesicht oder PIN statt eines Passworts."
+  ],
+  [
+   "Können neue Leute von selbst ein Konto bekommen?",
+   "Nur, wenn du es für diesen Anbieter einschaltest. Am Anfang können nur Leute mit einem Konto hier den Knopf benutzen, nachdem sie es verknüpft haben. Neue Konten sind nie Administratoren."
+  ],
+  [
+   "Kann jemand ein Konto mit derselben E-Mail-Adresse übernehmen?",
+   "Eine Adresse allein genügt nie. Vor der ersten Verknüpfung gibt die Person einen Code ein, der an diese Adresse ging, und dazu das Passwort des Kontos. Administratoren verknüpfen nur von Hand."
+  ],
+  [
+   "Wird die Zwei-Faktor-Abfrage noch verlangt?",
+   "Ja. Der Zwei-Faktor-Schritt des Panels kommt auch nach dem Anbieter."
+  ],
+  [
+   "Kann ich Bots aufhalten, die Passwörter raten?",
+   "Ja, mit Cloudflare Turnstile oder hCaptcha und eigenen Schlüsseln. Die Prüfung steht vor dem Passwortformular, immer oder erst nach drei falschen Passwörtern. Antwortet der Dienst nicht, geht die Anmeldung ohne sie. So kann sie dich nicht aussperren."
+  ]
+ ],
+ "limits": [
+  "Google, Microsoft, GitHub, GitLab, Twitch, Steam, Authentik, Keycloak und Paymenter wurden noch nicht mit einem echten Konto ausprobiert, Passkeys noch nicht mit einem echten Handy oder Sicherheitsschlüssel. Ausprobiert wurde es mit nachgestellten und mit einem Zrzur 27.0.0 auf einem Computer von uns.",
+  "Wer beim Anbieter entfernt wird, behält hier sein Konto, und offene Sitzungen laufen weiter.",
+  "Das Panel kann Konten nicht sperren, also kann es diese Erweiterung auch nicht.",
+  "Die Adresse eines Anbieters lässt sich nicht ändern, solange Leute mit ihm verknüpft sind.",
+  "Das Panel braucht eine https-Adresse, und `APP_URL` muss genau die Adresse sein, die die Leute öffnen.",
+  "Anbieter mit OpenID Connect, die mit dem Client-Secret signieren (HS256), werden abgelehnt.",
+  "Mit der Prüfung gegen Bots lädt der Browser das Skript von Cloudflare oder hCaptcha. Erwähne das in deiner Datenschutzerklärung.",
+  "Programme, die sich mit einem Passwort statt mit einem API-Schlüssel anmelden, kommen an der Prüfung gegen Bots nicht vorbei."
+ ],
+ "short": "Man meldet sich im Panel mit einem Konto an, das man schon hat: Zrzur, Google, Microsoft, GitHub, GitLab, Twitch, Steam oder dein eigener Anbieter mit OpenID Connect oder OAuth 2. Oder mit einem Passkey.",
+ "features": {
+  "Add a provider": [
+   "Einen Anbieter hinzufügen",
+   "Neun Arten, Zrzur zuerst."
+  ],
+  "Copy the redirect address and enter the keys": [
+   "Die Weiterleitungsadresse kopieren und die Schlüssel eintragen",
+   "Über den Feldern steht eine kurze Anleitung."
+  ],
+  "Use your own provider": [
+   "Deinen eigenen Anbieter benutzen",
+   "OpenID Connect fragt nach seiner Adresse und kann dein eigenes Bild tragen."
+  ],
+  "Change a provider later": [
+   "Einen Anbieter später ändern",
+   "Das Client-Secret wird nie wieder angezeigt."
+  ],
+  "Say who may use it": [
+   "Sagen, wer ihn benutzen darf",
+   ""
+  ],
+  "See who is linked": [
+   "Sehen, wer verknüpft ist",
+   "Löse die Verknüpfung von jemandem, oder lass jemanden zurück, der sie selbst gelöst hat."
+  ],
+  "Delete a provider": [
+   "Einen Anbieter löschen",
+   ""
+  ],
+  "Sign in with one press": [
+   "Mit einem Klick anmelden",
+   "Ein Anbieter, der der Hauptweg ist, steht zuerst, und das Formular mit dem Passwort ist einen Klick entfernt."
+  ],
+  "Use the password all the same": [
+   "Trotzdem das Passwort benutzen",
+   ""
+  ],
+  "Link your own accounts": [
+   "Die eigenen Konten verknüpfen",
+   "Die Kontoseite zeigt jeden Weg hinein und wann er zuletzt benutzt wurde."
+  ],
+  "Unlink with your password": [
+   "Mit dem Passwort die Verknüpfung lösen",
+   ""
+  ],
+  "Microsoft: say which accounts may come": [
+   "Microsoft: sagen, welche Konten kommen dürfen",
+   "Alle, Konten von Arbeit und Schule, private Konten oder nur eine Organisation."
+  ],
+  "GitLab: gitlab.com or your own": [
+   "GitLab: gitlab.com oder dein eigenes",
+   "Schalte dein eigenes GitLab ein und trag seine Adresse ein."
+  ],
+  "Steam: nothing to enter": [
+   "Steam: nichts einzutragen",
+   "Steam gibt dafür keine Schlüssel aus."
+  ],
+  "Add a passkey": [
+   "Einen Passkey hinzufügen",
+   "Man gibt ihm einen Namen und zeigt einmal, wer man ist. Dann fragt das Gerät nach Finger, Gesicht oder PIN."
+  ],
+  "Sign in with a passkey": [
+   "Mit einem Passkey anmelden",
+   "Ein Knopf neben den anderen. Das Gerät zeigt die Passkeys, die es für dieses Panel hat, also muss niemand einen Namen tippen."
+  ],
+  "See who has passkeys": [
+   "Sehen, wer Passkeys hat",
+   "Der Schalter für alle steht auf der Seite für den Besitzer. Hier kannst du einzelne wegnehmen."
+  ]
+ }
+}

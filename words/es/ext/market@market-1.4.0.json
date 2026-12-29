@@ -1,0 +1,107 @@
+{
+ "title": "Instalar plugins y mods de Minecraft en Pterodactyl: Market",
+ "description": "Instalador de plugins y mods para Pterodactyl v2. Busca en Modrinth, Hangar, SpigotMC, uMod y CurseForge, instala modpacks, actualiza y deshaz un cambio.",
+ "line": "Instala plugins, mods y modpacks desde el panel",
+ "problem": [
+  "Añadir un plugin a mano significa encontrar la versión correcta, descargar un jar, subirlo y esperar que encaje. Con un modpack se te va una tarde.",
+  "Market pone en el servidor una página donde buscas en varias fuentes a la vez. Primero lee el software y la versión del servidor y muestra lo que encaja. Antes de que se escriba nada ves qué archivos vienen, qué más necesitan y qué se reemplazaría."
+ ],
+ "qa": [
+  [
+   "¿De dónde vienen los plugins y mods?",
+   "De Modrinth, Hangar, SpigotMC y las releases de proyectos en GitHub, de Poggit para PocketMine, de uMod para Rust y de Thunderstore para Valheim. CurseForge aparece cuando el dueño del panel pone una clave propia."
+  ],
+  [
+   "¿Puedo deshacer una actualización que rompió mi servidor?",
+   "Sí. Los archivos viejos esperan en la carpeta `.market` del servidor, y cada cambio se puede deshacer durante 14 días, también un modpack entero. El dueño puede cambiar el número de días."
+  ],
+  [
+   "¿Instala modpacks?",
+   "Sí, de Modrinth, y de CurseForge con una clave tuya. Primero se lee el paquete, y no cambia nada hasta que aceptas. Si necesita otro software de servidor, la extensión Versions lo trae."
+  ],
+  [
+   "¿Ve los plugins que subí yo?",
+   "Sí. Lista todos los archivos de las carpetas y reconoce por su suma de verificación los que conocen Modrinth o Hangar. Puedes actualizarlos, desactivarlos o quitarlos."
+  ],
+  [
+   "¿Puede el dueño del panel limitar lo que se instala?",
+   "Sí: qué fuentes están abiertas, cuántos archivos puede tener un servidor, qué tamaño puede tener un archivo y qué proyectos están bloqueados."
+  ]
+ ],
+ "limits": [
+  "Sin la extensión Versions no cambia el software del servidor. Cuando un modpack necesita otro, lo dice y explica qué hacer.",
+  "SpigotMC no da sumas de verificación y solo versiones aproximadas. Los proyectos de pago son solo enlaces.",
+  "CurseForge se hizo a partir de su documentación y se probó con respuestas simuladas, no con una clave real.",
+  "Los ajustes que escribió el propio plugin se quedan como están cuando deshaces un cambio.",
+  "Los paquetes de Thunderstore que traen algo más que plugins hay que instalarlos a mano.",
+  "De GitHub solo se pueden instalar archivos adjuntos a una release. GitHub no dice para qué versión del juego son, y las releases antiguas no tienen suma de verificación.",
+  "La lista de Poggit es un archivo que ya no crece. Para PowerNukkitX, pega la dirección de GitHub del plugin."
+ ],
+ "short": "Encuentra, instala, actualiza y quita plugins, mods, modpacks, paquetes de datos y de recursos, deja entrar a la gente de Bedrock y cuida los add-ons de un servidor Bedrock.",
+ "features": {
+  "Find add-ons for this server": [
+   "Encuentra complementos para este servidor",
+   "La página conoce el software y la versión del servidor y muestra lo que encaja."
+  ],
+  "Choose sources and kinds": [
+   "Elige fuentes y tipos",
+   "Puedes acotar la lista por tipo, fuente y orden."
+  ],
+  "Search": [
+   "Busca",
+   "Busca en todas las fuentes activadas a la vez."
+  ],
+  "Read about a project": [
+   "Lee sobre un proyecto",
+   "Un proyecto se abre con su descripción y sus versiones antes de que lo instales."
+  ],
+  "See the plan before installing": [
+   "Mira el plan antes de instalar",
+   "Ves qué archivos vienen, de dónde y qué necesitan, antes de que se escriba nada."
+  ],
+  "See what is installed": [
+   "Mira qué está instalado",
+   "Aparecen los archivos que ya están en el servidor. Puedes actualizarlos, desactivarlos o quitarlos."
+  ],
+  "Take a change back": [
+   "Deshaz un cambio",
+   "Cada cambio se guarda unos días y se puede deshacer. Las carpetas que un pack apartó enteras (plugins, mods, mundos) se quedan hasta que las borres; la pestaña «Cambios» muestra cuánto ocupan."
+  ],
+  "Settings for the owner": [
+   "Ajustes para el dueño",
+   "El dueño del panel elige las fuentes y pone los límites."
+  ],
+  "A modpack for a server with other software": [
+   "Un modpack para un servidor con otro software",
+   "El resumen dice qué llega, qué se aparta y qué necesita el servidor, antes de que pase nada."
+  ],
+  "Which mods are in a pack": [
+   "Qué mods hay en un pack",
+   "Elige la versión del pack y mira qué mods trae antes de instalarlo."
+  ],
+  "Let Bedrock players in": [
+   "Deja entrar a la gente de Bedrock",
+   "Geyser y Floodgate se configuran con una pulsación. La página dice si el puerto responde y qué tienen que escribir los jugadores. El puerto es uno que ya tiene el servidor o uno nuevo que da el panel."
+  ],
+  "Add-ons of a Bedrock server": [
+   "Add-ons de un servidor Bedrock",
+   "Activa y desactiva paquetes para un mundo y ponlos en orden."
+  ],
+  "Several resource packs as one": [
+   "Varios paquetes de recursos en uno",
+   "Reúne paquetes mientras miras, ponlos en orden y el servidor da a los jugadores un solo paquete. Gana el que está más arriba, y las listas de palabras y sonidos se unen."
+  ],
+  "Take it back by itself": [
+   "Vuelve atrás por sí mismo",
+   "Deja que el servidor arranque con lo nuevo. Si no arranca, Market devuelve lo que había y muestra lo que dijo la consola."
+  ],
+  "Several at once": [
+   "Varios a la vez",
+   "Marca plugins instalados y desactívalos, instálalos de nuevo o quítalos todos juntos."
+  ],
+  "A mod that needs other software": [
+   "Un mod que necesita otro software",
+   "Cuando un mod de Fabric es para un servidor con Paper, el software puede cambiar en el mismo paso."
+  ]
+ }
+}

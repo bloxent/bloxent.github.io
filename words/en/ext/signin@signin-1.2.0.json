@@ -1,0 +1,41 @@
+{
+ "title": "Pterodactyl SSO and social login: Google, GitHub, OIDC",
+ "description": "Social login, SSO and passkeys for Pterodactyl v2. Sign in with Zrzur, Google, Microsoft, GitHub, GitLab, Steam or your own OpenID Connect provider.",
+ "line": "Sign in with Zrzur, Google, GitHub or your own provider",
+ "problem": [
+  "Your people already have an account somewhere, at Google, GitHub or in your own Keycloak. For the panel they need one more password, and they forget it. Then they write to you, and you reset it by hand.",
+  "Sign-in puts one button per provider on the sign-in page. You add a provider in four steps, with the redirect address to copy, and a check says what is wrong. You decide who may use it and whether new people get an account. The password form always stays."
+ ],
+ "qa": [
+  [
+   "Which providers can I use?",
+   "Zrzur, Google, Microsoft, GitHub, GitLab, Twitch, Steam, any OpenID Connect provider that signs with a key, and services that only speak OAuth 2. You can also switch on passkeys: a finger, a face or a PIN instead of a password."
+  ],
+  [
+   "Can new people get an account by themselves?",
+   "Only if you switch it on for that provider. At first only people with an account here can use the button, after linking it. New accounts are never administrators."
+  ],
+  [
+   "Can somebody take over an account with the same e-mail address?",
+   "An address alone is never enough. Before the first link the person enters a code sent to that address and the password of the account. Administrators link by hand only."
+  ],
+  [
+   "Is two-factor still asked?",
+   "Yes. The two-factor step of the panel comes after the provider as well."
+  ],
+  [
+   "Can I stop robots that guess passwords?",
+   "Yes, with Cloudflare Turnstile or hCaptcha and keys of your own. The check stands before the password form, always or only after three wrong passwords. When the service does not answer, people sign in without it, so it cannot lock you out."
+  ]
+ ],
+ "limits": [
+  "Google, Microsoft, GitHub, GitLab, Twitch, Steam, Authentik, Keycloak and Paymenter have not been tried with a real account yet, and passkeys not with a real phone or security key. It was tried with pretended ones and with a Zrzur 27.0.0 on a computer of ours.",
+  "Removing somebody at the provider does not delete the account here, and sessions that are open go on.",
+  "The panel cannot lock accounts, so this extension cannot either.",
+  "The address of a provider cannot change while people are linked with it.",
+  "The panel needs an https address, and `APP_URL` has to be exactly the address people open.",
+  "OpenID Connect providers that sign with the client secret (HS256) are refused.",
+  "With the check against robots, the browser loads the script of Cloudflare or hCaptcha. Mention that in your privacy text.",
+  "Programs that sign in with a password instead of an API key cannot pass the check against robots."
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "title": "Buscar en los archivos de Pterodactyl y recuperar versiones",
+ "description": "Búsqueda de archivos para Pterodactyl v2: encuentra texto en todo el servidor, mira qué ocupa el disco, descarga desde una URL y recupera versiones anteriores.",
+ "line": "Busca en archivos, mira el uso del disco y recupera versiones",
+ "problem": [
+  "Sabes que la palabra está en algún archivo de ajustes, pero no en cuál. El gestor de archivos muestra una carpeta cada vez y como mucho 250 entradas. Y cuando guardas un cambio equivocado, el texto de antes ya no está.",
+  "Files añade una página que busca nombres y texto en todo el servidor y abre el resultado en su línea. Conserva la versión anterior de los archivos de texto que guardas en el panel, para que puedas recuperarla. También muestra qué carpetas son las más grandes y trae archivos desde un enlace https."
+ ],
+ "qa": [
+  [
+   "¿Puedo buscar en el texto de todos los archivos de mi servidor?",
+   "Sí, con la extensión Node y su programa en la máquina. Puedes limitar la búsqueda a una carpeta o a algunos tipos de archivo, y usar palabras completas o expresiones regulares. Sin Node solo se buscan nombres, y va más lento."
+  ],
+  [
+   "¿Cómo recupero una versión vieja de un archivo de configuración?",
+   "Cuando un archivo de texto se guarda en el panel, se conserva el anterior. Comparas los dos línea por línea y recuperas el viejo. De entrada se guardan 20 versiones por archivo durante 30 días."
+  ],
+  [
+   "¿Puedo usar Git en mi servidor de juego?",
+   "Sí, en el navegador: clonar un proyecto por https, ver qué ha cambiado, hacer commit, pull y push, y cambiar de rama. No hay que instalar nada en el servidor. Para un proyecto privado das un token de acceso, que se guarda cifrado."
+  ],
+  [
+   "¿Puedo descargar un archivo de una URL directamente al servidor?",
+   "Sí. Pega un enlace https, mira el nombre y el tamaño, y elige la carpeta. El archivo lo descarga el nodo, no tu equipo. El host tiene que decir cuánto ocupa el archivo."
+  ],
+  [
+   "¿Puedo subir archivos grandes si se corta la conexión?",
+   "Sí. La subida va por partes y sigue después de un corte, de recargar la página o al día siguiente. De entrada tienes 48 horas para volver. Mientras se juntan las partes, el servidor necesita espacio para el doble del archivo."
+  ]
+ ],
+ "limits": [
+  "Solo se crean versiones cuando un archivo se guarda desde el panel. Los cambios por SFTP, del juego o de un plugin no se ven.",
+  "Buscar en el texto y sumar carpetas necesita la extensión Node con su programa en la máquina.",
+  "Una contraseña que quitas de un archivo sigue en sus versiones anteriores hasta que pasen sus días o las borres.",
+  "Las contraseñas en resultados y comparaciones se tapan por el nombre de su clave. Una dentro de una frase o con un nombre inofensivo no se reconoce.",
+  "Los archivos de direcciones en redes privadas se rechazan.",
+  "Git va solo por https, no por SSH. Los archivos de más de 24 MiB no se pueden leer ni incluir en un commit aquí.",
+  "Cuando varias personas editan un archivo juntas, lo que escriben los demás aparece cerca de un segundo después. Es para texto simple de hasta 1 MiB."
+ ],
+ "short": "Carpetas junto a la lista, pestañas, archivos comprimidos, tablas, NBT y bases de datos en el navegador, subidas grandes que siguen tras un corte, Git, edición entre varios, búsqueda y versiones anteriores.",
+ "features": {
+  "Find things in the file manager": [
+   "Encuentra cosas en el gestor de archivos",
+   "El campo encima de la lista busca en todo lo que hay en la carpeta, también en lo que el panel deja fuera. La última línea busca las mismas palabras en todos los archivos."
+  ],
+  "Keep folders and files close": [
+   "Ten cerca carpetas y archivos",
+   "Marca una carpeta como favorita. Los últimos archivos abiertos aparecen junto a los favoritos."
+  ],
+  "Look at pictures and packed logs": [
+   "Mira imágenes y logs comprimidos",
+   "Mira una imagen sin descargarla. Un log comprimido como `.gz` se descomprime y se muestra desde el final."
+  ],
+  "Do more with one file": [
+   "Haz más con un archivo",
+   "El menú de un archivo tiene además las versiones anteriores y copiar la ruta. Una carpeta se puede marcar ahí como favorita."
+  ],
+  "Start from a template": [
+   "Empieza con una plantilla",
+   "Elige una plantilla, mira su texto y dale un nombre al archivo. Las plantillas las escribe el dueño del panel."
+  ],
+  "Rename several files at once": [
+   "Cambia el nombre de varios archivos a la vez",
+   "Busca y reemplaza, pon texto delante o detrás, cambia mayúsculas y minúsculas o añade números. Los nombres nuevos se muestran antes de que cambie nada."
+  ],
+  "Search all files": [
+   "Busca en todos los archivos",
+   "Nombres, texto o las dos cosas, en una carpeta o en todas partes, solo en algunos tipos de archivo. Los resultados se agrupan por archivo con la línea de alrededor; un clic abre el archivo en esa línea. Buscar en el texto necesita la extensión Node."
+  ],
+  "See mistakes before saving": [
+   "Ve los errores antes de guardar",
+   "JSON, YAML y `.properties` se comprueban mientras escribes. Al guardar un archivo con errores se pregunta antes, y puedes guardar de todos modos."
+  ],
+  "Get an earlier version back": [
+   "Recupera una versión anterior",
+   "Cada archivo de texto guardado en el panel conserva el de antes. La lista muestra los archivos que tienen versiones."
+  ],
+  "Compare two versions": [
+   "Compara dos versiones",
+   "Elige una versión y compárala línea por línea con el archivo de ahora. Recupérala o quítala."
+  ],
+  "Delete the versions": [
+   "Borra las versiones",
+   "Quita todas las versiones anteriores cuando no deban seguir siendo legibles. Los archivos en sí se quedan."
+  ],
+  "See what takes the space": [
+   "Mira qué ocupa el espacio",
+   "Cada carpeta con todo lo que contiene, la más grande primero, y los archivos más grandes por debajo. Necesita la extensión Node."
+  ],
+  "Fetch a file from an address": [
+   "Trae un archivo desde una dirección",
+   "Pega un enlace https y míralo primero: nombre, tamaño y host. Luego elige la carpeta. El archivo lo descarga el nodo."
+  ],
+  "Set the limits": [
+   "Pon los límites",
+   "El dueño del panel pone los límites y desactiva partes en Admin, Extensiones."
+  ],
+  "Go to a file by its name": [
+   "Ve a un archivo por su nombre",
+   "Ctrl+P abre un campo. Escribe una parte del nombre, o `>` para las acciones. `:` y un número lleva a una línea."
+  ],
+  "Two files side by side": [
+   "Dos archivos lado a lado",
+   "Pon un segundo archivo al lado del primero, cambia los dos y guarda cada uno por separado."
+  ],
+  "Look into an archive": [
+   "Mira dentro de un archivo comprimido",
+   "zip, jar, tar, tar.gz y gz. Abre sus carpetas, lee un texto, descarga un solo archivo o ponlo en una carpeta del servidor."
+  ],
+  "Edit CSV as a table": [
+   "Edita un CSV como tabla",
+   "Haz clic en una celda y escribe. Solo se vuelven a escribir las líneas que cambias; el resto del archivo queda como estaba."
+  ],
+  "Change values in NBT files": [
+   "Cambia valores en archivos NBT",
+   "`level.dat` y otros archivos `.dat` y `.nbt`, comprimidos o no. Los números grandes conservan todas sus cifras."
+  ],
+  "Read a database": [
+   "Lee una base de datos",
+   "Las tablas de un archivo SQLite, 100 filas por página, con búsqueda. Solo para leer: un servidor en marcha tiene el archivo abierto, y un cambio desde fuera podría romperlo."
+  ],
+  "See the end of a large log": [
+   "Mira el final de un log grande",
+   "La última parte de un archivo demasiado grande para el editor. Con la extensión Node puedes subir más y seguirlo."
+  ],
+  "Upload large files": [
+   "Sube archivos grandes",
+   "Si se corta la conexión, la subida continúa sola. Después de recargar la página, elige otra vez el mismo archivo y sigue donde se quedó."
+  ],
+  "Share one file": [
+   "Comparte un solo archivo",
+   "Elige cuánto tiempo y cuántas descargas. El enlace se muestra una vez; los enlaces abiertos del servidor están debajo, cada uno con un botón para terminarlo."
+  ],
+  "Edit one file together": [
+   "Editar un archivo entre varios",
+   "Todos escriben a la vez y cada cursor lleva un nombre. Quien solo puede leer sigue el texto."
+  ],
+  "Work with Git": [
+   "Trabajar con Git",
+   "Mira cada archivo cambiado junto al último commit, haz commit y luego push. Un pull nunca sobrescribe un archivo con cambios que no están en ningún commit."
+  ],
+  "Change a picture, look at a sound": [
+   "Cambiar una imagen, mirar un sonido",
+   "Recorta, gira o cambia de tamaño una imagen, o conviértela en el icono del servidor. De un sonido ves la duración, la frecuencia y el título."
+  ],
+  "Set your own shortcuts": [
+   "Tus propios atajos",
+   "Guardar, buscar, abrir un segundo archivo al lado y más acciones reciben las teclas que quieras. Cuenta el lugar de la tecla, también si escribes en árabe o ruso."
+  ]
+ }
+}
