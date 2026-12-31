@@ -62,6 +62,7 @@
    "name": "Lo que vendes",
    "ids": [
     "services",
+    "steps",
     "machines",
     "datalix",
     "domains",
@@ -107,6 +108,7 @@
   "domains": "Buscar, comprar, renovar y trasladar dominios, con sus registros.",
   "downloads": "Archivos con versiones, claves y licencias para quien compró.",
   "answers": "Tus páginas de ayuda responden primero, a clientes y al equipo.",
+  "steps": "Trabajo a mano, paso a paso. El cliente lo sigue como un paquete y aprueba el resultado.",
   "desk": "Página de contacto e informes que encuentran solos el servidor, con notas y tareas.",
   "chat": "Habla con los clientes en cada página, con su cesta, facturas y servidores al lado.",
   "status": "Saber si es cosa tuya o suya: fallos, trabajos previstos, cartas.",

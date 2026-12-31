@@ -62,6 +62,7 @@
    "name": "Was du verkaufst",
    "ids": [
     "services",
+    "steps",
     "machines",
     "datalix",
     "domains",
@@ -107,6 +108,7 @@
   "domains": "Domains suchen, kaufen, verlängern und umziehen, mit ihren Einträgen.",
   "downloads": "Dateien mit Versionen, Schlüssel und Lizenzen für Käufer.",
   "answers": "Deine eigenen Hilfeseiten antworten zuerst, für Kunden und fürs Team.",
+  "steps": "Arbeit von Hand, Schritt für Schritt. Kunden verfolgen sie wie ein Paket und sagen Ja zum Ergebnis.",
   "desk": "Kontaktseite und Meldungen, die den gemeinten Server selbst finden, dazu Notizen und Aufgaben.",
   "chat": "Mit Kunden auf jeder Seite reden, mit Warenkorb, Rechnungen und Servern daneben.",
   "status": "Ob es an dir liegt oder an ihnen: Störungen, geplante Arbeiten, Briefe.",
