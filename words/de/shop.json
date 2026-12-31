@@ -43,7 +43,7 @@
     "btcpay",
     "credit",
     "regions",
-    "insights", "books", "move", "visits"
+    "insights", "books", "move", "visits", "identity"
    ]
   },
   {
@@ -106,6 +106,7 @@
   "books": "Was nach den Kosten übrig bleibt, für jedes Produkt und jede Node. Dateien für die Steuerberatung, DATEV und Lexware Office.",
   "move": "Ihr ganzer Shop zieht um, aus WHMCS, Blesta, FOSSBilling oder einem anderen Paymenter: erst zur Probe, dann mit einem Klick, und auch wieder zurück.",
   "visits": "Sieh, wer in deinen Shop kommt, woher, und was jede Quelle gebracht hat, ohne Cookies. Google, Meta und andere erst nach einem Ja.",
+  "identity": "Wisse, wer bestellt: Ausweis, Alter und Firma, geprüft von dir oder von Stripe und danach gelöscht. Dazu Anmelden mit dem Firmenkonto.",
   "machines": "Virtuelle Server auf Proxmox, Hetzner Cloud, DigitalOcean und Linode, mit Bildschirm im Browser und Firewall.",
   "datalix": "Verkaufe virtuelle Server von Datalix unter deinem Namen.",
   "domains": "Domains suchen, kaufen, verlängern und umziehen, mit ihren Einträgen.",
