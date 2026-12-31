@@ -43,7 +43,7 @@
     "btcpay",
     "credit",
     "regions",
-    "insights", "books", "move"
+    "insights", "books", "move", "visits"
    ]
   },
   {
@@ -105,6 +105,7 @@
   "services": "暂停、预付、统一账单日、与好友共享。",
   "books": "扣除成本后还剩多少，按产品和节点查看。为税务顾问准备文件，支持 DATEV 与 Lexware Office。",
   "move": "把整个商店从 WHMCS、Blesta、FOSSBilling 或另一个 Paymenter 搬过来：先试一遍，再一键搬家，还可以撤回。",
+  "visits": "了解谁来到您的商店、来自哪里、每个来源带来了多少收入，且无需 Cookie。Google、Meta 等服务仅在访客同意后加载。",
   "machines": "在 Proxmox、Hetzner Cloud、DigitalOcean 与 Linode 上提供虚拟服务器，可在浏览器中查看屏幕，并带防火墙。",
   "datalix": "以你自己的名义销售 Datalix 虚拟服务器。",
   "domains": "搜索、购买、续费和转移域名，并管理解析记录。",
