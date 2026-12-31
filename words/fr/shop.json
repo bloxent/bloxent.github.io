@@ -72,6 +72,7 @@
    "name": "Aide et sécurité",
    "ids": [
     "answers",
+    "chat",
     "status",
     "guard",
     "rules",
@@ -105,6 +106,7 @@
   "domains": "Chercher, acheter, renouveler et transférer des domaines, avec leurs entrées.",
   "downloads": "Fichiers versionnés, clés et licences pour les acheteurs.",
   "answers": "Vos pages d'aide répondent d'abord, aux clients et à l'équipe.",
+  "chat": "Parler aux clients sur chaque page, avec leur panier, factures et serveurs à côté.",
   "status": "Savoir si c'est vous ou eux : pannes, travaux prévus, lettres.",
   "guard": "Commandes étranges expliquées, seconde étape par courriel, blocages.",
   "rules": "Quand ceci arrive, fais cela, et messages vers d'autres programmes.",

@@ -72,6 +72,7 @@
    "name": "Help and safety",
    "ids": [
     "answers",
+    "chat",
     "status",
     "guard",
     "rules",
@@ -105,6 +106,7 @@
   "domains": "Search, buy, renew and move domains, with their records.",
   "downloads": "Files with versions, keys and licences for those who bought them.",
   "answers": "Your own help pages answer first, for customers and for the team.",
+  "chat": "Talk to customers on every page, with their cart, bills and servers beside it.",
   "status": "Whether it is them or you: problems, planned work, letters.",
   "guard": "Strange orders with the reasons in words, a second step by letter, blocks.",
   "rules": "When this happens, do that, and messages to other programs.",
