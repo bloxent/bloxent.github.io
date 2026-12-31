@@ -43,7 +43,7 @@
     "btcpay",
     "credit",
     "regions",
-    "insights"
+    "insights", "books"
    ]
   },
   {
@@ -103,6 +103,7 @@
   "reviews": "仅限付费用户的评价，并可在下方回复。",
   "letters": "群发新闻，以及在合适时间自动发出的邮件。",
   "services": "暂停、预付、统一账单日、与好友共享。",
+  "books": "扣除成本后还剩多少，按产品和节点查看。为税务顾问准备文件，支持 DATEV 与 Lexware Office。",
   "machines": "在 Proxmox、Hetzner Cloud、DigitalOcean 与 Linode 上提供虚拟服务器，可在浏览器中查看屏幕，并带防火墙。",
   "datalix": "以你自己的名义销售 Datalix 虚拟服务器。",
   "domains": "搜索、购买、续费和转移域名，并管理解析记录。",

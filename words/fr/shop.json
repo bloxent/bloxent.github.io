@@ -43,7 +43,7 @@
     "btcpay",
     "credit",
     "regions",
-    "insights"
+    "insights", "books"
    ]
   },
   {
@@ -103,6 +103,7 @@
   "reviews": "Des avis uniquement de clients ayant payé, avec votre réponse.",
   "letters": "Des nouvelles à tous, et des lettres qui partent seules au bon moment.",
   "services": "Mettre en pause, payer d'avance, un seul jour de facture, partager.",
+  "books": "Ce qui reste après les coûts, par produit et par nœud. Fichiers pour le comptable, DATEV et Lexware Office.",
   "machines": "Serveurs virtuels sur Proxmox, Hetzner Cloud, DigitalOcean et Linode, avec leur écran dans le navigateur et un pare-feu.",
   "datalix": "Vendez les serveurs virtuels de Datalix sous votre nom.",
   "domains": "Chercher, acheter, renouveler et transférer des domaines, avec leurs entrées.",
