@@ -43,7 +43,7 @@
     "btcpay",
     "credit",
     "regions",
-    "insights", "books", "move", "visits", "identity"
+    "insights", "books", "move", "visits", "identity", "quotes"
    ]
   },
   {
@@ -107,6 +107,7 @@
   "move": "把整个商店从 WHMCS、Blesta、FOSSBilling 或另一个 Paymenter 搬过来：先试一遍，再一键搬家，还可以撤回。",
   "visits": "了解谁来到您的商店、来自哪里、每个来源带来了多少收入，且无需 Cookie。Google、Meta 等服务仅在访客同意后加载。",
   "identity": "了解谁在下单：证件、年龄和公司信息由您或 Stripe 审核，审核后即删除。还支持使用公司账户登录。",
+  "quotes": "写好报价，客户一键接受。还有带期限和通知期的合同、按小时付费的服务器，以及可转给他人的服务。",
   "machines": "在 Proxmox、Hetzner Cloud、DigitalOcean 与 Linode 上提供虚拟服务器，可在浏览器中查看屏幕，并带防火墙。",
   "datalix": "以你自己的名义销售 Datalix 虚拟服务器。",
   "domains": "搜索、购买、续费和转移域名，并管理解析记录。",

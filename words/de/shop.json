@@ -43,7 +43,7 @@
     "btcpay",
     "credit",
     "regions",
-    "insights", "books", "move", "visits", "identity"
+    "insights", "books", "move", "visits", "identity", "quotes"
    ]
   },
   {
@@ -107,6 +107,7 @@
   "move": "Ihr ganzer Shop zieht um, aus WHMCS, Blesta, FOSSBilling oder einem anderen Paymenter: erst zur Probe, dann mit einem Klick, und auch wieder zurück.",
   "visits": "Sieh, wer in deinen Shop kommt, woher, und was jede Quelle gebracht hat, ohne Cookies. Google, Meta und andere erst nach einem Ja.",
   "identity": "Wisse, wer bestellt: Ausweis, Alter und Firma, geprüft von dir oder von Stripe und danach gelöscht. Dazu Anmelden mit dem Firmenkonto.",
+  "quotes": "Schreib einen Preis, und dein Kunde sagt mit einem Klick ja. Dazu Verträge mit Laufzeit und Frist, Server nach Stunden und Dienste, die den Besitzer wechseln.",
   "machines": "Virtuelle Server auf Proxmox, Hetzner Cloud, DigitalOcean und Linode, mit Bildschirm im Browser und Firewall.",
   "datalix": "Verkaufe virtuelle Server von Datalix unter deinem Namen.",
   "domains": "Domains suchen, kaufen, verlängern und umziehen, mit ihren Einträgen.",

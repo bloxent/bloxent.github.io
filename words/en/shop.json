@@ -43,7 +43,7 @@
     "btcpay",
     "credit",
     "regions",
-    "insights", "books", "move", "visits", "identity"
+    "insights", "books", "move", "visits", "identity", "quotes"
    ]
   },
   {
@@ -107,6 +107,7 @@
   "move": "Bring your whole shop along from WHMCS, Blesta, FOSSBilling or another Paymenter: a trial first, then one press, and a way back.",
   "visits": "See who comes to your shop, from where, and what each source has brought, without cookies. Google, Meta and others only after a yes.",
   "identity": "Know who orders: papers, age and company, checked by you or by Stripe and deleted afterwards. And sign-in with the account of a company.",
+  "quotes": "Write a price and get a yes with one press. With contracts and their notice, servers paid by the hour, and services that go to somebody else.",
   "machines": "Virtual servers on Proxmox, Hetzner Cloud, DigitalOcean and Linode, with their screen in the browser and a firewall.",
   "datalix": "Sell virtual servers of Datalix under your own name.",
   "domains": "Search, buy, renew and move domains, with their records.",

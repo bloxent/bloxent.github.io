@@ -43,7 +43,7 @@
     "btcpay",
     "credit",
     "regions",
-    "insights", "books", "move", "visits", "identity"
+    "insights", "books", "move", "visits", "identity", "quotes"
    ]
   },
   {
@@ -107,6 +107,7 @@
   "move": "Trae toda tu tienda desde WHMCS, Blesta, FOSSBilling u otro Paymenter: primero una prueba, luego un clic, y también hay vuelta atrás.",
   "visits": "Mira quién llega a tu tienda, desde dónde y cuánto ha traído cada fuente, sin cookies. Google, Meta y otros, solo después de un sí.",
   "identity": "Sabe quién pide: documentos, edad y empresa, revisados por ti o por Stripe y borrados después. Y acceso con la cuenta de la empresa.",
+  "quotes": "Escribe un precio y recibe el sí con un clic. Con contratos y su preaviso, servidores por horas y servicios que pasan a otra persona.",
   "machines": "Servidores virtuales en Proxmox, Hetzner Cloud, DigitalOcean y Linode, con su pantalla en el navegador y cortafuegos.",
   "datalix": "Vende servidores virtuales de Datalix con tu nombre.",
   "domains": "Buscar, comprar, renovar y trasladar dominios, con sus registros.",
