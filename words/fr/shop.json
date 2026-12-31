@@ -32,7 +32,8 @@
     "bridge",
     "words",
     "pages",
-    "bloxent"
+    "bloxent",
+    "tools"
    ]
   },
   {
@@ -43,7 +44,12 @@
     "btcpay",
     "credit",
     "regions",
-    "insights", "books", "move", "visits", "identity", "quotes"
+    "insights",
+    "books",
+    "move",
+    "visits",
+    "identity",
+    "quotes"
    ]
   },
   {
@@ -120,7 +126,8 @@
   "guard": "Commandes étranges expliquées, seconde étape par courriel, blocages.",
   "rules": "Quand ceci arrive, fais cela, et messages vers d'autres programmes.",
   "backups": "Toute la boutique dans un fichier chiffré, relu à chaque fois.",
-  "zrzur": "Votre boutique dans votre serveur Zrzur : rôles, nouvelles et tickets."
+  "zrzur": "Votre boutique dans votre serveur Zrzur : rôles, nouvelles et tickets.",
+  "tools": "Quinze outils Minecraft, chacun avec sa page, du MOTD aux recettes. Ce qu'un client crée arrive sur son serveur en un clic."
  },
  "home_h": "Votre boutique avec la même apparence",
  "home_p": "Paymenter vend, votre panneau fait tourner. Avec Roost, les deux ne font qu'un design : chaque jeu a son monde, avec le prix, la mémoire et le disque en dessous.",

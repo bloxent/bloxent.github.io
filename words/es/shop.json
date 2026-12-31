@@ -32,7 +32,8 @@
     "bridge",
     "words",
     "pages",
-    "bloxent"
+    "bloxent",
+    "tools"
    ]
   },
   {
@@ -43,7 +44,12 @@
     "btcpay",
     "credit",
     "regions",
-    "insights", "books", "move", "visits", "identity", "quotes"
+    "insights",
+    "books",
+    "move",
+    "visits",
+    "identity",
+    "quotes"
    ]
   },
   {
@@ -120,7 +126,8 @@
   "guard": "Pedidos extraños con sus razones, un segundo paso por correo, bloqueos.",
   "rules": "Cuando pase esto, haz aquello, y mensajes a otros programas.",
   "backups": "Toda la tienda en un archivo cifrado que se relee cada vez.",
-  "zrzur": "Tu tienda en tu servidor de Zrzur: roles, noticias y tickets en el chat."
+  "zrzur": "Tu tienda en tu servidor de Zrzur: roles, noticias y tickets en el chat.",
+  "tools": "Quince herramientas de Minecraft, cada una con su página, del MOTD a las recetas. Lo que hace un cliente llega a su servidor con un clic."
  },
  "home_h": "Tu tienda con el mismo aspecto",
  "home_p": "Paymenter vende y tu panel lo hace funcionar. Con Roost ambos son un solo diseño: cada juego con su mundo y debajo el precio, la memoria y el disco.",

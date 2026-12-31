@@ -32,7 +32,8 @@
     "bridge",
     "words",
     "pages",
-    "bloxent"
+    "bloxent",
+    "tools"
    ]
   },
   {
@@ -43,7 +44,12 @@
     "btcpay",
     "credit",
     "regions",
-    "insights", "books", "move", "visits", "identity", "quotes"
+    "insights",
+    "books",
+    "move",
+    "visits",
+    "identity",
+    "quotes"
    ]
   },
   {
@@ -120,7 +126,8 @@
   "guard": "可疑订单附文字说明、邮件二次验证与封锁。",
   "rules": "当某事发生时自动执行操作，并通知其他程序。",
   "backups": "整个商店存为一个加密文件，每次都会回读校验。",
-  "zrzur": "把商店接入你的 Zrzur 服务器：角色、新闻与聊天工单。"
+  "zrzur": "把商店接入你的 Zrzur 服务器：角色、新闻与聊天工单。",
+  "tools": "十五个 Minecraft 工具，各有独立页面，从 MOTD 到配方。客户做好的内容一键放到自己的服务器上。"
  },
  "home_h": "商店也是同样的外观",
  "home_p": "Paymenter 负责销售，面板负责运行。使用 Roost，两者是同一套设计：每个游戏都有自己的世界，下方显示价格、内存和磁盘。",
