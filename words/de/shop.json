@@ -22,7 +22,7 @@
  "young": [
   "Gemacht für und getestet mit Paymenter 1.6.3 und Pterodactyl v2.",
   "**Das ist neu.** Probiere es zuerst an einer Kopie deines Shops.",
-  "Nicht getestet: echte Zahlungen, echte Konten bei Registraren, Datalix, Hetzner, DigitalOcean oder Proxmox und ein echtes BTCPay. Das haben wir gegen eine nachgestellte Gegenseite getestet. Genau steht es im README jeder Erweiterung."
+  "Nicht getestet: echte Zahlungen, echte Konten bei Registraren, Datalix, Hetzner, DigitalOcean, Linode oder Proxmox und ein echtes BTCPay. Das haben wir gegen eine nachgestellte Gegenseite getestet. Genau steht es im README jeder Erweiterung."
  ],
  "groups": [
   {
@@ -85,7 +85,7 @@
  ],
  "lines": {
   "roost": "Das Aussehen deines Panels für den ganzen Shop, 50 Designs, geändert beim Ansehen.",
-  "bridge": "Macht den Server, wenn er bezahlt ist, und eine Anmeldung öffnet Shop und Panel.",
+  "bridge": "Macht den Server, wenn er bezahlt ist. Dateien, Datenbanken und Backups verwalten deine Kunden im Shop, mit einer Anmeldung für beides.",
   "words": "Jedes Wort des Shops auf deine Art, in jeder Sprache.",
   "pages": "Seiten, Neuigkeiten und ein Hilfebereich, im Browser geschrieben.",
   "bloxent": "All das auf einer Seite im Adminbereich, mit einem Druck und einem Weg zurück.",
@@ -103,7 +103,7 @@
   "reviews": "Bewertungen nur von Leuten, die bezahlt haben, mit deiner Antwort darunter.",
   "letters": "Neuigkeiten an viele, und Briefe, die zur richtigen Zeit von selbst gehen.",
   "services": "Pausieren, vorauszahlen, ein Tag für alle Rechnungen, mit Freunden teilen.",
-  "machines": "Virtuelle Server auf Proxmox, Hetzner Cloud und DigitalOcean.",
+  "machines": "Virtuelle Server auf Proxmox, Hetzner Cloud, DigitalOcean und Linode, mit Bildschirm im Browser und Firewall.",
   "datalix": "Verkaufe virtuelle Server von Datalix unter deinem Namen.",
   "domains": "Domains suchen, kaufen, verlängern und umziehen, mit ihren Einträgen.",
   "downloads": "Dateien mit Versionen, Schlüssel und Lizenzen für Käufer.",

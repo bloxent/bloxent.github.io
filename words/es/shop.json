@@ -22,7 +22,7 @@
  "young": [
   "Hecho para Paymenter 1.6.3 y Pterodactyl v2, y probado con ellos.",
   "**Esto es nuevo.** Pruébalo primero en una copia de tu tienda.",
-  "No probado: pagos reales, cuentas reales en registradores, Datalix, Hetzner, DigitalOcean o Proxmox, ni un BTCPay real. Lo probamos contra un servicio simulado. El README de cada extensión lo dice con exactitud."
+  "No probado: pagos reales, cuentas reales en registradores, Datalix, Hetzner, DigitalOcean, Linode o Proxmox, ni un BTCPay real. Lo probamos contra un servicio simulado. El README de cada extensión lo dice con exactitud."
  ],
  "groups": [
   {
@@ -85,7 +85,7 @@
  ],
  "lines": {
   "roost": "El aspecto de tu panel para toda la tienda, 50 diseños que cambias mirándolos.",
-  "bridge": "Crea el servidor cuando está pagado, y un inicio de sesión abre tienda y panel.",
+  "bridge": "Crea el servidor cuando está pagado. Tus clientes gestionan archivos, bases de datos y copias en la tienda, con un solo inicio de sesión.",
   "words": "Cada palabra de la tienda a tu manera, en cada idioma.",
   "pages": "Páginas, noticias y un centro de ayuda, escritos en el navegador.",
   "bloxent": "Todo esto en una página de la administración, con una pulsación y vuelta atrás.",
@@ -103,7 +103,7 @@
   "reviews": "Opiniones solo de quien pagó, con tu respuesta debajo.",
   "letters": "Noticias para muchos y cartas que salen solas en el momento justo.",
   "services": "Pausar, pagar por adelantado, un día para todas las facturas, compartir.",
-  "machines": "Servidores virtuales en Proxmox, Hetzner Cloud y DigitalOcean.",
+  "machines": "Servidores virtuales en Proxmox, Hetzner Cloud, DigitalOcean y Linode, con su pantalla en el navegador y cortafuegos.",
   "datalix": "Vende servidores virtuales de Datalix con tu nombre.",
   "domains": "Buscar, comprar, renovar y trasladar dominios, con sus registros.",
   "downloads": "Archivos con versiones, claves y licencias para quien compró.",

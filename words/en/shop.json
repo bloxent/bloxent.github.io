@@ -22,7 +22,7 @@
  "young": [
   "Made for and tried with Paymenter 1.6.3 and Pterodactyl v2.",
   "**This is new.** Try it on a copy of your shop first.",
-  "Not tried: real payments, real accounts at registrars, Datalix, Hetzner, DigitalOcean or Proxmox, and a real BTCPay. We tried those against a pretended other side. The README of each extension says it exactly."
+  "Not tried: real payments, real accounts at registrars, Datalix, Hetzner, DigitalOcean, Linode or Proxmox, and a real BTCPay. We tried those against a pretended other side. The README of each extension says it exactly."
  ],
  "groups": [
   {
@@ -85,7 +85,7 @@
  ],
  "lines": {
   "roost": "The look of your panel for the whole shop, 50 designs, changed by looking at them.",
-  "bridge": "Makes the server when it is paid, and one sign-in opens shop and panel.",
+  "bridge": "Makes the server when it is paid. Your customers manage files, databases and backups inside the shop, with one sign-in for both.",
   "words": "Every word of the shop in your own way, in every language.",
   "pages": "Pages, news and a help centre, written in the browser.",
   "bloxent": "All of these on one page of the admin area, with one press and a way back.",
@@ -103,7 +103,7 @@
   "reviews": "Reviews only from people who paid, with your answer below.",
   "letters": "News to many, and letters that go out at the right time by themselves.",
   "services": "Pause, pay ahead, one day for all bills, share with friends.",
-  "machines": "Virtual servers on Proxmox, Hetzner Cloud and DigitalOcean.",
+  "machines": "Virtual servers on Proxmox, Hetzner Cloud, DigitalOcean and Linode, with their screen in the browser and a firewall.",
   "datalix": "Sell virtual servers of Datalix under your own name.",
   "domains": "Search, buy, renew and move domains, with their records.",
   "downloads": "Files with versions, keys and licences for those who bought them.",

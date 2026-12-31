@@ -22,7 +22,7 @@
  "young": [
   "Conçu pour et essayé avec Paymenter 1.6.3 et Pterodactyl v2.",
   "**C'est nouveau.** Essayez d'abord sur une copie de votre boutique.",
-  "Non essayé : de vrais paiements, de vrais comptes chez les registraires, Datalix, Hetzner, DigitalOcean ou Proxmox, et un vrai BTCPay. Nous les avons essayés face à un service simulé. Le README de chaque extension le dit précisément."
+  "Non essayé : de vrais paiements, de vrais comptes chez les registraires, Datalix, Hetzner, DigitalOcean, Linode ou Proxmox, et un vrai BTCPay. Nous les avons essayés face à un service simulé. Le README de chaque extension le dit précisément."
  ],
  "groups": [
   {
@@ -85,7 +85,7 @@
  ],
  "lines": {
   "roost": "L'apparence de votre panneau pour toute la boutique, 50 thèmes modifiables à vue.",
-  "bridge": "Crée le serveur une fois payé, et une seule connexion ouvre boutique et panneau.",
+  "bridge": "Crée le serveur une fois payé. Vos clients gèrent fichiers, bases de données et sauvegardes dans la boutique, avec une seule connexion.",
   "words": "Chaque mot de la boutique à votre façon, dans chaque langue.",
   "pages": "Pages, actualités et centre d'aide, écrits dans le navigateur.",
   "bloxent": "Tout cela sur une page de l'administration, d'une pression et avec retour possible.",
@@ -103,7 +103,7 @@
   "reviews": "Des avis uniquement de clients ayant payé, avec votre réponse.",
   "letters": "Des nouvelles à tous, et des lettres qui partent seules au bon moment.",
   "services": "Mettre en pause, payer d'avance, un seul jour de facture, partager.",
-  "machines": "Serveurs virtuels sur Proxmox, Hetzner Cloud et DigitalOcean.",
+  "machines": "Serveurs virtuels sur Proxmox, Hetzner Cloud, DigitalOcean et Linode, avec leur écran dans le navigateur et un pare-feu.",
   "datalix": "Vendez les serveurs virtuels de Datalix sous votre nom.",
   "domains": "Chercher, acheter, renouveler et transférer des domaines, avec leurs entrées.",
   "downloads": "Fichiers versionnés, clés et licences pour les acheteurs.",
