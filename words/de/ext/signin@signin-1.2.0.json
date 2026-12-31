@@ -107,6 +107,10 @@
   "See who has passkeys": [
    "Sehen, wer Passkeys hat",
    "Der Schalter für alle steht auf der Seite für den Besitzer. Hier kannst du einzelne wegnehmen."
+  ],
+  "Paymenter: your shop opens the panel": [
+   "Paymenter: dein Shop öffnet das Panel",
+   "Eine Adresse und zwei Schlüssel. Kunden drücken einen Knopf und sind bei ihren Servern."
   ]
  }
 }

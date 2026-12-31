@@ -107,6 +107,10 @@
   "See who has passkeys": [
    "Voir qui a des clés d'accès",
    "L'interrupteur général est sur la page du propriétaire. Ici, vous pouvez en retirer une à la fois."
+  ],
+  "Paymenter: your shop opens the panel": [
+   "Paymenter : votre boutique ouvre le panneau",
+   "Une adresse et deux clés. Les clients appuient sur un bouton et arrivent à leurs serveurs."
   ]
  }
 }

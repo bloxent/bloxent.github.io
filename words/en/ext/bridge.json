@@ -1,0 +1,33 @@
+{
+ "title": "Paymenter for Pterodactyl v2: shop and panel as one",
+ "description": "Connects Paymenter with Pterodactyl v2: servers are made when they are paid, one sign-in opens both, and every server says until when it is paid.",
+ "line": "Your shop with Paymenter and your panel as one",
+ "problem": [
+  "People buy in the shop and then look for their server in the panel, with another password and another look. You make servers by hand or live with a link that knows only half.",
+  "Bridge joins the two. The server is made when it is paid, one sign-in opens both, and the panel says until when a server is paid."
+ ],
+ "qa": [
+  [
+   "Do I need the other half too?",
+   "Yes. This one goes into the panel, Bridge for Paymenter into the shop. `blx shop kit host` puts in both and connects them."
+  ],
+  [
+   "What happens to servers I have already?",
+   "Nothing. Only servers bought through the shop belong to it."
+  ],
+  [
+   "Is an account joined because the e-mail address is the same?",
+   "No. The person says so themselves, signed in on both sides. Administrators are never signed in by a link."
+  ],
+  [
+   "What if the shop is down?",
+   "Then nothing is paused and nothing is deleted."
+  ]
+ ],
+ "limits": [
+  "A panel listens to one shop.",
+  "Another size changes memory, disk and processor, not the game.",
+  "Before a server is deleted there are days to stop it, but no last backup is made by itself.",
+  "Tried with Paymenter 1.6.3 and Pterodactyl v2 in Docker. Not tried: real payments through this way, and a panel with several machines far apart."
+ ]
+}

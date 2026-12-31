@@ -105,6 +105,10 @@
   "See who has passkeys": [
    "Mira quién tiene llaves de acceso",
    "El interruptor para todas está en la página del dueño. Aquí puedes quitar algunas sueltas."
+  ],
+  "Paymenter: your shop opens the panel": [
+   "Paymenter: tu tienda abre el panel",
+   "Una dirección y dos claves. Los clientes pulsan un botón y llegan a sus servidores."
   ]
  }
 }

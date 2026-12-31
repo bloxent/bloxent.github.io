@@ -1,5 +1,5 @@
 """Gets the public list and a shallow copy of every released extension: python fetch.py [folder with working copies, only for pictures GitHub does not have yet]"""
-import json, os, subprocess, sys, shutil, time, urllib.request
+import json, os, subprocess, sys, shutil, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 import safe
 HERE = os.path.dirname(os.path.abspath(__file__)); CACHE = os.path.join(HERE, 'cache')
@@ -23,6 +23,10 @@ def main():
             if not code: continue
             # one the site has words for must be there; a new one gets a page from its entry on the list until its repository can be read
             known = repo == 'bloxent' or os.path.exists(os.path.join(HERE, 'words', 'en', 'ext', repo + '.json')); bad += known; missing += 1; print('NOT FETCHED' if known else 'not fetched, new, does not stop the site:', repo, why)
+    try: goods = urllib.request.urlopen(SET['list'].replace('extensions.json', 'paymenter.json'), timeout=30).read(); safe.goods(json.loads(goods), SET['org']); open(os.path.join(CACHE, 'paymenter.json'), 'wb').write(goods)
+    except urllib.error.HTTPError as why: print('no list for shops:', why)
+    art = os.path.join(CACHE, 'roost', 'shop', 'art')  # the pictures of a shop lie with the theme
+    if os.path.isdir(art) and not os.path.islink(art): shutil.copytree(art, os.path.join(CACHE, 'shop', 'art'), dirs_exist_ok=True)
     spare = sys.argv[1] if len(sys.argv) > 1 else None
     for repo in repos:
         cover = os.path.join(CACHE, repo, 'art', 'cover.png')

@@ -1,0 +1,44 @@
+{
+ "title": "Paymenter für Pterodactyl v2: Shop und Panel wie eins",
+ "description": "Verbindet Paymenter mit Pterodactyl v2: Server entstehen, wenn sie bezahlt sind, eine Anmeldung öffnet beide, und jeder Server sagt, bis wann er bezahlt ist.",
+ "short": "Dein Shop mit Paymenter und dein Panel wie eins, mit einer Anmeldung.",
+ "line": "Dein Shop mit Paymenter und dein Panel wie eins",
+ "problem": [
+  "Leute kaufen im Shop und suchen dann ihren Server im Panel, mit einem anderen Passwort und einem anderen Aussehen. Du machst Server von Hand oder lebst mit einer Verbindung, die nur die Hälfte weiß.",
+  "Bridge verbindet beide. Der Server entsteht, wenn er bezahlt ist, eine Anmeldung öffnet beide, und das Panel sagt, bis wann ein Server bezahlt ist."
+ ],
+ "qa": [
+  [
+   "Brauche ich auch die andere Hälfte?",
+   "Ja. Diese kommt ins Panel, Bridge for Paymenter in den Shop. `blx shop kit host` installiert und verbindet beide."
+  ],
+  [
+   "Was passiert mit Servern, die es schon gibt?",
+   "Nichts. Nur was über den Shop gekauft wurde, gehört zu ihm."
+  ],
+  [
+   "Wird ein Konto verbunden, weil die Mailadresse gleich ist?",
+   "Nein. Die Person sagt es selbst, auf beiden Seiten angemeldet. Administratoren werden nie über einen Link angemeldet."
+  ],
+  [
+   "Und wenn der Shop ausfällt?",
+   "Dann wird nichts pausiert und nichts gelöscht."
+  ]
+ ],
+ "limits": [
+  "Ein Panel hört auf einen Shop.",
+  "Eine andere Größe ändert Speicher, Platte und Prozessor, nicht das Spiel.",
+  "Bevor ein Server gelöscht wird, bleiben Tage, um es zu stoppen, aber eine letzte Sicherung entsteht nicht von selbst.",
+  "Getestet mit Paymenter 1.6.3 und Pterodactyl v2 in Docker. Nicht getestet: echte Zahlungen auf diesem Weg und ein Panel mit mehreren weit entfernten Maschinen."
+ ],
+ "features": {
+  "A server says until when it is paid": [
+   "Ein Server sagt, bis wann er bezahlt ist",
+   "Über der Konsole, mit dem Preis und dem Weg zur Rechnung."
+  ],
+  "Everything about the shop on one page": [
+   "Alles über den Shop auf einer Seite",
+   "Ein Code zum Verbinden, wann er sich zuletzt gemeldet hat und was er darf."
+  ]
+ }
+}

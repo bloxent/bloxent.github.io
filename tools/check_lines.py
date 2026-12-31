@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'
 import build
 src = ''.join(build.read('cache', 'bloxent', 'src', f) for f in sorted(os.listdir(build.at('cache', 'bloxent', 'src'))) if f.endswith('.rs'))
 help_ = subprocess.run([sys.argv[1], '--help'], capture_output=True, text=True, encoding='utf8').stdout if sys.argv[1:] else src
-known = set(re.findall(r'^\s*blx ([a-z-]+)', help_, re.M) if sys.argv[1:] else re.findall(r'^    \("([a-z-]+)[^"]*", "', build.read('cache', 'bloxent', 'src', 'main.rs'), re.M)) | set(re.findall(r'Also: blx ([a-z-]+)', help_)); flags = set(re.findall(r'(--[a-z-]+)', help_))
+known = set(re.findall(r'^\s*blx ([a-z-]+)', help_, re.M) if sys.argv[1:] else re.findall(r'^    \("([a-z-]+)[^"]*", "', build.read('cache', 'bloxent', 'src', 'main.rs'), re.M)) | set(re.findall(r'Also: blx ([a-z-]+)', help_)) | ({'shop'} if 'command == "shop"' in build.read('cache', 'bloxent', 'src', 'main.rs') else set()); flags = set(re.findall(r'(--[a-z-]+)', help_))
 ours = json.dumps([build.load(*os.path.relpath(os.path.join(d, f), build.HERE).split(os.sep)) for d, _, fs in os.walk(build.at('words')) for f in fs if f.endswith('.json')], ensure_ascii=False)  # what we wrote ourselves
 kits = {k['id'] for k in build.load('cache', 'list.json').get('kits', [])}; bad = []; seen = set()
 for folder, _, files in os.walk(build.at('out')):
@@ -15,7 +15,7 @@ for folder, _, files in os.walk(build.at('out')):
         for line in re.findall(r'curl -[^\n`]*', text): seen.add(line.strip())
 for line in sorted(seen):
     if line.startswith('curl'):
-        if line != build.CURL: bad.append(line)
+        if line not in (build.CURL, build.CURL + ' -s -- --shop'): bad.append(line)
         continue
     parts = line.split()[1:]; name, rest = parts[0], [p for p in parts[1:] if not p.startswith('--')]
     if name.startswith('--') and name in flags: continue

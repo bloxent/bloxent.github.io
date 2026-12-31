@@ -58,6 +58,18 @@
   "Decide who may use it": [
    "Decide quién puede usarlo",
    "Qué eggs y nodos, cuántos dominios por servidor y cuántos certificados nuevos."
+  ],
+  "Choose the way": [
+   "Elegir el camino",
+   "Directo a la máquina o por Cloudflare. Así la dirección funciona al momento y no necesita un registro propio."
+  ],
+  "Connect Cloudflare": [
+   "Conectar Cloudflare",
+   "Un token para la cuenta, un túnel para cada nodo."
+  ],
+  "Set up a machine": [
+   "Preparar una máquina",
+   "Un comando, una vez. La página muestra cuándo la máquina está conectada."
   ]
  }
 }

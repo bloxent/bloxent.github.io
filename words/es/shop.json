@@ -1,0 +1,140 @@
+{
+ "nav": "Para Paymenter",
+ "title": "Extensiones y un tema para Paymenter",
+ "description": "{count} extensiones para Paymenter: un tema como tu panel, facturas, transferencia, dominios, pruebas, opiniones y un puente a Pterodactyl v2.",
+ "h1": "Tu tienda y tu panel, como uno solo",
+ "lead": "{count} extensiones para Paymenter, la tienda con la que venden muchos proveedores. Un diseño y un inicio de sesión para ambos.",
+ "picture": "La portada de una tienda con el tema Roost",
+ "both_h": "Cómo se unen los dos",
+ "both": [
+  "**Un solo diseño.** Elige uno de 50 en Roost y lo llevan la tienda y el panel, también la administración.",
+  "**Lo cambias mirándolo.** Abre una página, pulsa una parte, muévela, dale otras palabras o colores. No hay que cambiar ningún archivo.",
+  "**Un inicio de sesión.** De la tienda al panel y de vuelta, cuando ambas cuentas están conectadas.",
+  "**El servidor en su página.** Los clientes ven la dirección y la carga, y lo inician, detienen o reinician en la tienda.",
+  "**El pago decide.** Si una factura queda abierta, el servidor se pausa y pasan días antes de borrar nada."
+ ],
+ "install_h": "Instalar",
+ "install_p": "En la máquina de tu tienda, instalada directamente o en Docker. Esta línea trae nuestra herramienta blx y la página **Bloxent** en la administración de la tienda. Desde ahí, cada extensión es una pulsación, con vuelta atrás.",
+ "kit_p": "Tienda y panel en un paso, conectados y con el mismo diseño:",
+ "list_h": "Las {count} extensiones",
+ "new_h": "Más",
+ "young_h": "Conviene saberlo",
+ "young": [
+  "Hecho para Paymenter 1.6.3 y Pterodactyl v2, y probado con ellos.",
+  "**Esto es nuevo.** Pruébalo primero en una copia de tu tienda.",
+  "No probado: pagos reales, cuentas reales en registradores, Datalix, Hetzner, DigitalOcean o Proxmox, ni un BTCPay real. Lo probamos contra un servicio simulado. El README de cada extensión lo dice con exactitud."
+ ],
+ "groups": [
+  {
+   "name": "Aspecto y conexión",
+   "ids": [
+    "roost",
+    "bridge",
+    "words",
+    "pages",
+    "bloxent"
+   ]
+  },
+  {
+   "name": "Dinero y facturas",
+   "ids": [
+    "invoices",
+    "bank",
+    "btcpay",
+    "credit",
+    "regions",
+    "insights"
+   ]
+  },
+  {
+   "name": "Vender más",
+   "ids": [
+    "trials",
+    "offers",
+    "prices",
+    "stock",
+    "friends",
+    "reviews",
+    "letters"
+   ]
+  },
+  {
+   "name": "Lo que vendes",
+   "ids": [
+    "services",
+    "machines",
+    "datalix",
+    "domains",
+    "downloads"
+   ]
+  },
+  {
+   "name": "Ayuda y seguridad",
+   "ids": [
+    "answers",
+    "status",
+    "guard",
+    "rules",
+    "backups",
+    "zrzur"
+   ]
+  }
+ ],
+ "lines": {
+  "roost": "El aspecto de tu panel para toda la tienda, 50 diseños que cambias mirándolos.",
+  "bridge": "Crea el servidor cuando está pagado, y un inicio de sesión abre tienda y panel.",
+  "words": "Cada palabra de la tienda a tu manera, en cada idioma.",
+  "pages": "Páginas, noticias y un centro de ayuda, escritos en el navegador.",
+  "bloxent": "Todo esto en una página de la administración, con una pulsación y vuelta atrás.",
+  "invoices": "Facturas en PDF con cuatro diseños, varias pagadas a la vez.",
+  "bank": "Transferencia con referencia, y extractos que pagan las facturas solos.",
+  "btcpay": "Bitcoin y Lightning, directo a tu propio BTCPay Server.",
+  "credit": "Un monedero con historial, tarjetas regalo, puntos y un extra al recargar.",
+  "regions": "Moneda, impuestos, condiciones y oferta para cada país.",
+  "insights": "Lo que entró, lo que está abierto, lo que se vende y quién podría irse.",
+  "trials": "Un servidor para probar al momento, con límites contra abusos.",
+  "offers": "Ofertas que empiezan y terminan solas, enlaces, grupos y sugerencias.",
+  "prices": "Recargos y descuentos para cada forma de pago, y muchos precios de una vez.",
+  "stock": "Una lista de espera que guarda tu lugar, existencias compartidas y quién puede pedir cuánto.",
+  "friends": "La gente trae amigos, ambos ganan algo, los socios cobran.",
+  "reviews": "Opiniones solo de quien pagó, con tu respuesta debajo.",
+  "letters": "Noticias para muchos y cartas que salen solas en el momento justo.",
+  "services": "Pausar, pagar por adelantado, un día para todas las facturas, compartir.",
+  "machines": "Servidores virtuales en Proxmox, Hetzner Cloud y DigitalOcean.",
+  "datalix": "Vende servidores virtuales de Datalix con tu nombre.",
+  "domains": "Buscar, comprar, renovar y trasladar dominios, con sus registros.",
+  "downloads": "Archivos con versiones, claves y licencias para quien compró.",
+  "answers": "Tus páginas de ayuda responden primero, a clientes y al equipo.",
+  "status": "Saber si es cosa tuya o suya: fallos, trabajos previstos, cartas.",
+  "guard": "Pedidos extraños con sus razones, un segundo paso por correo, bloqueos.",
+  "rules": "Cuando pase esto, haz aquello, y mensajes a otros programas.",
+  "backups": "Toda la tienda en un archivo cifrado que se relee cada vez.",
+  "zrzur": "Tu tienda en tu servidor de Zrzur: roles, noticias y tickets en el chat."
+ },
+ "home_h": "Tu tienda con el mismo aspecto",
+ "home_p": "Paymenter vende y tu panel lo hace funcionar. Con Roost ambos son un solo diseño: cada juego con su mundo y debajo el precio, la memoria y el disco.",
+ "home_a": "Verlo para Paymenter",
+ "shots_h": "La tienda en imágenes",
+ "shots": {
+  "account": [
+   "Lo que ve un cliente",
+   "Sus servidores con las mismas imágenes que en el panel, facturas y tickets."
+  ],
+  "order": [
+   "Pedir",
+   "Lugares, tamaños y plazos para elegir, con la suma siempre a la vista."
+  ],
+  "designs": [
+   "Otro diseño con un clic",
+   "La tienda y el panel cambian juntos."
+  ],
+  "loupe": [
+   "Cambia cada página mientras la ves",
+   "Pulsa algo, arrástralo, dale otras palabras. No se edita ningún archivo."
+  ],
+  "admin": [
+   "También la administración",
+   "Toma los colores, las letras y las esquinas de tu diseño."
+  ]
+ }
+}

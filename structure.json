@@ -6,7 +6,7 @@
   "trouble": ["helper", "startup", "aiaccess", "logs", "insights", "alerts", "hooks", "commands", "automation", "planner", "scanner", "guard"],
   "files": ["files", "trash", "backups-plus", "databases-plus", "importer", "apps"],
   "people": ["signin", "signup", "staff", "teams", "support", "mail", "news", "zrzurbot", "botstudio"],
-  "owner": ["roost", "fleet", "creator", "reseller", "plans", "splitter", "subdomains", "proxy", "languages", "seasons", "pages", "node"]
+  "owner": ["roost", "bridge", "fleet", "creator", "reseller", "plans", "splitter", "subdomains", "proxy", "languages", "seasons", "pages", "node"]
  },
  "related": {
   "market": ["versions", "worlds", "config", "trash"], "rusttools": ["players", "config", "backups-plus", "automation"], "arktools": ["players", "config", "saves", "backups-plus"],

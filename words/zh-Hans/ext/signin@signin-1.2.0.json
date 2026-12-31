@@ -107,6 +107,10 @@
   "See who has passkeys": [
    "查看谁有通行密钥",
    "总开关在管理员的设置页面。在这里可以移除单个密钥。"
+  ],
+  "Paymenter: your shop opens the panel": [
+   "Paymenter：从商店进入面板",
+   "一个地址和两个密钥。客户点一下按钮就能看到自己的服务器。"
   ]
  }
 }

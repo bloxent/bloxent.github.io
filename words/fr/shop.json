@@ -1,0 +1,140 @@
+{
+ "nav": "Pour Paymenter",
+ "title": "Extensions et thème pour Paymenter",
+ "description": "{count} extensions pour Paymenter : un thème comme votre panneau, factures, virement, domaines, essais, avis et un pont vers Pterodactyl v2.",
+ "h1": "Votre boutique et votre panneau ne font qu'un",
+ "lead": "{count} extensions pour Paymenter, la boutique de nombreux hébergeurs. Un seul thème et une seule connexion pour les deux.",
+ "picture": "La page d'accueil d'une boutique avec le thème Roost",
+ "both_h": "Comment les deux ne font qu'un",
+ "both": [
+  "**Un seul thème.** Choisissez-en un parmi 50 dans Roost : la boutique et le panneau le portent, l'administration aussi.",
+  "**Vous le modifiez en le regardant.** Ouvrez une page, appuyez sur une partie, déplacez-la, changez ses mots ou ses couleurs. Aucun fichier à modifier.",
+  "**Une seule connexion.** De la boutique au panneau et retour, une fois les deux comptes reliés.",
+  "**Le serveur sur sa page.** Les clients voient l'adresse et la charge, et le démarrent, l'arrêtent ou le redémarrent dans la boutique.",
+  "**Le paiement décide.** Si une facture reste ouverte, le serveur est mis en pause, et des jours passent avant toute suppression."
+ ],
+ "install_h": "Installer",
+ "install_p": "Sur la machine de votre boutique, installée directement ou dans Docker. Cette ligne apporte notre outil blx et la page **Bloxent** dans l'administration de la boutique. De là, chaque extension s'installe d'une pression, avec un retour possible.",
+ "kit_p": "Boutique et panneau en une étape, reliés et avec le même thème :",
+ "list_h": "Les {count} extensions",
+ "new_h": "Autres",
+ "young_h": "Bon à savoir",
+ "young": [
+  "Conçu pour et essayé avec Paymenter 1.6.3 et Pterodactyl v2.",
+  "**C'est nouveau.** Essayez d'abord sur une copie de votre boutique.",
+  "Non essayé : de vrais paiements, de vrais comptes chez les registraires, Datalix, Hetzner, DigitalOcean ou Proxmox, et un vrai BTCPay. Nous les avons essayés face à un service simulé. Le README de chaque extension le dit précisément."
+ ],
+ "groups": [
+  {
+   "name": "Apparence et liaison",
+   "ids": [
+    "roost",
+    "bridge",
+    "words",
+    "pages",
+    "bloxent"
+   ]
+  },
+  {
+   "name": "Argent et factures",
+   "ids": [
+    "invoices",
+    "bank",
+    "btcpay",
+    "credit",
+    "regions",
+    "insights"
+   ]
+  },
+  {
+   "name": "Vendre plus",
+   "ids": [
+    "trials",
+    "offers",
+    "prices",
+    "stock",
+    "friends",
+    "reviews",
+    "letters"
+   ]
+  },
+  {
+   "name": "Ce que vous vendez",
+   "ids": [
+    "services",
+    "machines",
+    "datalix",
+    "domains",
+    "downloads"
+   ]
+  },
+  {
+   "name": "Aide et sécurité",
+   "ids": [
+    "answers",
+    "status",
+    "guard",
+    "rules",
+    "backups",
+    "zrzur"
+   ]
+  }
+ ],
+ "lines": {
+  "roost": "L'apparence de votre panneau pour toute la boutique, 50 thèmes modifiables à vue.",
+  "bridge": "Crée le serveur une fois payé, et une seule connexion ouvre boutique et panneau.",
+  "words": "Chaque mot de la boutique à votre façon, dans chaque langue.",
+  "pages": "Pages, actualités et centre d'aide, écrits dans le navigateur.",
+  "bloxent": "Tout cela sur une page de l'administration, d'une pression et avec retour possible.",
+  "invoices": "Factures PDF en quatre styles, plusieurs payées en une fois.",
+  "bank": "Virement avec référence, et relevés qui règlent les factures tout seuls.",
+  "btcpay": "Bitcoin et Lightning, directement dans votre propre BTCPay Server.",
+  "credit": "Un portefeuille avec historique, cartes cadeaux, points et bonus de recharge.",
+  "regions": "Monnaie, taxe, conditions et offre pour chaque pays.",
+  "insights": "Ce qui est entré, ce qui est ouvert, ce qui se vend et qui pourrait partir.",
+  "trials": "Un serveur à essayer tout de suite, avec des limites contre les abus.",
+  "offers": "Des offres qui commencent et finissent seules, liens, groupes et suggestions.",
+  "prices": "Frais et remises pour chaque moyen de paiement, et beaucoup de prix changés d’un coup.",
+  "stock": "Une liste d’attente qui garde ta place, un stock partagé, et qui peut commander combien.",
+  "friends": "On invite ses amis, chacun y gagne, les partenaires sont payés.",
+  "reviews": "Des avis uniquement de clients ayant payé, avec votre réponse.",
+  "letters": "Des nouvelles à tous, et des lettres qui partent seules au bon moment.",
+  "services": "Mettre en pause, payer d'avance, un seul jour de facture, partager.",
+  "machines": "Serveurs virtuels sur Proxmox, Hetzner Cloud et DigitalOcean.",
+  "datalix": "Vendez les serveurs virtuels de Datalix sous votre nom.",
+  "domains": "Chercher, acheter, renouveler et transférer des domaines, avec leurs entrées.",
+  "downloads": "Fichiers versionnés, clés et licences pour les acheteurs.",
+  "answers": "Vos pages d'aide répondent d'abord, aux clients et à l'équipe.",
+  "status": "Savoir si c'est vous ou eux : pannes, travaux prévus, lettres.",
+  "guard": "Commandes étranges expliquées, seconde étape par courriel, blocages.",
+  "rules": "Quand ceci arrive, fais cela, et messages vers d'autres programmes.",
+  "backups": "Toute la boutique dans un fichier chiffré, relu à chaque fois.",
+  "zrzur": "Votre boutique dans votre serveur Zrzur : rôles, nouvelles et tickets."
+ },
+ "home_h": "Votre boutique avec la même apparence",
+ "home_p": "Paymenter vend, votre panneau fait tourner. Avec Roost, les deux ne font qu'un design : chaque jeu a son monde, avec le prix, la mémoire et le disque en dessous.",
+ "home_a": "Le voir pour Paymenter",
+ "shots_h": "La boutique en images",
+ "shots": {
+  "account": [
+   "Ce que voit un client",
+   "Ses serveurs avec les mêmes images que dans le panneau, factures et tickets."
+  ],
+  "order": [
+   "Commander",
+   "Lieux, tailles et durées au choix, avec la somme toujours visible."
+  ],
+  "designs": [
+   "Un autre design d'un clic",
+   "La boutique et le panneau changent ensemble."
+  ],
+  "loupe": [
+   "Modifier chaque page en la regardant",
+   "Cliquez, déplacez, changez les mots. Aucun fichier n'est modifié."
+  ],
+  "admin": [
+   "L'administration aussi",
+   "Elle prend les couleurs, les lettres et les coins de votre design."
+  ]
+ }
+}

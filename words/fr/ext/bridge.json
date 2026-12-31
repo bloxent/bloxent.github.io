@@ -1,0 +1,44 @@
+{
+ "title": "Paymenter pour Pterodactyl v2 : boutique et panneau réunis",
+ "description": "Relie Paymenter à Pterodactyl v2 : le serveur est créé une fois payé, une seule connexion ouvre les deux, et chaque serveur dit jusqu'à quand il est payé.",
+ "short": "Votre boutique Paymenter et votre panneau réunis, avec une seule connexion.",
+ "line": "Votre boutique Paymenter et votre panneau ne font qu'un",
+ "problem": [
+  "Les gens achètent dans la boutique, puis cherchent leur serveur dans le panneau, avec un autre mot de passe et une autre apparence. Vous créez les serveurs à la main ou vivez avec un lien qui n'en sait que la moitié.",
+  "Bridge réunit les deux. Le serveur est créé une fois payé, une seule connexion ouvre les deux, et le panneau dit jusqu'à quand un serveur est payé."
+ ],
+ "qa": [
+  [
+   "Me faut-il aussi l'autre moitié ?",
+   "Oui. Celle-ci va dans le panneau, Bridge for Paymenter dans la boutique. `blx shop kit host` installe et relie les deux."
+  ],
+  [
+   "Que deviennent mes serveurs existants ?",
+   "Rien ne change. Seul ce qui est acheté par la boutique lui appartient."
+  ],
+  [
+   "Un compte est-il relié parce que l'adresse est la même ?",
+   "Non. La personne le confirme elle-même, connectée des deux côtés. Les administrateurs ne sont jamais connectés par un lien."
+  ],
+  [
+   "Et si la boutique est en panne ?",
+   "Alors rien n'est mis en pause et rien n'est supprimé."
+  ]
+ ],
+ "limits": [
+  "Un panneau écoute une seule boutique.",
+  "Une autre taille change la mémoire, le disque et le processeur, pas le jeu.",
+  "Avant la suppression d'un serveur, il reste des jours pour l'arrêter, mais aucune dernière sauvegarde n'est faite d'elle-même.",
+  "Essayé avec Paymenter 1.6.3 et Pterodactyl v2 dans Docker. Non essayé : de vrais paiements par ce chemin et un panneau avec plusieurs machines éloignées."
+ ],
+ "features": {
+  "A server says until when it is paid": [
+   "Un serveur dit jusqu'à quand il est payé",
+   "Au-dessus de la console, avec le prix et le chemin vers la facture."
+  ],
+  "Everything about the shop on one page": [
+   "Toute la boutique sur une page",
+   "Un code pour la relier, quand elle s'est manifestée et ce qu'elle peut faire."
+  ]
+ }
+}

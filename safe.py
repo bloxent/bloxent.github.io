@@ -34,6 +34,23 @@ def entries(data, org):
         if e['id'] in out: stop(f'list.json names {e["id"]} twice')
         out[e['id']] = e
     return out
+def goods(data, org):
+    """The list for shops with Paymenter: what one of its extensions is called, its version, its file and its icon. Only names of our own places."""
+    if not isinstance(data, dict) or not isinstance(data.get('extensions'), list): stop('paymenter.json has no list of extensions')
+    out = {}
+    for e in data['extensions']:
+        id = ident(e.get('id') if isinstance(e, dict) else None); say = lambda k: stop(f'paymenter.json, {id}: "{k}" is not as it should be: {shown(e.get(k))}')
+        for k in ('name', 'version', 'description', 'file', 'icon'):
+            if not isinstance(e.get(k), str): say(k)
+        if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9 .&'-]{0,39}", e['name']): say('name')
+        if not VERSION.fullmatch(e['version']): say('version')
+        home = id if id == 'roost' else f'paymenter-{id}'
+        if e['file'] != f"https://github.com/{org}/{home}/releases/download/v{e['version']}/paymenter-{id}-{e['version']}.zip": say('file')
+        if text(e['description']) != e['description'] or not 1 <= len(e['description']) <= 300 or '\n' in e['description']: say('description')
+        m = re.fullmatch(r'data:image/svg\+xml;base64,([A-Za-z0-9+/=]{20,80000})', e['icon']) or say('icon')
+        if id in out: stop(f'paymenter.json names {id} twice')
+        out[id] = dict(id=id, name=e['name'], version=e['version'], description=e['description'], home=home, icon=m[1])
+    return out
 def inside(folder, *parts):
     """The path of a file that really lies in this folder, not behind a link that leads out of it."""
     p = os.path.join(folder, *parts); real, home = os.path.realpath(p), os.path.realpath(folder)

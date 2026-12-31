@@ -56,6 +56,18 @@
   "Decide who may use it": [
    "Décider qui peut l'utiliser",
    "Quels eggs et quels nœuds, combien de domaines par serveur et combien de nouveaux certificats."
+  ],
+  "Choose the way": [
+   "Choisir le chemin",
+   "Directement vers la machine ou par Cloudflare. L'adresse marche alors aussitôt, sans enregistrement à ajouter."
+  ],
+  "Connect Cloudflare": [
+   "Relier Cloudflare",
+   "Un jeton pour le compte, un tunnel pour chaque nœud."
+  ],
+  "Set up a machine": [
+   "Préparer une machine",
+   "Une commande, une seule fois. La page montre quand la machine est reliée."
   ]
  }
 }

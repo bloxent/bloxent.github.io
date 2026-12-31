@@ -1,6 +1,6 @@
 """Makes the website out of the repositories in cache/ and the words in words/: python build.py. The result lies in out/.
 python build.py --moved https://new.example/ makes out-moved/ instead: every old address leads to its new one."""
-import hashlib, html, json, os, re, shutil, sys
+import base64, hashlib, html, json, os, re, shutil, sys
 from concurrent.futures import ThreadPoolExecutor
 from itertools import groupby
 from urllib.parse import urlparse
@@ -13,6 +13,8 @@ SET, PLAN = load('settings.json'), load('structure.json'); BASE = SET['base'].rs
 LANGS = [dict(zip(('id', 'dir', 'name', 'tag', 'way'), l)) for l in PLAN['languages']]; EN = LANGS[0]
 safe.ORG = SET['org']; Image.MAX_IMAGE_PIXELS = 40_000_000
 LIST = safe.entries(load('cache', 'list.json'), SET['org']); SKIES = load('art', 'worlds', 'skies.json')
+GOODS = safe.goods(load('cache', 'paymenter.json'), SET['org']) if os.path.exists(at('cache', 'paymenter.json')) else {}  # nothing about shops before their list is public
+SHOP = {l[0]: load('words', l[0], 'shop.json') for l in PLAN['languages']}
 UI = {l['id']: load('words', l['id'], 'ui.json') for l in LANGS}; PAGES = {l['id']: load('words', l['id'], 'pages.json') for l in LANGS}
 LANGS = [l for l in LANGS if UI[l['id']] and PAGES[l['id']]]
 OUT = at('out'); GITHUB = f"https://github.com/{SET['org']}/"; made = {}; warn = []
@@ -154,6 +156,7 @@ def page(l, path, title, desc, world, top, body, text, data=(), image=None, tall
     if l['way'] == 'rtl': top, body = (re.sub(r'(?<![&;\d])(\d+ [A-Z][a-z]+ to )(?=[^<>]*<)', r'&lrm;\1', part) for part in (top, body))
     others = [o for o in LANGS if has(o, path)]; sky = SKIES[world]; title = title if 'Bloxent' in title or len(title) > 48 else f'{title} | Bloxent'
     where = ''.join(f'<a href="{link(l, p)}"{" aria-current=page" if path.startswith(p) else ""}>{u[k]}</a>' for k, p in (('nav_extensions', 'extensions/'), ('nav_games', 'games/'), ('nav_guides', 'guides/'), ('nav_new', 'new/')))
+    if GOODS: where = where.replace(f'<a href="{link(l, "games/")}"', f'<a href="{link(l, "paymenter/")}"{" aria-current=page" if path.startswith("paymenter/") else ""}>{SHOP[l["id"]]["nav"]}</a><a href="{link(l, "games/")}"', 1)
     langs = ''.join(f'<li><a href="{ROOT}{o["dir"] + "/" if o["dir"] else ""}{path if index else ""}" lang="{o["tag"]}" hreflang="{o["tag"]}" dir="{o["way"]}"{" aria-current=true" if o is l else ""}>{o["name"]}</a></li>' for o in others)
     graph = json.dumps({'@context': 'https://schema.org', '@graph': [d for d in data if d]}, ensure_ascii=False).replace('<', '\\u003c') if any(data) else ''
     head = f'''<!doctype html>
@@ -275,7 +278,9 @@ def other_pages(l):
     view = next((f for f in (['arabic.webp'] if l['id'] == 'ar' else []) + ['page.webp'] if 'roost' in EXT and f in EXT['roost']['art']), None)
     roost = f'''<section class="wrap show"><div><h2>{s['roost_h']}</h2><p>{s['roost_p']}</p><p><a href="{link(l, 'extensions/roost')}">{s['roost_link']}</a></p></div><a class="shot" href="{link(l, 'extensions/roost')}">{picture('roost', 'worlds.webp' if 'worlds.webp' in EXT['roost']['art'] else view, u['shot_alt'].format(name='Roost'), '(max-width:900px) 100vw, 760px')}</a></section>\n''' if view else ''
     top = f'<div class="wrap hero start"><h1>{s["h1"]}</h1><p>{fill(s["lead"])}</p>{command(l, CURL)}</div>' + (f'<div class="wrap whole"><div class="front">{picture("roost", view, u["shot_alt"].format(name="Bloxent"), "(max-width:900px) 100vw, 1200px", True)}</div></div>' if view else '')
-    body = f'''<section class="wrap"><div class="over"><h2>{s['windows_h']}</h2><a href="{link(l, 'games')}">{s['windows_all']}</a></div>{windows(l, PLAN['windows'])}</section>
+    w = SHOP[l['id']]; mine = next((f for f in (['arabic.webp'] if l['id'] == 'ar' else []) + ['page.webp'] if GOODS and os.path.exists(at('cache', 'shop', 'art', f))), None)
+    shop = f'''<section class="wrap show" id="shop"><div><h2>{w['home_h']}</h2><p>{w['home_p']}</p><p><a href="{link(l, 'paymenter')}">{w['home_a']}</a></p></div><a class="shot" href="{link(l, 'paymenter')}">{picture('shop', mine, w['picture'], '(max-width:900px) 100vw, 760px')}</a></section>\n''' if mine else ''
+    body = f'''{shop}<section class="wrap"><div class="over"><h2>{s['windows_h']}</h2><a href="{link(l, 'games')}">{s['windows_all']}</a></div>{windows(l, PLAN['windows'])}</section>
 <section class="wrap" id="list"><h2>{s['list_h']}</h2>{listed}</section>
 {roost}<section class="wrap split" id="ways"><h2>{s['ways_h']}</h2><ul class="plain">{''.join(f'<li>{rich(x)}</li>' for x in s['ways'])}</ul></section>
 <section class="wrap split"><h2>{s['back_h']}</h2><div class="lead">{''.join(f'<p>{rich(p)}</p>' for p in s['back_p'])}</div></section>
@@ -292,6 +297,23 @@ def other_pages(l):
     simple('games', f'<section class="wrap">{windows(l, PLAN["games"])}</section><section class="wrap split"><div><h2>{u["small_games_h"]}</h2><p>{u["small_games_p"]}</p></div><ul class="plain">' + ''.join(f'<li><h3>{esc(name)}</h3><p>{rich(w["line"])}</p><p class="ends">' + ''.join(f'<a href="{link(l, "extensions/" + i)}">{esc(EXT[i]["name"])}</a>' for i in ids) + '</p></li>' for name, w, ids in also) + '</ul></section>', '\n' + md_list(f'{name}: {w["line"]}' for name, w, _ in also) + '\n' + md_list(f'[{PLAN["games"][g][0]}]({url(l, "games/" + g)})' for g in PLAN['games'] if words(EN, 'games', g)))
     if guides: simple('guides', f'<section class="wrap">{guide_rows}</section>'.replace('<h3>', '<h2>').replace('</h3>', '</h2>'), '\n' + md_list(f'[{w["name"]}]({url(l, "guides/" + g)}): {w["description"]}' for g, w in guides))
     simple('new', '<section class="wrap">' + (f'<p>{u["changes_en"]}</p>' if u['changes_en'] else '') + '<ul class="news">' + ''.join(f'<li>{icon(e["id"])}<div><h2><a href="{link(l, "extensions/" + e["id"])}">{esc(e["name"])} <bdi>{e["version"]}</bdi></a></h2><p class="date">{day(l, e["date"])}</p><ul lang="en" dir="ltr">' + ''.join(f'<li>{rich(x)}</li>' for x in (e['notes'][0][1] if e['notes'] else [])[:4]) + '</ul></div></li>' for e in newest) + '</ul></section>', '\n' + md_list(f'{e["name"]} {e["version"]} ({e["date"]})' for e in newest))
+def shop_page(l):
+    """Extensions for a shop with Paymenter: one page, every extension leads to its README with all pictures."""
+    global NOW; NOW = l; w, n = SHOP[l['id']], len(GOODS); fill = lambda t: t.replace('{count}', str(n)); trail, crumb = crumbs(l, (w['nav'], 'paymenter')); done = [i for g in w['groups'] for i in g['ids']]
+    line = lambda i: w['lines'].get(i) or GOODS[i]['description']; more = [i for i in GOODS if i not in done]; [warn.append(f'paymenter/{i}: no words yet') for i in more if l is EN]
+    row = lambda i: f'<li><img class="icon" src="{ROOT}i/shop-{i}.svg" width="44" height="44" alt="" loading="lazy"><div><h4><a href="{GITHUB}{GOODS[i]["home"]}#readme">{esc(GOODS[i]["name"])}</a></h4><p{"" if i in w["lines"] else english(l)}>{rich(line(i))}</p></div></li>'
+    sets = [(g['name'], [i for i in g['ids'] if i in GOODS]) for g in w['groups']] + ([(w['new_h'], more)] if more else [])
+    listed = ''.join(f'<section class="group"><h3>{name}</h3><ul class="rows two">{"".join(map(row, ids))}</ul></section>' for name, ids in sets if ids)
+    front = next((f for f in (['arabic.webp'] if l['id'] == 'ar' else []) + ['page.webp'] if os.path.exists(at('cache', 'shop', 'art', f))), None)
+    top = f'<div class="wrap hero start"><div>{trail}</div><h1>{w["h1"]}</h1><p>{fill(w["lead"])}</p>{command(l, CURL + " -s -- --shop")}</div>' + (f'<div class="wrap whole"><div class="front">{picture("shop", front, w["picture"], "(max-width:900px) 100vw, 1200px", True)}</div></div>' if front else '')
+    shots = ''.join(f'<div class="feature wide"><div><h3>{t}</h3><p>{p}</p></div><div class="shots"><span class="shot">{picture("shop", f"{k}.webp", t, "(max-width:900px) 100vw, 800px")}</span></div></div>' for k, (t, p) in w['shots'].items() if os.path.exists(at('cache', 'shop', 'art', f'{k}.webp')))
+    if shots: shots = f'<section class="wrap" id="features"><h2>{w["shots_h"]}</h2>{shots}</section>\n'
+    body = f'''{shots}<section class="wrap split"><h2>{w['both_h']}</h2><ul class="plain">{''.join(f'<li>{rich(x)}</li>' for x in w['both'])}</ul></section>
+<section class="wrap" id="list"><h2>{fill(w['list_h'])}</h2>{listed}</section>
+<section class="wrap split" id="install"><h2>{w['install_h']}</h2><div><p>{rich(w['install_p'])}</p>{command(l, CURL + ' -s -- --shop')}<p>{w['kit_p']}</p>{command(l, 'blx shop kit host')}</div></section>
+<section class="wrap split"><h2>{w['young_h']}</h2><ul class="plain">{''.join(f'<li>{rich(x)}</li>' for x in w['young'])}</ul></section>'''
+    md = ''.join(f'\n### {name}\n\n' + md_list(f'[{GOODS[i]["name"]}]({GITHUB}{GOODS[i]["home"]}): {line(i)}' for i in ids) + '\n' for name, ids in sets if ids)
+    page(l, 'paymenter', w['title'], fill(w['description']), 'extensions', top, body, f'# {w["h1"]}\n\n{fill(w["lead"])}\n\n## {w["both_h"]}\n\n{md_list(w["both"])}\n\n## {w["install_h"]}\n\n{w["install_p"]}\n\n    {CURL} -s -- --shop\n\n{w["kit_p"]}\n\n    blx shop kit host\n\n## {fill(w["list_h"])}\n{md}\n## {w["young_h"]}\n\n{md_list(w["young"])}', (crumb,), share('page', 'paymenter') or share('page', 'start'), cls='')
 def guide_page(l, g):
     global NOW; NOW = l; w, u = words(l, 'guides', g), UI[l['id']]
     if not w: return
@@ -309,6 +331,8 @@ def guide_page(l, g):
     page(l, 'guides/' + g, w['title'], w['description'], 'guides', f'<div class="wrap hero"><div>{trail}<h1>{esc(w["name"])} <span>{rich(w["line"])}</span></h1></div></div>', f'<div class="wrap guide"><nav aria-label="{esc(w["name"])}">{side}</nav><article>{body}</article></div>{qa}', f'# {w["name"]}\n\n{w["line"]}\n{md}{md_qa(l, w.get("qa", []))}', (crumb, faq), share('page', 'guides') or share('page', 'start'))
 
 def files():
+    for e in GOODS.values():  # their icons come with the list; each has to be a drawing and nothing else
+        p = os.path.join(at('cache', '_icons'), f'shop-{e["id"]}.svg'); os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'wb').write(base64.b64decode(e['icon'])); os.makedirs(os.path.join(OUT, 'i'), exist_ok=True); shutil.copy2(safe.drawing(p), os.path.join(OUT, 'i'))
     for d, s in (('w', 'worlds'), ('f', 'fonts')): shutil.copytree(at('art', s), os.path.join(OUT, d), ignore=shutil.ignore_patterns('skies.json', *(f'{f[:-5]}-*.svg' for f in os.listdir(at('words', 'en', 'ext')) if '@' not in f and f[:-5] not in EXT)), dirs_exist_ok=True)  # nothing of an extension that is not public yet
     os.makedirs(os.path.join(OUT, 'i'), exist_ok=True); [shutil.copy(at('art', f), os.path.join(OUT, 'i', f)) for f in ('mark.svg', 'tab.svg')]
     for id in EXT: shutil.copy(EXT[id]['icon'] or at('art', 'tab.svg'), os.path.join(OUT, 'i', id + '.svg'))
@@ -364,6 +388,7 @@ def main():
         for g in PLAN['games']: game_page(l, g)
         for g in PLAN['guides']: guide_page(l, g)
         for id in EXT: ext_page(l, id)
+        if GOODS: shop_page(l)
     u = UI['en']; page(EN, '404', u['lost_h'], u['lost_p'], 'lost', f'<div class="wrap hero"><div><h1>{u["lost_h"]} <span>{u["lost_p"]}</span></h1></div></div>', '<section class="wrap"><ul class="tags">' + ''.join(f'<li><a href="{ROOT}{l["dir"] + "/" if l["dir"] else ""}" lang="{l["tag"]}">{l["name"]}</a></li>' for l in LANGS) + '</ul></section>', '', index=False)
     files(); print(len(made), 'pages,', len(jobs), 'pictures'); [print('  ' + w) for w in dict.fromkeys(warn)]
 STYLE = hashlib.sha1((read('style.css') + read('copy.js')).encode()).hexdigest()[:8]

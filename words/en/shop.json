@@ -1,0 +1,140 @@
+{
+ "nav": "For Paymenter",
+ "title": "Extensions and a theme for Paymenter",
+ "description": "{count} extensions for Paymenter: a theme like your panel, invoices, bank transfer, domains, trials, reviews, and a bridge to Pterodactyl v2.",
+ "h1": "Your shop and your panel, as one",
+ "lead": "{count} extensions for Paymenter, the shop many hosts sell with. One design for both, one sign-in for both.",
+ "picture": "The first page of a shop with the theme Roost",
+ "both_h": "How the two become one",
+ "both": [
+  "**One design.** Choose one of 50 in Roost, and shop and panel wear it, the admin area too.",
+  "**You change it by looking at it.** Open any page, press a part, pull it, give it other words or colours. No file has to be changed.",
+  "**One sign-in.** From the shop into the panel and back, once both accounts are connected.",
+  "**The server on its page.** Customers see address and load and start, stop or restart it in the shop.",
+  "**Paid decides.** When a bill stays open the server is paused, and days pass before anything is deleted."
+ ],
+ "install_h": "Install it",
+ "install_p": "On the machine your shop is on, installed directly or in Docker. This line brings our tool blx and the page **Bloxent** in the admin area of the shop. From there every extension is one press, with a way back.",
+ "kit_p": "Shop and panel in one step, joined and in the same design:",
+ "list_h": "All {count} extensions",
+ "new_h": "More",
+ "young_h": "Good to know",
+ "young": [
+  "Made for and tried with Paymenter 1.6.3 and Pterodactyl v2.",
+  "**This is new.** Try it on a copy of your shop first.",
+  "Not tried: real payments, real accounts at registrars, Datalix, Hetzner, DigitalOcean or Proxmox, and a real BTCPay. We tried those against a pretended other side. The README of each extension says it exactly."
+ ],
+ "groups": [
+  {
+   "name": "Look and connection",
+   "ids": [
+    "roost",
+    "bridge",
+    "words",
+    "pages",
+    "bloxent"
+   ]
+  },
+  {
+   "name": "Money and bills",
+   "ids": [
+    "invoices",
+    "bank",
+    "btcpay",
+    "credit",
+    "regions",
+    "insights"
+   ]
+  },
+  {
+   "name": "Sell more",
+   "ids": [
+    "trials",
+    "offers",
+    "prices",
+    "stock",
+    "friends",
+    "reviews",
+    "letters"
+   ]
+  },
+  {
+   "name": "What you sell",
+   "ids": [
+    "services",
+    "machines",
+    "datalix",
+    "domains",
+    "downloads"
+   ]
+  },
+  {
+   "name": "Help and safety",
+   "ids": [
+    "answers",
+    "status",
+    "guard",
+    "rules",
+    "backups",
+    "zrzur"
+   ]
+  }
+ ],
+ "lines": {
+  "roost": "The look of your panel for the whole shop, 50 designs, changed by looking at them.",
+  "bridge": "Makes the server when it is paid, and one sign-in opens shop and panel.",
+  "words": "Every word of the shop in your own way, in every language.",
+  "pages": "Pages, news and a help centre, written in the browser.",
+  "bloxent": "All of these on one page of the admin area, with one press and a way back.",
+  "invoices": "Bills as PDF in four designs, several open ones paid at once.",
+  "bank": "Bank transfer with a reference, and statements that pay the bills by themselves.",
+  "btcpay": "Bitcoin and Lightning, straight into your own BTCPay Server.",
+  "credit": "A wallet with history, gift cards, points and a bonus for topping up.",
+  "regions": "Money, tax, terms and what is sold, for each country.",
+  "insights": "What came in, what is open, what sells and who may leave.",
+  "trials": "A server to try right away, with limits against abuse.",
+  "offers": "Offers that begin and end by themselves, links, groups and suggestions.",
+  "prices": "Fees and discounts for each way to pay, and many prices changed at once.",
+  "stock": "A waiting list that keeps your place, shared stock, and who may order how much.",
+  "friends": "People bring friends, both get something, partners are paid out.",
+  "reviews": "Reviews only from people who paid, with your answer below.",
+  "letters": "News to many, and letters that go out at the right time by themselves.",
+  "services": "Pause, pay ahead, one day for all bills, share with friends.",
+  "machines": "Virtual servers on Proxmox, Hetzner Cloud and DigitalOcean.",
+  "datalix": "Sell virtual servers of Datalix under your own name.",
+  "domains": "Search, buy, renew and move domains, with their records.",
+  "downloads": "Files with versions, keys and licences for those who bought them.",
+  "answers": "Your own help pages answer first, for customers and for the team.",
+  "status": "Whether it is them or you: problems, planned work, letters.",
+  "guard": "Strange orders with the reasons in words, a second step by letter, blocks.",
+  "rules": "When this happens, do that, and messages to other programs.",
+  "backups": "The whole shop in one encrypted file that is read back every time.",
+  "zrzur": "Your shop in your Zrzur server: roles, news and tickets in the chat."
+ },
+ "home_h": "Your shop in the same look",
+ "home_p": "Paymenter sells, your panel runs. With Roost both are one design: every game a world of its own, with price, memory and disk below it.",
+ "home_a": "See it for Paymenter",
+ "shots_h": "The shop in pictures",
+ "shots": {
+  "account": [
+   "What a customer sees",
+   "Their servers in the same pictures as in the panel, bills and tickets."
+  ],
+  "order": [
+   "Ordering",
+   "Places, sizes and times to choose, with the sum always in sight."
+  ],
+  "designs": [
+   "Another design with one press",
+   "Shop and panel change together."
+  ],
+  "loupe": [
+   "Change every page by looking at it",
+   "Press something, drag it, give it other words. No file is edited."
+  ],
+  "admin": [
+   "The admin area too",
+   "It takes the colours, letters and corners of your design."
+  ]
+ }
+}

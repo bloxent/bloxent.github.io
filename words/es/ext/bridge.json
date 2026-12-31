@@ -1,0 +1,44 @@
+{
+ "title": "Paymenter para Pterodactyl v2: tienda y panel en uno",
+ "description": "Conecta Paymenter con Pterodactyl v2: el servidor se crea al pagarse, un inicio de sesión abre ambos y cada servidor dice hasta cuándo está pagado.",
+ "short": "Tu tienda con Paymenter y tu panel como uno solo, con un inicio de sesión.",
+ "line": "Tu tienda con Paymenter y tu panel como uno solo",
+ "problem": [
+  "La gente compra en la tienda y luego busca su servidor en el panel, con otra contraseña y otro aspecto. Tú creas servidores a mano o vives con una conexión que solo sabe la mitad.",
+  "Bridge une los dos. El servidor se crea cuando está pagado, un inicio de sesión abre ambos y el panel dice hasta cuándo está pagado un servidor."
+ ],
+ "qa": [
+  [
+   "¿Necesito también la otra mitad?",
+   "Sí. Esta va en el panel y Bridge for Paymenter en la tienda. `blx shop kit host` instala y conecta ambas."
+  ],
+  [
+   "¿Qué pasa con los servidores que ya tengo?",
+   "Nada. Solo lo comprado en la tienda le pertenece."
+  ],
+  [
+   "¿Se une una cuenta porque el correo es el mismo?",
+   "No. La persona lo confirma, con la sesión iniciada en ambos lados. A los administradores nunca se les inicia sesión con un enlace."
+  ],
+  [
+   "¿Y si la tienda se cae?",
+   "Entonces no se pausa ni se borra nada."
+  ]
+ ],
+ "limits": [
+  "Un panel escucha a una sola tienda.",
+  "Otro tamaño cambia memoria, disco y procesador, no el juego.",
+  "Antes de borrar un servidor quedan días para evitarlo, pero no se hace una última copia por sí sola.",
+  "Probado con Paymenter 1.6.3 y Pterodactyl v2 en Docker. No probado: pagos reales por esta vía ni un panel con varias máquinas lejanas."
+ ],
+ "features": {
+  "A server says until when it is paid": [
+   "Un servidor dice hasta cuándo está pagado",
+   "Sobre la consola, con el precio y el camino a la factura."
+  ],
+  "Everything about the shop on one page": [
+   "Todo sobre la tienda en una página",
+   "Un código para conectarla, cuándo se supo de ella y qué puede hacer."
+  ]
+ }
+}

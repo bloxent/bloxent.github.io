@@ -58,6 +58,18 @@
   "Decide who may use it": [
    "决定谁可以用",
    "哪些 Egg 和节点可以用、每台服务器多少个域名，以及多少新证书。"
+  ],
+  "Choose the way": [
+   "选择线路",
+   "直连机器，或经由 Cloudflare。后者地址立即可用，无需自己添加记录。"
+  ],
+  "Connect Cloudflare": [
+   "连接 Cloudflare",
+   "账户使用一个令牌，每个节点一条隧道。"
+  ],
+  "Set up a machine": [
+   "设置机器",
+   "只需运行一次命令。页面会显示机器何时连接。"
   ]
  }
 }
