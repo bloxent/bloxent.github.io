@@ -42,6 +42,7 @@
     "invoices",
     "bank",
     "btcpay",
+    "pay",
     "credit",
     "regions",
     "insights",
@@ -127,7 +128,8 @@
   "rules": "Wenn dies passiert, tu das, und Nachrichten an andere Programme.",
   "backups": "Der ganze Shop in einer verschlüsselten Datei, die jedes Mal gegengelesen wird.",
   "zrzur": "Dein Shop in deinem Zrzur-Server: Rollen, Neuigkeiten und Tickets im Chat.",
-  "tools": "Fünfzehn Minecraft-Werkzeuge mit je einer eigenen Seite, von der MOTD bis zum Rezept. Was ein Kunde macht, kommt mit einem Klick auf den eigenen Server."
+  "tools": "Fünfzehn Minecraft-Werkzeuge mit je einer eigenen Seite, von der MOTD bis zum Rezept. Was ein Kunde macht, kommt mit einem Klick auf den eigenen Server.",
+  "pay": "Zweiundzwanzig Zahlungsanbieter in einer Erweiterung, von Revolut bis Razorpay und Mercado Pago. Jeder Schlüssel wird geprüft, bevor ein Kunde den Anbieter sieht."
  },
  "home_h": "Dein Shop im gleichen Look",
  "home_p": "Paymenter verkauft, dein Panel betreibt. Mit Roost sind beide ein Design: jedes Spiel eine eigene Welt, darunter Preis, Arbeitsspeicher und Speicherplatz.",

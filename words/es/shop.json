@@ -42,6 +42,7 @@
     "invoices",
     "bank",
     "btcpay",
+    "pay",
     "credit",
     "regions",
     "insights",
@@ -127,7 +128,8 @@
   "rules": "Cuando pase esto, haz aquello, y mensajes a otros programas.",
   "backups": "Toda la tienda en un archivo cifrado que se relee cada vez.",
   "zrzur": "Tu tienda en tu servidor de Zrzur: roles, noticias y tickets en el chat.",
-  "tools": "Quince herramientas de Minecraft, cada una con su página, del MOTD a las recetas. Lo que hace un cliente llega a su servidor con un clic."
+  "tools": "Quince herramientas de Minecraft, cada una con su página, del MOTD a las recetas. Lo que hace un cliente llega a su servidor con un clic.",
+  "pay": "Veintidós proveedores de pago en una sola extensión, de Revolut a Razorpay y Mercado Pago. Cada clave se prueba antes de que la vea un cliente."
  },
  "home_h": "Tu tienda con el mismo aspecto",
  "home_p": "Paymenter vende y tu panel lo hace funcionar. Con Roost ambos son un solo diseño: cada juego con su mundo y debajo el precio, la memoria y el disco.",
