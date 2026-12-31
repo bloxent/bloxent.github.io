@@ -73,6 +73,7 @@
    "ids": [
     "answers",
     "chat",
+    "desk",
     "status",
     "guard",
     "rules",
@@ -106,6 +107,7 @@
   "domains": "Domains suchen, kaufen, verlängern und umziehen, mit ihren Einträgen.",
   "downloads": "Dateien mit Versionen, Schlüssel und Lizenzen für Käufer.",
   "answers": "Deine eigenen Hilfeseiten antworten zuerst, für Kunden und fürs Team.",
+  "desk": "Kontaktseite und Meldungen, die den gemeinten Server selbst finden, dazu Notizen und Aufgaben.",
   "chat": "Mit Kunden auf jeder Seite reden, mit Warenkorb, Rechnungen und Servern daneben.",
   "status": "Ob es an dir liegt oder an ihnen: Störungen, geplante Arbeiten, Briefe.",
   "guard": "Auffällige Bestellungen mit Gründen in Worten, ein zweiter Schritt per Mail, Sperren.",

@@ -73,6 +73,7 @@
    "ids": [
     "answers",
     "chat",
+    "desk",
     "status",
     "guard",
     "rules",
@@ -106,6 +107,7 @@
   "domains": "Buscar, comprar, renovar y trasladar dominios, con sus registros.",
   "downloads": "Archivos con versiones, claves y licencias para quien compró.",
   "answers": "Tus páginas de ayuda responden primero, a clientes y al equipo.",
+  "desk": "Página de contacto e informes que encuentran solos el servidor, con notas y tareas.",
   "chat": "Habla con los clientes en cada página, con su cesta, facturas y servidores al lado.",
   "status": "Saber si es cosa tuya o suya: fallos, trabajos previstos, cartas.",
   "guard": "Pedidos extraños con sus razones, un segundo paso por correo, bloqueos.",
