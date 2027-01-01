@@ -61,6 +61,7 @@
     "prices",
     "stock",
     "friends",
+    "partners",
     "reviews",
     "letters"
    ]
@@ -131,7 +132,8 @@
   "zrzur": "Votre boutique dans votre serveur Zrzur : rôles, nouvelles et tickets.",
   "tools": "Quinze outils Minecraft, chacun avec sa page, du MOTD aux recettes. Ce qu'un client crée arrive sur son serveur en un clic.",
   "pay": "Vingt-deux prestataires de paiement dans une seule extension, de Revolut à Razorpay et Mercado Pago. Chaque clé est essayée avant qu'un client ne la voie.",
-  "hosting": "Sites web, e-mail, cloud, stockage S3, VPN, voix et médias : treize systèmes, de cPanel à Jellyfin, et une seule page où les clients gèrent tout."
+  "hosting": "Sites web, e-mail, cloud, stockage S3, VPN, voix et médias : treize systèmes, de cPanel à Jellyfin, et une seule page où les clients gèrent tout.",
+  "partners": "Des boutiques pour vos partenaires : leur adresse, leur nom, leur design et leurs prix, sur votre seul Paymenter, avec un livre de leurs gains."
  },
  "home_h": "Votre boutique avec la même apparence",
  "home_p": "Paymenter vend, votre panneau fait tourner. Avec Roost, les deux ne font qu'un design : chaque jeu a son monde, avec le prix, la mémoire et le disque en dessous.",

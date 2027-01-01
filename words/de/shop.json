@@ -61,6 +61,7 @@
     "prices",
     "stock",
     "friends",
+    "partners",
     "reviews",
     "letters"
    ]
@@ -131,7 +132,8 @@
   "zrzur": "Dein Shop in deinem Zrzur-Server: Rollen, Neuigkeiten und Tickets im Chat.",
   "tools": "Fünfzehn Minecraft-Werkzeuge mit je einer eigenen Seite, von der MOTD bis zum Rezept. Was ein Kunde macht, kommt mit einem Klick auf den eigenen Server.",
   "pay": "Zweiundzwanzig Zahlungsanbieter in einer Erweiterung, von Revolut bis Razorpay und Mercado Pago. Jeder Schlüssel wird geprüft, bevor ein Kunde den Anbieter sieht.",
-  "hosting": "Websites, Mail, Cloud, S3-Speicher, VPN, Sprache und Medien: dreizehn Systeme von cPanel bis Jellyfin, und eine Seite, auf der Kunden alles verwalten."
+  "hosting": "Websites, Mail, Cloud, S3-Speicher, VPN, Sprache und Medien: dreizehn Systeme von cPanel bis Jellyfin, und eine Seite, auf der Kunden alles verwalten.",
+  "partners": "Shops für deine Partner: eigene Adresse, Name, Design und Preise, auf deinem einen Paymenter, mit einem Buch über ihren Verdienst."
  },
  "home_h": "Dein Shop im gleichen Look",
  "home_p": "Paymenter verkauft, dein Panel betreibt. Mit Roost sind beide ein Design: jedes Spiel eine eigene Welt, darunter Preis, Arbeitsspeicher und Speicherplatz.",
