@@ -22,7 +22,7 @@
  "young": [
   "针对 Paymenter 1.6.3 和 Pterodactyl v2 制作并测试。",
   "**这是新作品。** 请先在商店的副本上试用。",
-  "尚未测试：真实付款，注册商、Datalix、Hetzner、DigitalOcean、Linode、Proxmox 的真实账户，以及真实的 BTCPay。这些是与模拟的对方服务一起测试的。每个扩展的 README 都有准确说明。"
+  "尚未测试：真实付款，注册商、Datalix、Hetzner、DigitalOcean、OVHcloud、VirtFusion、Virtualizor、Linode、Proxmox 的真实账户，以及真实的 BTCPay。这些是与模拟的对方服务一起测试的。每个扩展的 README 都有准确说明。"
  ],
  "groups": [
   {
@@ -94,7 +94,7 @@
  ],
  "lines": {
   "roost": "让整个商店拥有面板的外观，50 套设计，边看边改。",
-  "bridge": "付款后自动创建服务器。客户可在商店内管理文件、数据库和备份，一次登录通用。",
+  "bridge": "付款后在 Pterodactyl 上自动创建服务器，版本 1 也可以。客户可在商店内管理文件、数据库和备份，一次登录通用。",
   "words": "用你自己的方式改写商店的每个词，支持所有语言。",
   "pages": "在浏览器中编写页面、新闻和帮助中心。",
   "bloxent": "以上全部集中在后台一个页面，一键安装，可撤回。",
@@ -117,7 +117,7 @@
   "visits": "了解谁来到您的商店、来自哪里、每个来源带来了多少收入，且无需 Cookie。Google、Meta 等服务仅在访客同意后加载。",
   "identity": "了解谁在下单：证件、年龄和公司信息由您或 Stripe 审核，审核后即删除。还支持使用公司账户登录。",
   "quotes": "写好报价，客户一键接受。还有带期限和通知期的合同、按小时付费的服务器，以及可转给他人的服务。",
-  "machines": "在 Proxmox、Hetzner Cloud、DigitalOcean 与 Linode 上提供虚拟服务器，可在浏览器中查看屏幕，并带防火墙。",
+  "machines": "在 Proxmox、VirtFusion、Virtualizor、Hetzner、OVHcloud、DigitalOcean 与 Linode 上提供虚拟服务器和独立服务器，带防火墙、备份与修复。",
   "datalix": "以你自己的名义销售 Datalix 虚拟服务器。",
   "domains": "搜索、购买、续费和转移域名，并管理解析记录。",
   "downloads": "为购买者提供带版本的文件、密钥与许可证。",

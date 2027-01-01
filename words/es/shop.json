@@ -22,7 +22,7 @@
  "young": [
   "Hecho para Paymenter 1.6.3 y Pterodactyl v2, y probado con ellos.",
   "**Esto es nuevo.** Pruébalo primero en una copia de tu tienda.",
-  "No probado: pagos reales, cuentas reales en registradores, Datalix, Hetzner, DigitalOcean, Linode o Proxmox, ni un BTCPay real. Lo probamos contra un servicio simulado. El README de cada extensión lo dice con exactitud."
+  "No probado: pagos reales, cuentas reales en registradores, Datalix, Hetzner, DigitalOcean, OVHcloud, VirtFusion, Virtualizor, Linode o Proxmox, ni un BTCPay real. Lo probamos contra un servicio simulado. El README de cada extensión lo dice con exactitud."
  ],
  "groups": [
   {
@@ -94,7 +94,7 @@
  ],
  "lines": {
   "roost": "El aspecto de tu panel para toda la tienda, 50 diseños que cambias mirándolos.",
-  "bridge": "Crea el servidor cuando está pagado. Tus clientes gestionan archivos, bases de datos y copias en la tienda, con un solo inicio de sesión.",
+  "bridge": "Crea el servidor en Pterodactyl cuando está pagado, también en la versión 1. Tus clientes gestionan archivos, bases de datos y copias en la tienda, con un solo inicio de sesión.",
   "words": "Cada palabra de la tienda a tu manera, en cada idioma.",
   "pages": "Páginas, noticias y un centro de ayuda, escritos en el navegador.",
   "bloxent": "Todo esto en una página de la administración, con una pulsación y vuelta atrás.",
@@ -117,7 +117,7 @@
   "visits": "Mira quién llega a tu tienda, desde dónde y cuánto ha traído cada fuente, sin cookies. Google, Meta y otros, solo después de un sí.",
   "identity": "Sabe quién pide: documentos, edad y empresa, revisados por ti o por Stripe y borrados después. Y acceso con la cuenta de la empresa.",
   "quotes": "Escribe un precio y recibe el sí con un clic. Con contratos y su preaviso, servidores por horas y servicios que pasan a otra persona.",
-  "machines": "Servidores virtuales en Proxmox, Hetzner Cloud, DigitalOcean y Linode, con su pantalla en el navegador y cortafuegos.",
+  "machines": "Servidores virtuales y dedicados en Proxmox, VirtFusion, Virtualizor, Hetzner, OVHcloud, DigitalOcean y Linode, con cortafuegos, copias y reparación.",
   "datalix": "Vende servidores virtuales de Datalix con tu nombre.",
   "domains": "Buscar, comprar, renovar y trasladar dominios, con sus registros.",
   "downloads": "Archivos con versiones, claves y licencias para quien compró.",
