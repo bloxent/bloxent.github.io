@@ -7,7 +7,7 @@
  "picture": "The first page of a shop with the theme Roost",
  "both_h": "How the two become one",
  "both": [
-  "**One design.** Choose one of 50 in Roost, and shop and panel wear it, the admin area too.",
+  "**One design.** Choose one of 51 in Roost, and shop and panel wear it, the admin area too.",
   "**You change it by looking at it.** Open any page, press a part, pull it, give it other words or colours. No file has to be changed.",
   "**One sign-in.** From the shop into the panel and back, once both accounts are connected.",
   "**The server on its page.** Customers see address and load and start, stop or restart it in the shop.",
@@ -93,7 +93,7 @@
   }
  ],
  "lines": {
-  "roost": "The look of your panel for the whole shop, 50 designs, changed by looking at them.",
+  "roost": "The look of your panel for the whole shop, 51 designs, changed by looking at them.",
   "bridge": "Makes the server on Pterodactyl when it is paid, also on version 1. Your customers manage files, databases and backups inside the shop, with one sign-in for both.",
   "words": "Every word of the shop in your own way, in every language.",
   "pages": "Pages, news, help and product pages from parts, found by search engines, with short links, comments and a first tour.",
@@ -110,6 +110,7 @@
   "stock": "A waiting list that keeps your place, shared stock, and who may order how much.",
   "friends": "Customers invite friends and both get something, with steps that rise. Partners with terms of their own can ask for money.",
   "reviews": "What people who paid say, which reviews help others, and your answers.",
+  "seasons": "Ramadan, both Eids, Christmas, New Year and 25 more celebrations in your shop, each drawn for itself, on the right days by themselves.",
   "letters": "Your shop's letters built of parts in seven languages, reminders, Telegram and SMS.",
   "services": "Pause a service, pay ahead, one day for all bills, friends, another owner, a clock for what comes next, and why people leave.",
   "books": "What is left after your costs, for each product and each node. Files for the tax adviser, DATEV and Lexware Office.",

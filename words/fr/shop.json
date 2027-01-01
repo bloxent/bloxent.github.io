@@ -7,7 +7,7 @@
  "picture": "La page d'accueil d'une boutique avec le thème Roost",
  "both_h": "Comment les deux ne font qu'un",
  "both": [
-  "**Un seul thème.** Choisissez-en un parmi 50 dans Roost : la boutique et le panneau le portent, l'administration aussi.",
+  "**Un seul thème.** Choisissez-en un parmi 51 dans Roost : la boutique et le panneau le portent, l'administration aussi.",
   "**Vous le modifiez en le regardant.** Ouvrez une page, appuyez sur une partie, déplacez-la, changez ses mots ou ses couleurs. Aucun fichier à modifier.",
   "**Une seule connexion.** De la boutique au panneau et retour, une fois les deux comptes reliés.",
   "**Le serveur sur sa page.** Les clients voient l'adresse et la charge, et le démarrent, l'arrêtent ou le redémarrent dans la boutique.",
@@ -93,7 +93,7 @@
   }
  ],
  "lines": {
-  "roost": "L'apparence de votre panneau pour toute la boutique, 50 thèmes modifiables à vue.",
+  "roost": "L'apparence de votre panneau pour toute la boutique, 51 thèmes modifiables à vue.",
   "bridge": "Crée le serveur sur Pterodactyl une fois payé, aussi sur la version 1. Vos clients gèrent fichiers, bases de données et sauvegardes dans la boutique, avec une seule connexion.",
   "words": "Chaque mot de la boutique à votre façon, dans chaque langue.",
   "pages": "Pages, nouvelles, aide et pages de produits faites de blocs, trouvées par les moteurs de recherche, avec liens courts, commentaires et première visite.",
@@ -110,6 +110,7 @@
   "stock": "Une liste d’attente qui garde ta place, un stock partagé, et qui peut commander combien.",
   "friends": "Les clients invitent des amis et chacun y gagne, avec des paliers qui montent. Les partenaires ont leurs propres conditions et peuvent demander de l’argent.",
   "reviews": "Ce que disent ceux qui ont payé, quels avis aident les autres, et tes réponses.",
+  "seasons": "Ramadan, les deux Aïds, Noël, le Nouvel An et 25 autres fêtes dans ta boutique, chacune dessinée pour elle-même, aux bons jours toute seule.",
   "letters": "Les lettres de ta boutique faites de blocs, en sept langues, rappels, Telegram et SMS.",
   "services": "Mettre un service en pause, payer d’avance, un seul jour pour les factures, des amis, un nouveau propriétaire, une horloge et les raisons des départs.",
   "books": "Ce qui reste après les coûts, par produit et par nœud. Fichiers pour le comptable, DATEV et Lexware Office.",

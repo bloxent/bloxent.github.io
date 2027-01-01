@@ -7,7 +7,7 @@
  "picture": "La portada de una tienda con el tema Roost",
  "both_h": "Cómo se unen los dos",
  "both": [
-  "**Un solo diseño.** Elige uno de 50 en Roost y lo llevan la tienda y el panel, también la administración.",
+  "**Un solo diseño.** Elige uno de 51 en Roost y lo llevan la tienda y el panel, también la administración.",
   "**Lo cambias mirándolo.** Abre una página, pulsa una parte, muévela, dale otras palabras o colores. No hay que cambiar ningún archivo.",
   "**Un inicio de sesión.** De la tienda al panel y de vuelta, cuando ambas cuentas están conectadas.",
   "**El servidor en su página.** Los clientes ven la dirección y la carga, y lo inician, detienen o reinician en la tienda.",
@@ -93,7 +93,7 @@
   }
  ],
  "lines": {
-  "roost": "El aspecto de tu panel para toda la tienda, 50 diseños que cambias mirándolos.",
+  "roost": "El aspecto de tu panel para toda la tienda, 51 diseños que cambias mirándolos.",
   "bridge": "Crea el servidor en Pterodactyl cuando está pagado, también en la versión 1. Tus clientes gestionan archivos, bases de datos y copias en la tienda, con un solo inicio de sesión.",
   "words": "Cada palabra de la tienda a tu manera, en cada idioma.",
   "pages": "Páginas, noticias, ayuda y páginas de productos hechas de bloques, visibles en buscadores, con enlaces cortos, comentarios y una primera visita.",
@@ -110,6 +110,7 @@
   "stock": "Una lista de espera que guarda tu lugar, existencias compartidas y quién puede pedir cuánto.",
   "friends": "Los clientes invitan a amigos y ambos ganan algo, con niveles que suben. Los socios con condiciones propias pueden pedir dinero.",
   "reviews": "Lo que dice quien ha pagado, qué opiniones ayudan a otros, y tus respuestas.",
+  "seasons": "Ramadán, los dos Eid, Navidad, Año Nuevo y 25 fiestas más en tu tienda, cada una dibujada aparte y en sus días correctos por sí sola.",
   "letters": "Las cartas de tu tienda hechas de piezas en siete idiomas, recordatorios, Telegram y SMS.",
   "services": "Pausar un servicio, pagar por adelantado, un día para todas las facturas, amigos, otro dueño, un reloj con lo que viene y por qué se van los clientes.",
   "books": "Lo que queda tras los costes, por producto y por nodo. Archivos para la asesoría fiscal, DATEV y Lexware Office.",

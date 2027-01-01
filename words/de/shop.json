@@ -7,7 +7,7 @@
  "picture": "Die Startseite eines Shops mit dem Design Roost",
  "both_h": "So werden beide eins",
  "both": [
-  "**Ein Design.** Wähle eines von 50 in Roost, und Shop und Panel tragen es, auch der Adminbereich.",
+  "**Ein Design.** Wähle eines von 51 in Roost, und Shop und Panel tragen es, auch der Adminbereich.",
   "**Du änderst es beim Ansehen.** Öffne eine Seite, drücke auf ein Teil, zieh es, gib ihm andere Worte oder Farben. Keine Datei muss geändert werden.",
   "**Eine Anmeldung.** Vom Shop ins Panel und zurück, sobald beide Konten verbunden sind.",
   "**Der Server auf seiner Seite.** Kunden sehen Adresse und Last und starten, stoppen oder starten ihn neu, im Shop.",
@@ -93,7 +93,7 @@
   }
  ],
  "lines": {
-  "roost": "Das Aussehen deines Panels für den ganzen Shop, 50 Designs, geändert beim Ansehen.",
+  "roost": "Das Aussehen deines Panels für den ganzen Shop, 51 Designs, geändert beim Ansehen.",
   "bridge": "Macht den Server auf Pterodactyl, wenn er bezahlt ist, auch auf Version 1. Dateien, Datenbanken und Backups verwalten deine Kunden im Shop, mit einer Anmeldung für beides.",
   "words": "Jedes Wort des Shops auf deine Art, in jeder Sprache.",
   "pages": "Seiten, Neuigkeiten, Hilfe und Produktseiten aus Bausteinen, von Suchmaschinen gefunden, mit Kurzlinks, Kommentaren und einer ersten Führung.",
@@ -110,6 +110,7 @@
   "stock": "Eine Warteliste, die den Platz aufhebt, geteilter Bestand und wer wie viel bestellen darf.",
   "friends": "Kunden laden Freunde ein und beide bekommen etwas, mit Stufen, die steigen. Partner mit eigenen Bedingungen können Geld verlangen.",
   "reviews": "Was Leute sagen, die bezahlt haben, welche Bewertungen anderen helfen, und deine Antworten.",
+  "seasons": "Ramadan, beide Eid-Feste, Weihnachten, Neujahr und 25 weitere Feste in deinem Shop, jedes eigens gezeichnet und von selbst an den richtigen Tagen.",
   "letters": "Die Briefe deines Shops aus Teilen gebaut, in sieben Sprachen, dazu Erinnerungen, Telegram und SMS.",
   "services": "Dienst pausieren, im Voraus zahlen, ein Tag für alle Rechnungen, Freunde, ein neuer Besitzer, eine Uhr für das Nächste und warum Leute gehen.",
   "books": "Was nach den Kosten übrig bleibt, für jedes Produkt und jede Node. Dateien für die Steuerberatung, DATEV und Lexware Office.",
