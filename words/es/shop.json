@@ -71,6 +71,7 @@
     "services",
     "steps",
     "machines",
+    "hosting",
     "datalix",
     "domains",
     "downloads"
@@ -129,7 +130,8 @@
   "backups": "Toda la tienda en un archivo cifrado que se relee cada vez.",
   "zrzur": "Tu tienda en tu servidor de Zrzur: roles, noticias y tickets en el chat.",
   "tools": "Quince herramientas de Minecraft, cada una con su página, del MOTD a las recetas. Lo que hace un cliente llega a su servidor con un clic.",
-  "pay": "Veintidós proveedores de pago en una sola extensión, de Revolut a Razorpay y Mercado Pago. Cada clave se prueba antes de que la vea un cliente."
+  "pay": "Veintidós proveedores de pago en una sola extensión, de Revolut a Razorpay y Mercado Pago. Cada clave se prueba antes de que la vea un cliente.",
+  "hosting": "Sitios web, correo, nube, almacenamiento S3, VPN, voz y multimedia: trece sistemas, de cPanel a Jellyfin, y una sola página donde los clientes lo gestionan todo."
  },
  "home_h": "Tu tienda con el mismo aspecto",
  "home_p": "Paymenter vende y tu panel lo hace funcionar. Con Roost ambos son un solo diseño: cada juego con su mundo y debajo el precio, la memoria y el disco.",

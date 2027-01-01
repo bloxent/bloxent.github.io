@@ -71,6 +71,7 @@
     "services",
     "steps",
     "machines",
+    "hosting",
     "datalix",
     "domains",
     "downloads"
@@ -129,7 +130,8 @@
   "backups": "The whole shop in one encrypted file that is read back every time.",
   "zrzur": "Your shop in your Zrzur server: roles, news and tickets in the chat.",
   "tools": "Fifteen Minecraft tools with a page each, from the MOTD to recipes. What a customer makes goes onto the own server with one press.",
-  "pay": "Twenty-two payment providers in one extension, from Revolut to Razorpay and Mercado Pago. Every key is tried before a customer sees it."
+  "pay": "Twenty-two payment providers in one extension, from Revolut to Razorpay and Mercado Pago. Every key is tried before a customer sees it.",
+  "hosting": "Websites, mail, clouds, S3 storage, VPN, voice and media: thirteen systems from cPanel to Jellyfin, and one page where customers manage all of it."
  },
  "home_h": "Your shop in the same look",
  "home_p": "Paymenter sells, your panel runs. With Roost both are one design: every game a world of its own, with price, memory and disk below it.",
