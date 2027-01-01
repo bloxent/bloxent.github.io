@@ -101,7 +101,7 @@
   "invoices": "Facturas en PDF con cuatro diseños, varias pagadas a la vez.",
   "bank": "Transferencia con referencia, y extractos que pagan las facturas solos.",
   "btcpay": "Bitcoin y Lightning, directo a tu propio BTCPay Server.",
-  "credit": "Un monedero con historial, tarjetas regalo, puntos y un extra al recargar.",
+  "credit": "Un monedero para tus clientes: historial, bonos, tarjetas y regalos, códigos de tiempo y servidores, puntos y páginas donde los amigos pagan juntos.",
   "regions": "Moneda, idioma, impuestos y condiciones por país y estado, y precios que siguen el tipo de cambio.",
   "insights": "Lo que entró, lo que está abierto, lo que se vende y quién podría irse.",
   "trials": "Un servidor para probar al momento, con límites contra abusos.",
